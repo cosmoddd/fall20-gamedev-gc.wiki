@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/aKIilZd.jpg)
-## Monday - Wednesday -  10AM-12:45PM
-ZOOM ROOM
+## Monday - Wednesday -  10AM-12:45PM <br>
+**[ZOOM ROOM](https://nyu.zoom.us/j/98071475961)**<br>
 [Course Syllabus](https://docs.google.com/document/d/1QaUFU2SIelEZGWvGbfvh0BfvtUaE4Yvz_DnoDU1CH_8/edit?usp=sharing)<br>
 
 
@@ -15,9 +15,8 @@ ZOOM ROOM
 
 ### Software Resources
 [Unity 2020.1 Personal](https://unity3d.com/get-unity/download)  Install using UNITY HUB.  **Include WEBGL functionality in your installation.**<br>
-[Blender 2.8x](https://builder.blender.org/download/)  Get Blender 2.8, either online or through Steam.<br>
 [Visual Studio Community](https://visualstudio.microsoft.com/vs/community/) Code editor of choice - just install it and it works, no fuss.  <br>
 
-**Adobe CS.  You should have access to it through NYU.**
-[Krita](https://krita.org/en/)  Free Painting Tool<br>
+**Adobe CS.  You should have access to it through NYU.**<br>
+[Krita](https://krita.org/en/)  Alternative Free Painting Tool<br>
 [Audacity](https://www.audacityteam.org/)  Free Audio Editing Tool<br>
