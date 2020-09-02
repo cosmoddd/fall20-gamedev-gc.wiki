@@ -10,9 +10,9 @@
     - **no input, gameplay,
     - PRO-TIP: to reach the 200+ quota faster, Duplicate game objects!
     - export to WebGL, upload to [itch.io](https://itch.io/), and post the link
-******
-Post links to your Itch.IO sites below, like so:  -----v
+
+**Post links to your Itch.IO sites below, like so:  -----v**
 
 Greg - [https://gheffernan.itch.io/snaiiiilllll](https://gheffernan.itch.io/snaiiiilllll)
-
+******
 
