@@ -1,10 +1,10 @@
-### HOMEWORK Due Sunday September 6th 7pm
+## HOMEWORK Due Sunday September 6th 7pm
 
-## DEVLOG 01: read ["the door problem"](http://www.lizengland.com/blog/2014/04/the-door-problem/) and write 100+ words on your devlog page and answer these questions:
+### DEVLOG 01: read ["the door problem"](http://www.lizengland.com/blog/2014/04/the-door-problem/) and write 100+ words on your devlog page and answer these questions:
 - Which industry role(s) sound the best and/or worst to you?
 - Which role(s) was surprising, boring, easy, hard, cheap, expensive, superfluous, essential ____?
 
-## UNITY ASSIGNMENT: **recreate a place in CITY YOU ARE IN... in Unity with 200+ total 2D GameObjects**
+### UNITY ASSIGNMENT: **recreate a place in CITY YOU ARE IN... in Unity with 200+ total 2D GameObjects**
     - install Unity 2020.1 + WebGL build target + VS Code
     - adapt the place like a playable 2D game world (top-down? sidescroller?)
     - **no input, gameplay,
