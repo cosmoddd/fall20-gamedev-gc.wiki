@@ -15,6 +15,6 @@
 
 Greg - [https://gheffernan.itch.io/snaiiiilllll](https://gheffernan.itch.io/snaiiiilllll)
 
-Kerby - [https://kerby.itch.io/assignment-1)
+Kerby - [https://kerby.itch.io/assignment-1](https://kerby.itch.io/assignment-1)
 ******
 
