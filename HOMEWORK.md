@@ -16,5 +16,7 @@
 Greg - [https://gheffernan.itch.io/snaiiiilllll](https://gheffernan.itch.io/snaiiiilllll)
 
 Kerby - [https://kerby.itch.io/assignment-1](https://kerby.itch.io/assignment-1)
+
+Taiyo - [https://taiyolbanicki.itch.io/taiyoassignment1] (https://taiyolbanicki.itch.io/taiyoassignment1)
 ******
 
