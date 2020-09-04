@@ -18,5 +18,7 @@ Greg - [https://gheffernan.itch.io/snaiiiilllll](https://gheffernan.itch.io/snai
 Kerby - [https://kerby.itch.io/assignment-1](https://kerby.itch.io/assignment-1)
 
 Taiyo - https://taiyolbanicki.itch.io/taiyoassignment1
+
+John - [https://warrrlock.itch.io/baguio-int-game-dev]
 ******
 
