@@ -1,4 +1,4 @@
-. Which industry role(s) sound the best and/or worst to you?
+******. Which industry role(s) sound the best and/or worst to you?******
 
 Designer: I love the process of thinking and coming up with ideas that I want to implement in my game.
 
@@ -8,7 +8,12 @@ UI Designer: Designing simple and pleasant UI is one thing I enjoy a lot when cr
 
 
 
-. Which role(s) was surprising, boring easy, hard, cheap, expensive, superfluous, essential?
+
+
+***
+
+
+******. Which role(s) was surprising, boring easy, hard, cheap, expensive, superfluous, essential?******
 
 
 Project Manage: I think this is a role that becomes harder as the project becomes larger.
