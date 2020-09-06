@@ -1,3 +1,4 @@
+Devlog-Sept.6
 The most intriguing role in game development for me is art director. As an artist, I have been dreaming about creating my own game characters and concept art for years. And I have been practicing both 2D and 3D game art techniques for a while. However, I think Art Directors are the ones who have the voice and the power to determine the art direction and the overall quality of the project in terms of its visual aspect.
 
 Right at this moment, I feel like 3D Character Artist will be the most suitable role for me if I am working for a studio, considering my knowledge and skills in 3D modeling. However, as I mentioned above, I will not be satisfied until I can be the one who really direct the art style of a game project. That would be a dream come true.
