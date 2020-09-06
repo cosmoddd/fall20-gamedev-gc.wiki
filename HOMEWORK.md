@@ -26,5 +26,7 @@ Sawyer - [https://sawybean.itch.io/igd-assignment-1-sawyer-smith](https://sawybe
 Harry - [https://portofino.itch.io/shangtown](https://portofino.itch.io/shangtown)
 
 Hongke - [https://lingluochen.itch.io/city](https://lingluochen.itch.io/city)
+
+wuji - [https://cwj.itch.io/inter-dev-assignment1](https://cwj.itch.io/inter-dev-assignment1)
 ******
 
