@@ -1,5 +1,6 @@
 2020.9.3 Devlog Created  
 Dev Notes: [Hello World]This is Harry's Devlog.  
+  
 2020.9.6 Devlog Updated  
 Update Notes:  
 **Which industry role(s) sound the best and/or worst to you?**  
