@@ -33,5 +33,7 @@ Yifan - [https://sabermexo.itch.io/yifan-the-door](https://sabermexo.itch.io/yif
 
 Masaya - [https://captmasaya.itch.io/hw1](https://captmasaya.itch.io/hw1)
 
+Paris - [https://parisstacy.itch.io/intermediate-programming-week-01]
+
 ******
 
