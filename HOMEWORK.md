@@ -38,4 +38,6 @@ Paris - https://parisstacy.itch.io/intermediate-programming-week-01
 Brydon - https://bzhy.itch.io/intermediate-game-design-cityscape-brydon
 
 Cassie - https://sassiecassc.itch.io/cityscape-assignment
+
+Peter - https://froogy.itch.io/dev-project-1
 ******
