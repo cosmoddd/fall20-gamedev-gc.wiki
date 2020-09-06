@@ -30,5 +30,8 @@ Hongke - [https://lingluochen.itch.io/city](https://lingluochen.itch.io/city)
 wuji - [https://cwj.itch.io/inter-dev-assignment1](https://cwj.itch.io/inter-dev-assignment1)
 
 Yifan - [https://sabermexo.itch.io/yifan-the-door](https://sabermexo.itch.io/yifan-the-door)
+
+Masaya - [https://captmasaya.itch.io/hw1](https://captmasaya.itch.io/hw1)
+
 ******
 
