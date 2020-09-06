@@ -35,5 +35,7 @@ Masaya - [https://captmasaya.itch.io/hw1](https://captmasaya.itch.io/hw1)
 
 Paris - https://parisstacy.itch.io/intermediate-programming-week-01
 
+Brydon - https://bzhy.itch.io/intermediate-game-design-cityscape-brydon
+
 ******
 
