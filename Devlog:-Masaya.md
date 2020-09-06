@@ -1,0 +1,4 @@
+## The Door Problem - 9/6/2020
+
+***
+This article does an excellent job of showing how much the role "game designer" can overlap and entail many different arts and disciplines, but what I find most interesting is how much the roles still cross each other. That's why I'd say that the design role is the best on this list. It is flexible enough to cover aspects of creative, sound, and systems design. I want to think that every game needs to be designed with a clear and unified plan. My least favorite role out of the list would be localizer. I have nothing against the part, but it's not that interesting to me. It does have an aspect of creativity to it since a localizer needs to be true to the game's expression while staying mindful of cultural and linguistic boundaries. Personally, I know I would get tired of trying to localize something into another language and would only do it as a job when trying to import someone else's creation.
