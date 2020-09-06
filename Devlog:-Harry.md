@@ -1,7 +1,7 @@
 2020.9.3 Devlog Created
 Dev Notes: [Hello World]This is Harry's Devlog.  
-2020.9.6 Devlog Updated
-Update Notes:
+2020.9.6 Devlog Updated  
+Update Notes:  
 **Which industry role(s) sound the best and/or worst to you?**  
 QA Tester sounds fun to me, and so far, from the view of a gamer, it's super interesting. When I was working as a summer intern in a game company, I was sitting all day long testing the game, and I had the cheat, which actually adds more juice to the testing process. I enjoyed the cheats/trainers for those single-player games, and they're actually really helpful for testers to find bugs, and we actually use cheats in live server to help find problems players may run into and report them our QA leader. The whole process is playing the game in the most detailed way u can imagine.
 The writer would be the worst one for me. I'm never a good storyteller, I would rather express ideas and emotions through environment stuff, let the players feel the vibe. And I personally prefer quiet characters instead of those talk too much.
