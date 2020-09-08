@@ -40,4 +40,6 @@ Brydon - https://bzhy.itch.io/intermediate-game-design-cityscape-brydon
 Cassie - https://sassiecassc.itch.io/cityscape-assignment
 
 Peter - https://froogy.itch.io/dev-project-1
+
+Hatim - https://hatimb00.itch.io/nyuadlibrary
 ******
