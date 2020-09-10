@@ -1,3 +1,23 @@
+## HOMEWORK Due Sunday 9/13 7pm EST
+
+### DEVLOG 02:  Read:  Building Thousands of Tiny Interactions Into "Hidden Folks"
+https://www.gamasutra.com/view/news/293044/Building_thousands_of_tiny_interactions_into_Hidden_Folks.php
+Of all the creative constraints the Hidden Folks team worked under to bring the game to life, did any stand out to you as particularly inspired or interesting?   Why?
+What sorts of constraints would you feel comfortable applying to your own work process?   (Besides just working in 2d vs 3d)
+
+_note: Hidden Folks is a 2d Unity Game_
+
+### UNITY ASSIGNMENT:
+make a “flat game” (2D exploration game with no collision)
+- tweak basic player and camera movement
+- use 5+ images that aren’t readymade game sprites; modify in Photoshop
+- Use these images to tell some sort of story.
+- add ambient sound / music.
+**Bonus **- add 1 simple frame-based looping animation using C# and Time.time
+
+**Post links to your Itch.IO sites below, like so:  -----v**
+
+
 ## HOMEWORK Due Sunday September 6th 7pm
 
 ### DEVLOG 01: read ["the door problem"](http://www.lizengland.com/blog/2014/04/the-door-problem/) and write 100+ words on your devlog page and answer these questions:
