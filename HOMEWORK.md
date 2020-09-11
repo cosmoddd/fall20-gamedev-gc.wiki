@@ -19,6 +19,7 @@ make a “flat game” (2D exploration game with no collision)
  
 Greg - ["The ballad of Gundam R. and his final duel with Snail Umberto"](https://gheffernan.itch.io/snaiiiilllll)  
 Wuji - ["After the disaster"](https://cwj.itch.io/inter-dev-assignment2)
+Sawyer - ["It's All Good"](https://sawybean.itch.io/igd-assignment-2-sawyer-smith)
 
 ***
 
