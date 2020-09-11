@@ -1,4 +1,7 @@
 # Sawyer's Devlog <3
+## Homework for 9/13/2020
+Audio is a super important part of good game-feel, and so I thought his desire to give every interaction a sound was really interesting. In particular, I like the idea of drawing from a single source for sound effects, in this case short recordings of his own voice. The unified sound-palette combined with the doodle-y art style gives the game a very distinctly fun and lighthearted character, which I found really compelling. I think some sort of unique approach to sound design is definitely something I would definitely like to apply to my work going forward. The sound can really sell a game's vibe, and I hope that's something I'd be able to capture.
+
 ## Homework for 9/6/2020
 The most appealing position to me would likely be the designer or creative director. As much as I enjoy coding, sound design, art, etc. I enjoy thinking about and conceptualizing elements of a game the most. Classic armchair-developer stuff. Being able to pitch an idea and see it manifest without as much direct input involved as, for example, a programmer sounds really cool. That's not at all to say it's an easy job, just that it sounds nice to have a higher degree of control over the direction of a game.
 
