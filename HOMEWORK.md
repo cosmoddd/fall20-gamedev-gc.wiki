@@ -18,6 +18,7 @@ make a “flat game” (2D exploration game with no collision)
 **Post links to your Itch.IO sites below, like so:  -----v**  
  
 Greg - ["The ballad of Gundam R. and his final duel with Snail Umberto"](https://gheffernan.itch.io/snaiiiilllll)  
+Wuji - ["After the disaster"](https://cwj.itch.io/inter-dev-assignment2)
 
 ***
 
