@@ -1,5 +1,9 @@
 **DEVLOG 02: "Hidden Folks" -- for 09/13/2020**
 ***
+The development process behind the game, _Hidden Folks_ is a good example of how creative constraints can affect the effectiveness and balance of a game. One of the constrains that speak with me strongly is that Adriaan de Jongh and Sylvain Tegroeg made sure to maintain a certain degree of interactivity in their game. As de Jongh mentions in the article, "we were overwhelmed by this desire of the player for everything to be interactive". Personally this is a constraint that I have to remind myself constantly when working on any game project. As a game designer it is easy to get carried away with creating countless of interactive systems and objects for the player. At times these interactive points in the game would be included because they "would be cool" to have. As much as it is exciting to think of all the possibilities of interaction in one's game, I think its important to invest more time in developing a limited set of things players can interact with and let the various scenarios of the game to be shaped by such limits. That way, the players can have a more focused experience, challenged and invested in the limits of the game, while the designers can spend more time creating a more polished system for their game. I personally would be comfortable with this approach to designing a game. 
+
+However aside from having a limited range of interactivity, another constraint I would be comfortable with is designing a single level/area for a game. Which I guess falls into the similar reasons of not getting caught up in multiple designs and losing focus. But I think it's also quite enjoyable to develop a focus and rich experience in a limited space, rather than having a vast level but barren in gameplay. 
+
 
 **DEVLOG 01: "The Door Problem" -- for 09/06/2020**
 ***
