@@ -34,3 +34,9 @@ Localization: I think this is an interesting role in which it's cost and difficu
 Creative Director(and Art Director): Even though this role takes a lot of responsibility since the creative director makes the big decisions, I still think this role itself is easy since you do not have to decide the details of the game.
 
 ***
+
+# # Devlog 02: "Hidden Folks" 2020/09/13_
+
+****Of all the creative constraints the Hidden Folks team worked under to bring the game to life, did any stand out to you as particularly inspired or interesting?****
+
+One constraint applied in the game that was particularly interesting to me is making all the sound effects with their own mouth. I think these sound effects are making the world in Hidden Folds more alive and warm. Usually, a game with only black and white tends to have a more stylish and cool atmosphere to it, but this game gives you a different feeling by using a human voice. Also, I will say that creating sounds and music is one of the difficult tasks when you are creating your game individually, so this method is very economical and helpful. This game is a good example of how sounds can drastically change how the game feels, and we must consider what sounds we want to use before creating the body of the game.
