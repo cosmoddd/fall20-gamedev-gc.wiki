@@ -24,6 +24,8 @@ Yifan - ["Money or Mine"](https://sabermexo.itch.io/2d-flat-game)
 
 Sawyer - ["It's All Good"](https://sawybean.itch.io/igd-assignment-2-sawyer-smith)
 
+Taiyo - ["four seasons"](https://taiyolbanicki.itch.io/fourseasons)
+
 ***
 
 ## HOMEWORK Due Sunday September 6th 7pm
