@@ -1,3 +1,9 @@
+### Devlog 02: Building Thousands of Tiny Interactions Into "Hidden Folks" - September 13th
+
+One constraint that I could relate to was the issue with contrast. As someone who draws a lot with black ink, I struggle often with making my images readable and allowing the viewer to distinguish all the elements without using colors, so I value clarity a lot when I see works such as Hidden Folks’ art. It’s also cool that they used this to their advantage to make some puzzles more challenging (targets hidden by bad contrast). 
+
+Coming up with an original idea for a project and sticking to a vision is always challenging. Jongh’s approach to Hidden Folks - starting from Tegroeg’s art and collaborating with him - sounds like something that would simplify this process. I’d like to work in a similar manner in the future.
+
 ### Devlog 01: The Door Problem - September 6th
 
 The roles that sound the most interesting to me are game designer, character artist, creative director, composer, and gameplay programmer. I like these roles because they seem to be the ones that require the most creative input and occupying them would make me feel like my decisions actually matter. Ideally though, I’d do something that involves several of these roles at once since I would probably get bored otherwise. Technical roles like QA tester, Localization, Publisher, etc don’t sound super interesting to me so I don’t have a lot to say about them. Roles like Environment Artist, Animator, and Core Engine Programmer however I particularly feel uneasy about. They’re close to my interests, but they sound like extremely tedious/repetitive jobs, so getting stuck at one of these roles in some big game company where I get little to no freedom just so I can pay the bills is something that makes me anxious about post-grad.
