@@ -1,3 +1,6 @@
+
+# week1
+
 **Which industry role(s) sound the best and/or worst to you?**
 
 Though my dream is to become the designer, according to this article, game play programmer and Combat designer seemed to suit me better.
