@@ -30,7 +30,7 @@ Hongke - ["turtle"](https://lingluochen.itch.io/turtle)
 
 John - ["Reincarnated"](https://warrrlock.itch.io/reincarnated)
 
-Kerby - ["Daydream"] (https://kerby.itch.io/a-thought)
+Kerby - ["Daydream"](https://kerby.itch.io/a-thought)
 
 ***
 
