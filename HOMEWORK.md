@@ -41,6 +41,8 @@ Peter - ["Thems"](https://froogy.itch.io/the-thems)
 
 Hatim - ["rainaGame"](https://hatimb00.itch.io/rainagame)
 
+Masaya - ["Nondescript Borough of NYC"](https://captmasaya.itch.io/hw2)
+
 ***
 
 ## HOMEWORK Due Sunday September 6th 7pm
