@@ -34,6 +34,7 @@ John - ["Reincarnated"](https://warrrlock.itch.io/reincarnated)
 Kerby - ["Daydream"](https://kerby.itch.io/a-thought)
 
 Harry - ["Sakai Jin"](https://portofino.itch.io/sakai-jin)
+Paris - ["Roach City Baby!"](https://parisstacy.itch.io/roach-city)
 
 ***
 
@@ -81,6 +82,4 @@ Cassie - https://sassiecassc.itch.io/cityscape-assignment
 Peter - https://froogy.itch.io/dev-project-1
 
 Hatim - https://hatimb00.itch.io/nyuadlibrary
-
-Paris - https://parisstacy.itch.io/roach-city
 ******
