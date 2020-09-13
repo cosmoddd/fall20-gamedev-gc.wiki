@@ -13,7 +13,7 @@ make a “flat game” (2D exploration game with no collision)
 - use 5+ images that aren’t readymade game sprites; modify in Photoshop
 - Use these images to tell some sort of story.
 - add ambient sound / music.  
-**Bonus **- add 1 simple frame-based looping animation using C# and Time.time
+**Bonus **- add 1 simple frame-based looping animation using C# and Time.time.  Time.time outputs the time since the game started.
 
 **Post links to your Itch.IO sites below, like so:  -----v**  
  
