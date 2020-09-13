@@ -1,3 +1,12 @@
+September 13th 2020
+
+Hidden Folks has such a unique look that’s distinctively nostalgic for me. I’m not quite sure what makes it evoke such a sense of childhood wonder in myself, but if I had to guess, I’d say it’s just the sheer density, size and detail of the images… almost like the pre-story maps in Geronimo Stilton books. A couple of things that stood out to me:
+
+1. The style itself in both visual and sound design were very distinct and relatively cheap solutions to the designer’s problems, but the way they arrived at these solutions, especially the sound design is very human and inspiring. They kinda joked around and it stuck, they were able to turn their humor into styles and make a viable product out of it. I find that very inspiring because it’s something I want to be able to do. I try to sprinkle some humor into my projects (at least something I get a kick out of). Overall it made a very human and down to earth game as compared to triple A studios where I wouldn’t even know where to start, but when looking at Hidden Folks I almost see something that is achievable and that's very motivating!
+
+2. The door problem re-enters the chat! When talking briefly about restraints and how the engineer couldn’t keep pace with the artist, they decided to cut some interactivity aspects. However, when discussing interactivity they immediately used doors as an example. I found that very interesting. 
+
+
 September 4th 2020
  
 This past summer I took Intro to Game Dev where I learned the basics GameMaker Studio 2. Working through the projects and assignments I noticed that I spent a lot of time working in the software’s pixel art window. I generally payed the most attention to detail when working on the sprites during that class whereas programming became almost a secondary tool meant for enhancing sprites and allowing sprites to interact with each other rather than being the primary focus of the projects. It got to the point where my final project ended up being completely focused on new sprites. 
