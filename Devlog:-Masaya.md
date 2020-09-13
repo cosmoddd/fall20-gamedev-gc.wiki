@@ -2,3 +2,9 @@
 
 ***
 This article does an excellent job of showing how much the role "game designer" can overlap and entail many different arts and disciplines, but what I find most interesting is how much the roles still cross each other. That's why I'd say that the design role is the best on this list. It is flexible enough to cover aspects of creative, sound, and systems design. I want to think that every game needs to be designed with a clear and unified plan. My least favorite role out of the list would be localizer. I have nothing against the part, but it's not that interesting to me. It does have an aspect of creativity to it since a localizer needs to be true to the game's expression while staying mindful of cultural and linguistic boundaries. Personally, I know I would get tired of trying to localize something into another language and would only do it as a job when trying to import someone else's creation.
+
+## Hidden Folks - 9/13/2020
+
+***
+
+I don't think I'm controversial in saying that creative constraints feel bad to put on your creations, but just because it feels that way doesn't mean it's that way. In constraining yourself, you make your work manageable and sometimes find new ways to imagine your project. Hidden Folks did a good job in illustrating this (pun intentional). I thought it was very interesting that they started to rely on contrast for complexity in the scene. At first thought, I would have tried to stay away from thickening lines or stacking too much a top of each other in fear of making the scene incoherent. They get around that issue by treating contrast gently and tactfully, using it to frame our eyes into areas they consider crucial. In terms of constraining myself, I think keeping the game's rules as minimal as possible at the start is what I need to do. I always have big ideas that are a struggle to put into any new project. 
