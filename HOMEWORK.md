@@ -35,6 +35,8 @@ Kerby - ["Daydream"](https://kerby.itch.io/a-thought)
 
 Harry - ["Sakai Jin"](https://portofino.itch.io/sakai-jin)
 
+Cassie - ["Butterfly Picnic"](https://sassiecassc.itch.io/butterfly-picnic)
+
 Paris - ["Roach City Baby!"](https://parisstacy.itch.io/roach-city)
 
 Peter - ["Thems"](https://froogy.itch.io/the-thems)
