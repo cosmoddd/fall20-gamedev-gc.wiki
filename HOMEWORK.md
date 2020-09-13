@@ -37,6 +37,8 @@ Harry - ["Sakai Jin"](https://portofino.itch.io/sakai-jin)
 
 Paris - ["Roach City Baby!"](https://parisstacy.itch.io/roach-city)
 
+Peter - ["Thems"] (https://froogy.itch.io/the-thems)
+
 ***
 
 ## HOMEWORK Due Sunday September 6th 7pm
