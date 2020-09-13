@@ -40,3 +40,8 @@ Creative Director(and Art Director): Even though this role takes a lot of respon
 ****Of all the creative constraints the Hidden Folks team worked under to bring the game to life, did any stand out to you as particularly inspired or interesting?****
 
 One constraint applied in the game that was particularly interesting to me is making all the sound effects with their own mouth. I think these sound effects are making the world in Hidden Folds more alive and warm. Usually, a game with only black and white tends to have a more stylish and cool atmosphere to it, but this game gives you a different feeling by using a human voice. Also, I will say that creating sounds and music is one of the difficult tasks when you are creating your game individually, so this method is very economical and helpful. This game is a good example of how sounds can drastically change how the game feels, and we must consider what sounds we want to use before creating the body of the game.
+
+
+****What sorts of constraints would you feel comfortable applying to your own work process?   (Besides just working in 2d vs 3d)****
+The constraints I feel comfortable applying to my own work is making the game black and white.
+The reason is simple. It is because there will be less to worry about the design aspect of the game. Using different colors could make your design messy if you don't think carefully about the colors you use. Black and white make your game look refined without making lots of effort on considering your color palette. However, using only black and white would greatly influence how your game feels so you must think well before using it.
