@@ -28,6 +28,8 @@ Taiyo - ["four seasons"](https://taiyolbanicki.itch.io/fourseasons)
 
 Hongke - ["turtle"](https://lingluochen.itch.io/turtle)
 
+John - ["Reincarnated"](https://warrrlock.itch.io/reincarnated)
+
 ***
 
 ## HOMEWORK Due Sunday September 6th 7pm
