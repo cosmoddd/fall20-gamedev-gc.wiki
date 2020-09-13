@@ -47,7 +47,7 @@ Masaya - ["Nondescript Borough of NYC"](https://captmasaya.itch.io/hw2)
 
 Brydon - ["Lonesome Mushroom"](https://bzhy.itch.io/intermediate-game-assignment-narrative)
 
-Donovan - ["Ok Ok Ok Ok Ok"][Ok Ok Ok Ok Ok](https://nycelly.itch.io/ok-ok-ok-ok-ok-ok-ok-ok)
+Donovan - ["Ok Ok Ok Ok Ok"](https://nycelly.itch.io/ok-ok-ok-ok-ok-ok-ok-ok)
 
 ***
 
