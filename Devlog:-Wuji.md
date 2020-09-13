@@ -1,6 +1,10 @@
 # week2
 
 The most inspiring part for me is the balance of expectation. One interactable object may bring player the exceptions that more of the objects are interactable. To differentiate, some games use highlight to emphasize which is interactive and which is not. But upon the article's situation, the art style which could quickly generate interactive materials supported them to afford some more contents. Even so, they need to set up tutorial levels since the more interactive objects brings player even more expectation. I felt that this occurs not only in interactive parts of the game, but as well as many others. Like you would expect a shop system if there is coins, you would expect more types of attack if there is equipment. 
+
+I'd say this constrain would definitely helps me a lot if I apply it to works. I had the bad habit of going to off upon one element of a game and do not have effort to deal with the other parts. If I'm limited to balance the expectation of the game in general, I could be more focused in different cases
+
+
 # week1
 
 **Which industry role(s) sound the best and/or worst to you?**
