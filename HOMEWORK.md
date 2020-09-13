@@ -43,7 +43,7 @@ Hatim - ["rainaGame"](https://hatimb00.itch.io/rainagame)
 
 Masaya - ["Nondescript Borough of NYC"](https://captmasaya.itch.io/hw2)
 
-Brydon - ["Lonesome Mushroom"] (https://bzhy.itch.io/intermediate-game-assignment-narrative)
+Brydon - ["Lonesome Mushroom"](https://bzhy.itch.io/intermediate-game-assignment-narrative)
 
 ***
 
