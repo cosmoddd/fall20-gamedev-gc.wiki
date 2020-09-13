@@ -18,6 +18,7 @@ make a “flat game” (2D exploration game with no collision)
 **Post links to your Itch.IO sites below, like so:  -----v**  
  
 Greg - ["The ballad of Gundam R. and his final duel with Snail Umberto"](https://gheffernan.itch.io/snaiiiilllll)  
+
 Wuji - ["After the disaster"](https://cwj.itch.io/inter-dev-assignment2)
 
 Yifan - ["Money or Mine"](https://sabermexo.itch.io/2d-flat-game)
@@ -31,6 +32,8 @@ Hongke - ["turtle"](https://lingluochen.itch.io/turtle)
 John - ["Reincarnated"](https://warrrlock.itch.io/reincarnated)
 
 Kerby - ["Daydream"](https://kerby.itch.io/a-thought)
+
+Harry - ["Sakai Jin"](https://portofino.itch.io/sakai-jin)
 
 ***
 
