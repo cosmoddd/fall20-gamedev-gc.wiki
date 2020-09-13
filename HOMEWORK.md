@@ -39,6 +39,8 @@ Paris - ["Roach City Baby!"](https://parisstacy.itch.io/roach-city)
 
 Peter - ["Thems"](https://froogy.itch.io/the-thems)
 
+Hatim - ["rainaGame"](https://hatimb00.itch.io/rainagame)
+
 ***
 
 ## HOMEWORK Due Sunday September 6th 7pm
