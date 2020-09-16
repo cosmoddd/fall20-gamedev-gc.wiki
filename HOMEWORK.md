@@ -1,6 +1,6 @@
 ## HOMEWORK Due Sunday 9/20 7pm EST
 
-### DEVLOG 02:  Watch:  https://www.youtube.com/watch?v=NwPIoVW65pE
+### DEVLOG 03:  Watch:  https://www.youtube.com/watch?v=NwPIoVW65pE
 - i haven't thought up prompts for this yet.  stay tuned!
 
 ### UNITY ASSIGNMENT:
