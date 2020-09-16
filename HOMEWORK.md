@@ -1,3 +1,16 @@
+## HOMEWORK Due Sunday 9/20 7pm EST
+
+### DEVLOG 02:  Watch:  https://www.youtube.com/watch?v=NwPIoVW65pE
+- i haven't thought up prompts for this yet.  stay tuned!
+
+### make a Rube Goldberg machine (complicated series of physics interactions)
+- 5+ “phases”, must run for at least 1 minute
+- don’t begin until player presses [SPACE]
+- use triggers to activate 3+ different camera positions / angles and an end finale
+- use 2+ composite 2D colliders and 2+ joints
+- commit and push to a GitHub repo
+
+
 ## HOMEWORK Due Sunday 9/13 7pm EST
 
 ### DEVLOG 02:  Read:  Building Thousands of Tiny Interactions Into "Hidden Folks"
