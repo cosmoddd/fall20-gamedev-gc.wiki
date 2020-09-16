@@ -3,7 +3,8 @@
 ### DEVLOG 02:  Watch:  https://www.youtube.com/watch?v=NwPIoVW65pE
 - i haven't thought up prompts for this yet.  stay tuned!
 
-### make a Rube Goldberg machine (complicated series of physics interactions)
+### UNITY ASSIGNMENT:
+make a Rube Goldberg machine (complicated series of physics interactions)
 - 5+ “phases”, must run for at least 1 minute
 - don’t begin until player presses [SPACE]
 - use triggers to activate 3+ different camera positions / angles and an end finale
