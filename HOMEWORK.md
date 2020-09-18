@@ -1,7 +1,7 @@
 ## HOMEWORK Due Sunday 9/20 7pm EST
 
 ### DEVLOG 03:  Watch:  https://www.youtube.com/watch?v=NwPIoVW65pE
-- Of the physics issues Foddy talks about, are there any you've had to confront for this assignment?
+- Of the physics issues Foddy talks about, are there any you've had to confront for this assignment?  How'd you handle them? 
 - What's a game you've played where you've either said, "wow, that physics is great" or "oh my, that physics is exceptionally bad!"  and what made it good/bad?
 
 ### UNITY ASSIGNMENT:
