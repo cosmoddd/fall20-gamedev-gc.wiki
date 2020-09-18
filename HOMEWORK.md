@@ -1,7 +1,8 @@
 ## HOMEWORK Due Sunday 9/20 7pm EST
 
 ### DEVLOG 03:  Watch:  https://www.youtube.com/watch?v=NwPIoVW65pE
-- i haven't thought up prompts for this yet.  stay tuned!
+- Of the physics issues Foddy talks about, are there any you've had to confront for this assignment?
+- What's a game you've played where you've either said, "wow, that physics is great" or "oh my, that physics is exceptionally bad!"  and what made it good/bad?
 
 ### UNITY ASSIGNMENT:
 make a Rube Goldberg machine (complicated series of physics interactions)
