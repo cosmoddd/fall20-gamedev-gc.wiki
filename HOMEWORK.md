@@ -12,6 +12,7 @@ make a Rube Goldberg machine (complicated series of physics interactions)
 - use 2+ composite 2D colliders and 2+ joints
 - commit and push to a GitHub repo
 
+Sawyer - ["Hounds of Love is a great album but Unity doesn't like me very much and won't let me include the hits"](https://sawybean.itch.io/igd-assignment-2)
 
 ## HOMEWORK Due Sunday 9/13 7pm EST
 
