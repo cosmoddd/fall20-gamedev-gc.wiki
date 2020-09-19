@@ -14,6 +14,8 @@ make a Rube Goldberg machine (complicated series of physics interactions)
 
 Sawyer - ["Hounds of Love is a great album but Unity doesn't like me very much and won't let me include the hits"](https://sawybean.itch.io/igd-assignment-2)
 
+John - ["Missed" Rube Goldberg GitHub Repo](https://github.com/warrrlock/Rube-Goldberg---John)
+
 ## HOMEWORK Due Sunday 9/13 7pm EST
 
 ### DEVLOG 02:  Read:  Building Thousands of Tiny Interactions Into "Hidden Folks"
