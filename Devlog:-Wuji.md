@@ -2,6 +2,8 @@
 
 I actually met the problem of "glitching" with too high speed in my project. And all two glitches occurred around balls (guess due to their small collide box). The first one was fixed by simply reducing the speed. The second one was sort of more complex: the ball was in a cart, and when the car crushed, the ball sucked into the car due to the high speed of difference. Since the speed of the car can't change due to some "game play" reason, the bug was finally fixed when I learned that unity have to option of continuous collision
 
+The game with remarkable physic I recently player may be fall guys? Sometimes some glitchy things happen, but they are kind of good in game play perspective: in some cases if an area is too crowded, players crushed in the middle will be “shoot away” which is kind of punishment for being to crowd. In some levels, some other physics "shoot away" may help players to run faster 
+
 # week2
 
 The most inspiring part for me is the balance of expectation. One interactable object may bring player the exceptions that more of the objects are interactable. To differentiate, some games use highlight to emphasize which is interactive and which is not. But upon the article's situation, the art style which could quickly generate interactive materials supported them to afford some more contents. Even so, they need to set up tutorial levels since the more interactive objects brings player even more expectation. I felt that this occurs not only in interactive parts of the game, but as well as many others. Like you would expect a shop system if there is coins, you would expect more types of attack if there is equipment. 
