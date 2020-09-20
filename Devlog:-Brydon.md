@@ -1,3 +1,8 @@
+September 20th 2020
+
+A game that immediately stands out for me physics-wise is Journey and Sky. Those games were silky smooth when I had the chance to play them. Not only did they feel great, the physics would also add new features or change slightly to conform to the in-game scenario in a way that seriously conveys feeling. For example when you’re walking uphill on a sand dune, the feeling of effort is conveyed by having the character move slower but also by the player having to hold a button longer than if they were walking on flat ground. These things added together conveyed a feeling of resistance and strenuous effort. On the contrary, when the player glides down on the wind or downhill from a sand dune, player effort is minimized and the physics takes over. In the final section of both Journey and Sky, the player had to contend with gale which was extremely strenuous and well conveyed through a tweak in physics during flight and walking. 
+
+
 September 13th 2020
 
 Hidden Folks has such a unique look that’s distinctively nostalgic for me. I’m not quite sure what makes it evoke such a sense of childhood wonder in myself, but if I had to guess, I’d say it’s just the sheer density, size and detail of the images… almost like the pre-story maps in Geronimo Stilton books. A couple of things that stood out to me:
