@@ -1,3 +1,9 @@
+### Devlog 03: https://www.youtube.com/watch?v=NwPIoVW65pE - September 20th
+
+The problem that bothered me the most while working on my Rube Goldberg machine was the inconsistency of the physics engine; every time I started up my project and pressed the spacebar again, the resulting interactions would be slightly different, throwing me in a cycle of micro-adjustments, things working until they stop working again, more adjustments, etc. I can’t really say that I fixed this but I tried my best to minimize it by restraining movement so that there’d be as little randomness involved as possible (by adding borders for example). I really wanted to keep some of the more fun yet risky stuff though, so my system still only works like 25% of the time  (I was lucky to record a perfect iteration on my first attempt). Another potential fix could’ve been to stop all physics until the spacebar is pressed to make sure everything always starts at the same time, but I couldn’t figure out how to do that.
+
+The physics in Human Fall Flat make the game very fun to watch. Objects stick easily together and drag around, and player characters wobble around and take no damage after falling from any height, making for a very clumsy and dream-like experience.
+
 ### Devlog 02: Building Thousands of Tiny Interactions Into "Hidden Folks" - September 13th
 
 One constraint that I could relate to was the issue with contrast. As someone who draws a lot with black ink, I struggle often with making my images readable and allowing the viewer to distinguish all the elements without using colors, so I value clarity a lot when I see works such as Hidden Folks’ art. It’s also cool that they used this to their advantage to make some puzzles more challenging (targets hidden by bad contrast). 
