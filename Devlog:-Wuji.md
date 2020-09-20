@@ -1,6 +1,6 @@
 # week3
 
-I actually met the problem of "glitching" with too high speed in my project. And all two glitches occurred around balls (guess due to their small collide box). 
+I actually met the problem of "glitching" with too high speed in my project. And all two glitches occurred around balls (guess due to their small collide box). The first one was fixed by simply reducing the speed. The second one was sort of more complex: the ball was in a cart, and when the car crushed, the ball sucked into the car due to the high speed of difference. Since the speed of the car can't change due to some "game play" reason, the bug was finally fixed when I learned that unity have to option of continuous collision
 
 # week2
 
