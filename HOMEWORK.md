@@ -29,9 +29,11 @@ Peter - ["Itch.io"](https://froogy.itch.io/rube-goldberg-machine)
 ["GitHub"](https://github.com/peterseo11/Peter-RubeGoldbergMachine)
 
 Paris - [Itch.io](https://parisstacy.itch.io/physics-machine), [Repo](https://github.com/ParisStacy/Intermediate-Game-Development)
-## HOMEWORK Due Sunday 9/13 7pm EST
 
 Wuji - [itch](https://cwj.itch.io/dev3)
+## HOMEWORK Due Sunday 9/13 7pm EST
+
+
 
 ### DEVLOG 02:  Read:  Building Thousands of Tiny Interactions Into "Hidden Folks"
 https://www.gamasutra.com/view/news/293044/Building_thousands_of_tiny_interactions_into_Hidden_Folks.php
