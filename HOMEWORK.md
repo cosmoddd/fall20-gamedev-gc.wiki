@@ -31,6 +31,8 @@ Peter - ["Itch.io"](https://froogy.itch.io/rube-goldberg-machine)
 Paris - [Itch.io](https://parisstacy.itch.io/physics-machine), [Repo](https://github.com/ParisStacy/Intermediate-Game-Development)
 ## HOMEWORK Due Sunday 9/13 7pm EST
 
+Wuji - [itch](https://cwj.itch.io/dev3)
+
 ### DEVLOG 02:  Read:  Building Thousands of Tiny Interactions Into "Hidden Folks"
 https://www.gamasutra.com/view/news/293044/Building_thousands_of_tiny_interactions_into_Hidden_Folks.php
 Of all the creative constraints the Hidden Folks team worked under to bring the game to life, did any stand out to you as particularly inspired or interesting?   Why?
