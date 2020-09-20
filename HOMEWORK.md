@@ -26,7 +26,7 @@ Harry - [itch.io: Space Toaster](https://portofino.itch.io/space-toaster) [GitHu
 Yifan - https://github.com/SaberMEXO/RMachine itch: https://sabermexo.itch.io/rmachine
 
 Peter - ["Itch.io"](https://froogy.itch.io/rube-goldberg-machine)
-["Github"](
+["GitHub"](https://github.com/peterseo11/Peter-RubeGoldbergMachine)
 ## HOMEWORK Due Sunday 9/13 7pm EST
 
 ### DEVLOG 02:  Read:  Building Thousands of Tiny Interactions Into "Hidden Folks"
