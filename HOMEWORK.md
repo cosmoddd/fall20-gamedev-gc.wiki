@@ -14,9 +14,9 @@ make a Rube Goldberg machine (complicated series of physics interactions)
 
 Sawyer - ["Hounds of Love is a great album but Unity doesn't like me very much and won't let me include the hits"](https://sawybean.itch.io/igd-assignment-2)
 
-John - ["Missed" Rube Goldberg GitHub Repo](https://github.com/warrrlock/Rube-Goldberg---John)
+John - ["Missed" Rube Goldberg GitHub Repo](https://github.com/warrrlock/Rube-Goldberg---John)(Executable included in repo)
 
-Taiyo - [GitHub Repo](https://github.com/mono2568/Homework3)      
+Taiyo - [GitHub Repo](https://github.com/mono2568/Homework3)   
 [itch.io : "Neon"](https://taiyolbanicki.itch.io/neon)
 
 ## HOMEWORK Due Sunday 9/13 7pm EST
