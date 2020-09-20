@@ -16,8 +16,8 @@ Sawyer - ["Hounds of Love is a great album but Unity doesn't like me very much a
 
 John - ["Missed" Rube Goldberg GitHub Repo](https://github.com/warrrlock/Rube-Goldberg---John)
 
-Taiyo - [GitHub Repo](https://github.com/mono2568/Homework3)
-      - [itch.io Neon](https://taiyolbanicki.itch.io/neon)
+Taiyo - [GitHub Repo](https://github.com/mono2568/Homework3)      
+[itch.io : "Neon"](https://taiyolbanicki.itch.io/neon)
 
 ## HOMEWORK Due Sunday 9/13 7pm EST
 
