@@ -36,6 +36,8 @@ Hatim - [itch](https://hatimb00.itch.io/rubegoldegg) [demo](https://youtu.be/l39
 
 Kerby - [Itch](https://kerby.itch.io/juice) and [github](https://github.com/kerbynyu/AsparagusJuice)
 
+Masaya - [Shipping Fees Included (Itch.io)](https://captmasaya.itch.io/hw-3-ship) and [GitHub](https://github.com/Masaya-Heywood)
+
 ## HOMEWORK Due Sunday 9/13 7pm EST
 
 
