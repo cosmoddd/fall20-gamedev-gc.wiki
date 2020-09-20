@@ -24,6 +24,9 @@ Hongke - [Screen Recording](https://www.youtube.com/watch?v=C6RAgv2Ey60) and [Gi
 Harry - [itch.io: Space Toaster](https://portofino.itch.io/space-toaster) [GitHub Repo](https://github.com/Onifotrop/Rube-Goldenburg-Machine)
 
 Yifan - https://github.com/SaberMEXO/RMachine
+
+Peter - ["Itch.io"](https://froogy.itch.io/rube-goldberg-machine)
+["Github"](
 ## HOMEWORK Due Sunday 9/13 7pm EST
 
 ### DEVLOG 02:  Read:  Building Thousands of Tiny Interactions Into "Hidden Folks"
