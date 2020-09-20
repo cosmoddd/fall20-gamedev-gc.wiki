@@ -1,5 +1,7 @@
 September 20th 2020
 
+Probably the dumbest experience I had with Unity today, was mostly done with the machine left it for a while... finished up and then noticed I needed to switch platforms to WebGL to build. Did that, everything broke. The WebGL version just stays at my second to last camera, doesn't start at the main camera for some reason. So I tried to switch the platform back and the same thing happens, I didn't even get an actual video of the machine. Biggest L of the month. 
+
 A game that immediately stands out for me physics-wise is Journey and Sky. Those games were silky smooth when I had the chance to play them. Not only did they feel great, the physics would also add new features or change slightly to conform to the in-game scenario in a way that seriously conveys feeling. For example when you’re walking uphill on a sand dune, the feeling of effort is conveyed by having the character move slower but also by the player having to hold a button longer than if they were walking on flat ground. These things added together conveyed a feeling of resistance and strenuous effort. On the contrary, when the player glides down on the wind or downhill from a sand dune, player effort is minimized and the physics takes over. In the final section of both Journey and Sky, the player had to contend with gale which was extremely strenuous and well conveyed through a tweak in physics during flight and walking. 
 
 
