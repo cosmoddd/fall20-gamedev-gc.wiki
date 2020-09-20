@@ -17,10 +17,11 @@ Sawyer - ["Hounds of Love is a great album but Unity doesn't like me very much a
 John - ["Missed" Rube Goldberg GitHub Repo](https://github.com/warrrlock/Rube-Goldberg---John)(Executable included in repo)
 
 Taiyo - [GitHub Repo](https://github.com/mono2568/Homework3)   
-[itch.io : "Neon"](https://taiyolbanicki.itch.io/neon)
+[itch.io : "Neon"](https://taiyolbanicki.itch.io/neon)  
 
 Hongke - [Screen Recording](https://www.youtube.com/watch?v=C6RAgv2Ey60) and [Git repo](https://github.com/lingluochen/dev-hw3-repo)
-
+  
+Harry - [Itch] https://portofino.itch.io/space-toaster [GitHub Repo]https://github.com/Onifotrop/Rube-Goldenburg-Machine
 ## HOMEWORK Due Sunday 9/13 7pm EST
 
 ### DEVLOG 02:  Read:  Building Thousands of Tiny Interactions Into "Hidden Folks"
