@@ -34,6 +34,8 @@ Wuji - [itch](https://cwj.itch.io/dev3) [repo](https://github.com/cwj2099/dev3)
 
 Hatim - [itch](https://hatimb00.itch.io/rubegoldegg) [demo](https://youtu.be/l39WwiiQ-oQ) [github](https://github.com/hatimbenhsain/InterGameDev/tree/main/IntGameDevSep14)
 
+Kerby - [Itch](https://kerby.itch.io/juice) [github](https://github.com/kerbynyu/AsparagusJuice)
+
 ## HOMEWORK Due Sunday 9/13 7pm EST
 
 
