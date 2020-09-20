@@ -1,3 +1,11 @@
+**Physics (09/20/2020)** 
+
+Of all the physics issues Foddy talks about, are there any you had to confront for this assignment? How'd you handle them?
+What's a game you've played where you've either said, "wow, that physics is great" or "oh my, that physics is exceptionally bad!" and what made it good/bad?
+
+Fast and Hit hard, and requires lot of energy. Things slow down like unity to avoid glitches. 1) An often occurence is jitter. 2) Missing a collision is a tunneling. And it goes through object. 4)The ball passes the wrong step etc (Dealt with with this pachinko like ting), dots to gravity) 5) Stuck bodies
+
+
 **The Tiny Interactions of Hidden Folks (09/12/2020)** 
 
 Of all the creative constraints the Hidden Folks team worked under to bring the game to life, did any stand out to you as particularly inspired or interesting? Why? What sorts of constraints would you feel comfortable applying to your own work process? (Besides just working in 2d vs 3d)
