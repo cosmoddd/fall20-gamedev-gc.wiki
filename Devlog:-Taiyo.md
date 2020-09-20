@@ -45,3 +45,14 @@ One constraint applied in the game that was particularly interesting to me is ma
 ****What sorts of constraints would you feel comfortable applying to your own work process?   (Besides just working in 2d vs 3d)****
 The constraints I feel comfortable applying to my own work is making the game black and white.
 The reason is simple. It is because there will be less to worry about the design aspect of the game. Using different colors could make your design messy if you don't think carefully about the colors you use. Black and white make your game look refined without making lots of effort on considering your color palette. However, using only black and white would greatly influence how your game feels so you must think well before using it.
+
+
+# # Devlog 03: "Designing with Physics: Bend the Physics Engine to Your Will" 2020/09/20_
+
+****Of all the physics issues Foddy talks about, are there any you had to confront for this assignment? How'd you handle them?****
+
+One issue I had was that a ball went through the wall without colliding since the ball was too fast. I solved this problem by making the collider size for the wall bigger so that the ball can detect the collider.
+
+****What's a game you've played where you've either said, "wow, that physics is great" or "oh my, that physics is exceptionally bad!" and what made it good/bad?****
+
+I am always surprised at how well smash deals with physics. All the characters have different weights and heights but the character's movement feels very natural. Also, characters hit each other with different moves in different % which leads to many different collider and movement situations. However, smash naturally deals with all of those complicated physics situations with no glitches, which I think is very great.
