@@ -1,9 +1,8 @@
 **Physics (09/20/2020)** 
 
-Of all the physics issues Foddy talks about, are there any you had to confront for this assignment? How'd you handle them?
-What's a game you've played where you've either said, "wow, that physics is great" or "oh my, that physics is exceptionally bad!" and what made it good/bad?
+In this game, the physics I used rather than to be satisfying or realistic, the physics are designed to be fun. They're bouncy chaotic, crazy. I wanted it to be designed around the idea of randomness at first to perhaps gain different outcomes but I wasn't expecting the physics to be the same in every single play-through. Because of that I had changed it and created it in a more unorthodox method by seeing and letting the camera follow the more jarring or unexpected things that would happen as a result of the physics and placement of things, to throw the player off guard and keep them on their toes. It doesn't necessarily make for a good Rube Goldberg I suppose but hopefully an entertaining one was my goal. 
 
-Fast and Hit hard, and requires lot of energy. Things slow down like unity to avoid glitches. 1) An often occurence is jitter. 2) Missing a collision is a tunneling. And it goes through object. 4)The ball passes the wrong step etc (Dealt with with this pachinko like ting), dots to gravity) 5) Stuck bodies
+Some of the issue's Foddy talked about were interesting like things that I hadn't considered. I don't really think much of physics when I play games, but only really notice them when it feels off. We had to a do an exercise last year based on altering the way Mario jumps to show how his actual jump was the most satisfying. Not too floaty, fast etc. But I had never considered that the gravity was so much different compared to our real gravity. Because my game was so interestingly abstract (?) I didn't much or any of the problems Foddy mentioned, but it was interesting to see what typical issues people have with the physics engine in a more complex game. 
 
 
 **The Tiny Interactions of Hidden Folks (09/12/2020)** 
