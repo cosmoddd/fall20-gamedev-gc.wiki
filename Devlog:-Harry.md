@@ -25,5 +25,7 @@ I would definitely restrain myself with the cost of my production. I worked on a
 2020.9.21 Devlog Updated  
 Update Notes:  
 **Of all the physics issues Foddy talks about, are there any you had to confront for this assignment? How'd you handle them?**  
-  
-**What's a game you've played where you've either said, "wow, that physics is great" or "oh my, that physics is exceptionally bad!" and what made it good/bad?**
+Sadly I always do the readings/videos after I finish my unity project. Would've helped if I watched first. So my game really has the feeling of everything's so slow and heavy. That's because the mass is almost the same so the force applied to each other aren't realistic. But to avoid some of the weird feeling, I reduced some object's mass based on their visual size, such as the small cars in my game. Also, in order to make some phase faster, I reduce the mass or some gameobjects to make them move faster when they were't hit by the heavier object. Another reason I didn't add the bouciness to my object is that when I was testing those components in class, Unity spent tons of time solving the physics. So I kept the slowness and heaviness. To kinda slow it down and let the computer do its job.  
+**What's a game you've played where you've either said, "wow, that physics is great" or "oh my, that physics is exceptionally bad!" and what made it good/bad?**  
+Those bridge building games/Fortress/Half-life Alyx. For example, in half-life alyx, when u'r using ur gloves to retrieve objects from far away, the speed they fly towards really tells how heavy it is. And many visual indicators also help the players to feel a more realistic virtual reality.  
+In case of bad physics, I would say those goat simulator aliked games. Like you see really weird character with unreal sizes crashing into buildings and knock them into sky.
