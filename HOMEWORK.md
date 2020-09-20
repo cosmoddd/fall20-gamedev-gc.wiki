@@ -21,7 +21,7 @@ Taiyo - [GitHub Repo](https://github.com/mono2568/Homework3)
 
 Hongke - [Screen Recording](https://www.youtube.com/watch?v=C6RAgv2Ey60) and [Git repo](https://github.com/lingluochen/dev-hw3-repo)
   
-Harry - [Itch] (https://portofino.itch.io/space-toaster) [GitHub Repo](https://github.com/Onifotrop/Rube-Goldenburg-Machine)
+Harry - [itch.io: Space Toaster](https://portofino.itch.io/space-toaster) [GitHub Repo](https://github.com/Onifotrop/Rube-Goldenburg-Machine)
 ## HOMEWORK Due Sunday 9/13 7pm EST
 
 ### DEVLOG 02:  Read:  Building Thousands of Tiny Interactions Into "Hidden Folks"
