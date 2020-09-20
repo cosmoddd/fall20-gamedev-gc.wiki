@@ -31,6 +31,9 @@ Peter - ["Itch.io"](https://froogy.itch.io/rube-goldberg-machine)
 Paris - [Itch.io](https://parisstacy.itch.io/physics-machine), [Repo](https://github.com/ParisStacy/Intermediate-Game-Development)
 
 Wuji - [itch](https://cwj.itch.io/dev3) [repo](https://github.com/cwj2099/dev3)
+
+Hatim - [itch](https://hatimb00.itch.io/rubegoldegg) [demo](https://youtu.be/l39WwiiQ-oQ) [github](https://github.com/hatimbenhsain/InterGameDev/tree/main/IntGameDevSep14)
+
 ## HOMEWORK Due Sunday 9/13 7pm EST
 
 
