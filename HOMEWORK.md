@@ -27,6 +27,8 @@ Yifan - https://github.com/SaberMEXO/RMachine itch: https://sabermexo.itch.io/rm
 
 Peter - ["Itch.io"](https://froogy.itch.io/rube-goldberg-machine)
 ["GitHub"](https://github.com/peterseo11/Peter-RubeGoldbergMachine)
+
+Paris - [Itch.io] (https://parisstacy.itch.io/physics-machine) [Repo](https://github.com/ParisStacy/Intermediate-Game-Development)
 ## HOMEWORK Due Sunday 9/13 7pm EST
 
 ### DEVLOG 02:  Read:  Building Thousands of Tiny Interactions Into "Hidden Folks"
