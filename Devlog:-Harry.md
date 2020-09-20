@@ -24,6 +24,6 @@ I would definitely restrain myself with the cost of my production. I worked on a
   
 2020.9.21 Devlog Updated  
 Update Notes:  
-** Of all the physics issues Foddy talks about, are there any you had to confront for this assignment? How'd you handle them?  **  
-
-** What's a game you've played where you've either said, "wow, that physics is great" or "oh my, that physics is exceptionally bad!" and what made it good/bad?**
+**Of all the physics issues Foddy talks about, are there any you had to confront for this assignment? How'd you handle them?**  
+  
+**What's a game you've played where you've either said, "wow, that physics is great" or "oh my, that physics is exceptionally bad!" and what made it good/bad?**
