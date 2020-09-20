@@ -23,7 +23,7 @@ Hongke - [Screen Recording](https://www.youtube.com/watch?v=C6RAgv2Ey60) and [Gi
   
 Harry - [itch.io: Space Toaster](https://portofino.itch.io/space-toaster) [GitHub Repo](https://github.com/Onifotrop/Rube-Goldenburg-Machine)
 
-Yifan - https://github.com/SaberMEXO/RMachine
+Yifan - https://github.com/SaberMEXO/RMachine itch: https://sabermexo.itch.io/rmachine
 
 Peter - ["Itch.io"](https://froogy.itch.io/rube-goldberg-machine)
 ["Github"](
