@@ -38,7 +38,7 @@ Kerby - [Itch](https://kerby.itch.io/juice) and [github](https://github.com/kerb
 
 Masaya - [Shipping Fees Included (Itch.io)](https://captmasaya.itch.io/hw-3-ship) and [GitHub](https://github.com/Masaya-Heywood)
 
-Brydon - [itch (broken)](https://bzhy.itch.io/ol-rube) 
+Brydon - [itch (broken)](https://bzhy.itch.io/ol-rube) and [Video](https://vimeo.com/459993414) and [GitHub](
 
 ## HOMEWORK Due Sunday 9/13 7pm EST
 
