@@ -34,7 +34,7 @@ Wuji - [itch](https://cwj.itch.io/dev3) [repo](https://github.com/cwj2099/dev3)
 
 Hatim - [itch](https://hatimb00.itch.io/rubegoldegg) [demo](https://youtu.be/l39WwiiQ-oQ) [github](https://github.com/hatimbenhsain/InterGameDev/tree/main/IntGameDevSep14)
 
-Cassie - ["Github"] (https://github.com/sassiecassc/RubeGoldbergMachine)
+Cassie - ["Github"](https://github.com/sassiecassc/RubeGoldbergMachine)
 
 Kerby - [Itch](https://kerby.itch.io/juice) and [github](https://github.com/kerbynyu/AsparagusJuice)
 
