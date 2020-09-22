@@ -1,3 +1,14 @@
+## HOMEWORK Due Sunday 9/27 7pm EST
+
+### UNITY ASSIGNMENT:
+Make a treasure hunt quest (2D exploration game with clues and an ending)
+- Implement some kind of game manager singleton to track score / progress
+- sidescroller or a top-down game with 2 min of gameplay and placeholder sprites
+- make simple Camera or complex chase Camera with dead-zone
+- place 3+ triggers to activate buttons, doors, hints, clues, or ending
+- commit and push to a GitHub repo
+
+
 ## HOMEWORK Due Sunday 9/20 7pm EST
 
 ### DEVLOG 03:  Watch:  https://www.youtube.com/watch?v=NwPIoVW65pE
