@@ -1,5 +1,7 @@
 ## HOMEWORK Due Sunday 9/27 7pm EST
 
+### DEVLOG 04: incoming...
+
 ### UNITY ASSIGNMENT:
 Make a treasure hunt quest (2D exploration game with clues and an ending)
 - Implement some kind of game manager singleton to track score / progress
