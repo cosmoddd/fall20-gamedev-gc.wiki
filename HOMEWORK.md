@@ -1,6 +1,9 @@
 ## HOMEWORK Due Sunday 9/27 7pm EST
 
-### DEVLOG 04: incoming...
+### DEVLOG 04: Watch: https://www.youtube.com/watch?v=sw0VfmXKq54  
+
+-Of all the myriad challenges Prince of Persia faced in development, which one do you feel was the most difficult to overcome?
+Prince of Persia lifts from a variety of other mediums.  Are there mediums and influences from other art-forms you aim to use to inform your games?
 
 ### UNITY ASSIGNMENT:
 Make a treasure hunt quest (2D exploration game with clues and an ending)
