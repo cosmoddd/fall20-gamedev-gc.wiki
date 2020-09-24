@@ -1,4 +1,9 @@
 # Sawyer's Devlog <3
+## Homework for 9/27/2020
+I would say that the most fundamental challenge that needed to be worked around was the storage limit. Obviously a game like the original Prince of Persia could be made as a small web game on today's hardware, but at the time of release the storage space on the Apple II was a hard cap on how far the game could be pushed. It required a lot of clever optimization and tricks to reuse old data and scavenge for every possible individual byte from all corners of the hardware.
+
+There are a lot of places from outside of games that I would like to draw from. Music is something that's really important to me, and there are definitely ways to bring that medium into an interactive space. I also think that literature is an underutilized source of inspiration for games. Dune II comes to mind, but beyond that I can't think of many examples. There are a handful of books that I think could translate pretty well to games (and if not well, then it might at least be interesting). House of Leaves is something I've wanted to explore for some time, and I even think there's an interesting game to be made about non-fiction and theory like Manufacturing Consent.
+
 ## Homework for 9/20/2020
 The example that comes to mind for me was tunneling. There are a few sections of my machine that involve objects moving really quickly, which ended up meaning that if a platform or trigger was too thin, the object that was supposed to collide with it would just pass right through. Ultimately my solution was to just make those platforms and triggers thicker, so that when an object moves at a high speed, it would have more space to collide with the platform rather than just teleporting to the other side of it on the next frame. The solution proposed in the video seems exponentially more elegant, so that's something I'll definitely be keeping in mind for the future.
 
