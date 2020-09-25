@@ -16,4 +16,7 @@ Devlog-Sept.20
 
 2.I think Human Fall Flat is probably one of the most famous game examples due to its infamous physics. The game is designed to let the player to have glitchy control over the avatar and other objects. I can be both refreshing and frustrating at the same time. The non-realistic physics is the key of the puzzle solving and platform jumping of the game, by creating trials that might requires multiple attempts to perfectly execute. On the other hand, me personally found this system can be annoying after several hours of playing for a impatient person like me. The fact that we must execute each task in perfect manner due to the glitchy control and physics, otherwise we have to repeat the last several steps, which are already so annoying themselves, makes people want to quit sometimes. 
 
+Devlog-Sept.27
+1. I think the way Mechner talked about how he developed a lifelike character, particularly by trying to execute a smooth series of animation on a Apple II machine, and the inspiring methods he used, is really stunning and it feels like an intimate experience for me personally. I think along the line, all of game developers, and creators in other genres have to come to some obstacles that we simply do not know how or lack the technical capability to solve them right away. Instead, we have to go on the alternative route and get creative. The way Mechner took influence from 
+
 
