@@ -13,6 +13,9 @@ Make a treasure hunt quest (2D exploration game with clues and an ending)
 - place 3+ triggers to activate buttons, doors, hints, clues, or ending
 - commit and push to a GitHub repo
 
+Taiyo - [GitHub Repo](https://github.com/mono2568/HomeWork4Treasure)   
+[itch.io](https://taiyolbanicki.itch.io/homework4)  
+
 
 ## HOMEWORK Due Sunday 9/20 7pm EST
 
