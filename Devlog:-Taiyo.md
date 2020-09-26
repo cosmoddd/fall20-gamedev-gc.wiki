@@ -65,6 +65,6 @@ I am always surprised at how well smash deals with physics. All the characters h
 The most difficult challenge, in my opinion, is simply overcoming the memory restriction.
 In fact, when I individually created an app, even though there is no memory limitation, I notice that the size of my app is larger than other apps which were similar to mine. Larger size app tends to be less downloaded compared to the smaller ones so I had to make the size of my app smaller. This work took me a lot of time which made me think that overcoming memory restriction is one of the hardest problems in game development.
 
-**** Are there mediums and influences from other art-forms you aim to use to inform your games?****
+****Are there mediums and influences from other art-forms you aim to use to inform your games?****
 
 The method I use when I need inspiration is looking up famous quotes and words about the topic which I want to address in my game and expand my initial idea by using the quotes I found.
