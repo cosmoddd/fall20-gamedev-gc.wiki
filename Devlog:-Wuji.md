@@ -2,6 +2,7 @@
 
 The difficulty I felt most difficult in the Prince of Persia development is the race against time. A lot of other difficulties are very challenging, like the storage difficulties and filming difficulties. But them could all be solved, and almost all been solved by technology, great design, and innovations. But the race against time was not solved. The original game end up landing on a dead platform and it was the port, which is not a choice for some other projects, saved the game. The race against time is sort of killing the solutions of the other problems. If you do not have enough time, you wouldn't be able to try out new tech, wouldn't have time to think about smart solutions. And if you ignore the times, it may end of a commercial failure. To me, I think that the only solution to this difficulty is having been commercially successful enough prior to this project
 
+The medium I aim to apply to my works maybe photography as a reference of background and inspiration of level design. Since there's a lot interesting "levels" in real life already.
   
 
 # week3
