@@ -18,6 +18,8 @@ Taiyo - [GitHub Repo](https://github.com/mono2568/HomeWork4Treasure)
 
 Yifan - GitHub (https://github.com/SaberMEXO/TreasureGame) Itch (https://sabermexo.itch.io/treasure-game)
 
+John - [GitHub Repo](https://github.com/warrrlock/Treasure-Hunt---John) && [Itch.io Upload](https://warrrlock.itch.io/greed-is-good-9000)
+
 
 ## HOMEWORK Due Sunday 9/20 7pm EST
 
