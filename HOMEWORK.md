@@ -20,6 +20,8 @@ Yifan - GitHub (https://github.com/SaberMEXO/TreasureGame) Itch (https://saberme
 
 John - [GitHub Repo](https://github.com/warrrlock/Treasure-Hunt---John) && [Itch.io Upload](https://warrrlock.itch.io/greed-is-good-9000)
 
+Paris - [GitHub Repo](https://github.com/ParisStacy/Intermediate-Game-Development) and [Cave Journey Itch.io](https://parisstacy.itch.io/cave-journey)
+
 
 ## HOMEWORK Due Sunday 9/20 7pm EST
 
