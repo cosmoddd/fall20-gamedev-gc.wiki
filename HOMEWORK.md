@@ -24,6 +24,8 @@ Paris - [GitHub Repo](https://github.com/ParisStacy/Intermediate-Game-Developmen
 
 Wuji - [itch](https://cwj.itch.io/dev4) [git](https://github.com/cwj2099/dev4Git)
 
+Hongke - [Slime Adventure(Git repo + Windows executable)](https://github.com/lingluochen/dev-hw4-repo)
+
 
 ## HOMEWORK Due Sunday 9/20 7pm EST
 
