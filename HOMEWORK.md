@@ -34,7 +34,7 @@ Hatim - [itch](https://hatimb00.itch.io/janitorgame) [github](https://github.com
 
 𝑀𝒶𝓈𝒶𝓎𝒶 - [𝒫𝓁𝒶𝒸𝑒𝒽𝑜𝓁𝒹𝑒𝓇 𝒯𝑜𝓅 𝒟𝑜𝓌𝓃 𝒢𝒶𝓂𝑒](https://captmasaya.itch.io/abstract-top-down-game) || [𝑅𝑒𝓅𝑜](https://github.com/Masaya-Heywood/TreasureHunt)
 
-Peter - [Spirits](https://froogy.itch.io/send-them-to-hell)
+Peter - [Send Them to Hell!](https://froogy.itch.io/send-them-to-hell)
 
 ## HOMEWORK Due Sunday 9/20 7pm EST
 
