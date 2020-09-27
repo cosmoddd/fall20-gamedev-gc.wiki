@@ -2,7 +2,7 @@ September 27th 2020
 
 "Rotoscoping" is a word that inspires dread. Be it with modern equipment, or old equipment rotoscoping is still one of the most tedious tasks in the world (in my opinion). Sure not the most physically demanding or whatever, but it's hard to beat for the title of most tedious. Out of all the challenges faced during the game’s development, rotoscoping and the animation work were the most relatable, so I have a better understanding of what the challenge itself felt like.
 
-I'm really interested in incorporating art
+I'm really interested in making random art rather than "proper" games, similar to the artist who's song I used in this week's assignment. The Caretaker's Everywhere at the End of Time is an album that's divided into 6 stages. Over the six and a half hour album, the music begins to distort and morph, becoming less and less familiar and more and more confusing/disturbing as the stages progress. The Caretaker aimed to convey the experience of dementia patients. This type of big project is really what I aspire towards. 
 
 September 20th 2020
 
