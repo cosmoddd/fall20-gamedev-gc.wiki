@@ -22,7 +22,7 @@ John - [GitHub Repo](https://github.com/warrrlock/Treasure-Hunt---John) && [Itch
 
 Paris - [GitHub Repo](https://github.com/ParisStacy/Intermediate-Game-Development) and [Cave Journey Itch.io](https://parisstacy.itch.io/cave-journey)
 
-Wuji - [itch](https://cwj.itch.io/dev4)
+Wuji - [itch](https://cwj.itch.io/dev4) [git](https://github.com/cwj2099/dev4Git)
 
 
 ## HOMEWORK Due Sunday 9/20 7pm EST
