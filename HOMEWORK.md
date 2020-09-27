@@ -26,7 +26,7 @@ Wuji - [itch](https://cwj.itch.io/dev4) [git](https://github.com/cwj2099/dev4Git
 
 Hongke - [Slime Adventure(Git repo + Windows executable)](https://github.com/lingluochen/dev-hw4-repo)
 
-Brydon - ["Everywhere at the End of Time"](https://bzhy.itch.io/everywhere-at-the-end-of-time) 
+Brydon - ["Everywhere at the End of Time"](https://bzhy.itch.io/everywhere-at-the-end-of-time) ["GitHub"](https://github.com/BrydonYao/everywhere_at_the_end_of_time)
 
 
 ## HOMEWORK Due Sunday 9/20 7pm EST
