@@ -1,3 +1,9 @@
+September 27th 2020
+
+"Rotoscoping" is a word that inspires dread. Be it with modern equipment, or old equipment rotoscoping is still one of the most tedious tasks in the world (in my opinion). Sure not the most physically demanding or whatever, but it's hard to beat for the title of most tedious. Out of all the challenges faced during the game’s development, rotoscoping and the animation work were the most relatable, so I have a better understanding of what the challenge itself felt like.
+
+I'm really interested in incorporating art
+
 September 20th 2020
 
 Probably the dumbest experience I had with Unity today, was mostly done with the machine left it for a while... finished up and then noticed I needed to switch platforms to WebGL to build. Did that, everything broke. The WebGL version just stays at my second to last camera, doesn't start at the main camera for some reason. So I tried to switch the platform back and the same thing happens, I didn't even get an actual video of the machine. Biggest L of the month. 
