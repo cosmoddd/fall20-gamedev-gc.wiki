@@ -32,7 +32,7 @@ Sawyer - ["Apple Quest Unlimited"](https://sawybean.itch.io/apple-quest-unlimite
 
 Hatim - [itch](https://hatimb00.itch.io/janitorgame) [github](https://github.com/hatimbenhsain/InterGameDev/tree/main/intGameDev21Sep) 
 
-𝑀𝒶𝓈𝒶𝓎𝒶 - [Placeholder Top Down Game](https://captmasaya.itch.io/abstract-top-down-game) || [Repo](https://github.com/Masaya-Heywood/TreasureHunt)
+𝑀𝒶𝓈𝒶𝓎𝒶 - [𝒫𝓁𝒶𝒸𝑒𝒽𝑜𝓁𝒹𝑒𝓇 𝒯𝑜𝓅 𝒟𝑜𝓌𝓃 𝒢𝒶𝓂𝑒](https://captmasaya.itch.io/abstract-top-down-game) || [𝑅𝑒𝓅𝑜](https://github.com/Masaya-Heywood/TreasureHunt)
 
 ## HOMEWORK Due Sunday 9/20 7pm EST
 
