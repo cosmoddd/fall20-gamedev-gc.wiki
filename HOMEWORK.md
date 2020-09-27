@@ -30,6 +30,7 @@ Brydon - ["Everywhere at the End of Time"](https://bzhy.itch.io/everywhere-at-th
 
 Sawyer - ["Apple Quest Unlimited"](https://sawybean.itch.io/apple-quest-unlimited) + [Git Repo](https://github.com/Sawybeans/AppleQuestUnlimited)
 
+Hatim - [itch](https://hatimb00.itch.io/janitorgame) [github](https://github.com/hatimbenhsain/InterGameDev/tree/main/intGameDev21Sep) 
 
 ## HOMEWORK Due Sunday 9/20 7pm EST
 
