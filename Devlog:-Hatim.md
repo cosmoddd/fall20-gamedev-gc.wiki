@@ -1,3 +1,10 @@
+### Devlog 04: https://www.youtube.com/watch?v=sw0VfmXKq54 - September 27th
+
+Not having a graphic editing tool and a graphics engine and having to write every pixel’s position probably wasn’t the most difficult part to overcome, but it still sounds like it was really bothersome. As someone who thinks a lot visually, I imagine not being able to directly edit an image and having to go pixel by pixel to limit me a lot in my creative process.
+
+I’ve always been a mythology nerd so it’s definitely something that I would love incorporating in my games. I’m currently working on a fantasy world with its own original pantheon (a god of death, change, growth, etc) and a creation myth that involves a spider and a fly. For now, these characters have mainly lived in my comics, but I’d like to make a game that features the in the future.
+
+
 ### Devlog 03: https://www.youtube.com/watch?v=NwPIoVW65pE - September 20th
 
 The problem that bothered me the most while working on my Rube Goldberg machine was the inconsistency of the physics engine; every time I started up my project and pressed the spacebar again, the resulting interactions would be slightly different, throwing me in a cycle of micro-adjustments, things working until they stop working again, more adjustments, etc. I can’t really say that I fixed this but I tried my best to minimize it by restraining movement so that there’d be as little randomness involved as possible (by adding borders for example). I really wanted to keep some of the more fun yet risky stuff though, so my system still only works like 25% of the time  (I was lucky to record a perfect iteration on my first attempt). Another potential fix could’ve been to stop all physics until the spacebar is pressed to make sure everything always starts at the same time, but I couldn’t figure out how to do that.
