@@ -1,3 +1,9 @@
+# week4
+
+The difficulty I felt most difficult in the Prince of Persia development is the race against time. A lot of other difficulties are very challenging, like the storage difficulties and filming difficulties. But them could all be solved, and almost all been solved by technology, great design, and innovations. But the race against time was not solved. The original game end up landing on a dead platform and it was the port, which is not a choice for some other projects, saved the game. The race against time is sort of killing the solutions of the other problems. If you do not have enough time, you wouldn't be able to try out new tech, wouldn't have time to think about smart solutions. And if you ignore the times, it may end of a commercial failure. To me, I think that the only solution to this difficulty is having been commercially successful enough prior to this project
+
+  
+
 # week3
 
 I actually met the problem of "glitching" with too high speed in my project. And all two glitches occurred around balls (guess due to their small collide box). The first one was fixed by simply reducing the speed. The second one was sort of more complex: the ball was in a cart, and when the car crushed, the ball sucked into the car due to the high speed of difference. Since the speed of the car can't change due to some "game play" reason, the bug was finally fixed when I learned that unity have to option of continuous collision
