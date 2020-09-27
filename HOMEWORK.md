@@ -16,6 +16,8 @@ Make a treasure hunt quest (2D exploration game with clues and an ending)
 Taiyo - [GitHub Repo](https://github.com/mono2568/HomeWork4Treasure)   
 [itch.io](https://taiyolbanicki.itch.io/homework4)  
 
+Yifan - GitHub (https://github.com/SaberMEXO/TreasureGame) Itch (https://sabermexo.itch.io/treasure-game)
+
 
 ## HOMEWORK Due Sunday 9/20 7pm EST
 
