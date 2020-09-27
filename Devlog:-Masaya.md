@@ -13,3 +13,10 @@ I don't think I'm controversial in saying that creative constraints feel bad to 
 
 ***
 I think Foddy's video is very educational about the challenges of trying to wrangle physics in games. Many popular games of the past decade have featured some sort of way that the player can play with physics, and it looks like that type of play is here to stay. From Skyrim to Mario, every game uses physics in its own unique way to enrich the experience. Though the difficulties of handling a physics simulation crop up in every game, no matter the team's size and budget. In some games, its easier to pinpoint what is wrong with its physics, such as in Big Rigs Over The Road Racing, which Foddy had shown as an example of a physics failure. In that game, players were set up with the expectation of driving big trucks real fast and with a realistic interaction with world objects. Instead, the player gets no physics and can drive through obstacles and reverse backward at 2000MPH. Ironically, these physics are so bad that they propel the game into a quality similar to the movie "The Room," where it's so bad and laughable that it becomes enjoyable to mess around with all the yuckiness.  
+
+## Prince of Persia - 9/27/2020
+
+***
+I think the most difficult challenge to overcome in this situation was the memory limit and how it made the designer feel pigeonholed into developing his game a certain way. The combat which his colleague begged for and which he states is one of the core components of the Prince of Persia series could have never existed if he hadn't put his mind to solve what seemed to be an insurmountable problem. This was a difficulty that acted as a creative roadblock just as much as a technical one. Limiting yourself to one idea might cause you to miss out on great potential in your game and might even divert you from yourself. 
+
+Additionally, the way that some visuals were created from real-life stills is something that I've experimented with before and is very cool to me. Seeing it turn out so nice in a game so old increases my confidence in using it for art and animation. 
