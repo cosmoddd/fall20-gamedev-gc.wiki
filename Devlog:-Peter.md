@@ -15,4 +15,10 @@ Definitely going for that floaty feeling by using no mass. In the final camera s
  
 I personally loved the movement/physics in csgo. It wasn’t necessarily known for its realistic physics, but because it was so unrealistic it was so entertaining. Such things as bunny hopping and surfing allow for new ways for players to play the game. The bunny hop, for example, was a way of manipulating air strafing to gain velocity.  Bunny hopping allowed for experienced players to reach hold points quicker to gain advantages on their enemy. In real life this would simply be impossible, gaining insane velocity through consistent jumping and strafing sound ludicrous. But it truly was fun doing bhop races and surfing in csgo. 
 
+## Devlog 3 - 9/27/2020
+
+***
+I think the most difficult challenge Jordan Mechner had to overcome was the process of creating a fluid animation. Although the idea itself may not be as complex or nuanced, Mechner takes frame animation to its extents. To create this smooth animation, he used his brother’s movements filmed on camera as his reference. Then, Mechner took photos of the video with a film camera, capturing each frame of his movement. Due to the lack of advancement in technology, Mechner went through a tedious process to achieve his vision. It truly is a remarkable feat for him to spend hours throughout that grueling process. 
+What influences my games are stop motion animations and collages. I always appreciated the rough and rigid movements of stop motions. These types of animations gave off a certain charm to the characters almost as if they were being puppeteered. But this is what interests me and my games, I want them to have a feeling of irregularity. The ideal game for in my vision would have to be a collage that is interactable because within the chaos you can make discoveries.    
+
 
