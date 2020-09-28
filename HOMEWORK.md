@@ -40,6 +40,8 @@ Cassie - [Soothe the Boo](https://sassiecassc.itch.io/soothe-the-boo) [github](h
 
 Donovan - [Cube Slam](https://nycelly.itch.io/cube-slam-assignment-2)
 
+Kerby - [[Itch] Draft](https://github.com/kerbynyu/midterm-host)
+
 ## HOMEWORK Due Sunday 9/20 7pm EST
 
 ### DEVLOG 03:  Watch:  https://www.youtube.com/watch?v=NwPIoVW65pE
