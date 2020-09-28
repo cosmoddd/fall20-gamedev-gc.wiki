@@ -36,7 +36,7 @@ Hatim - [itch](https://hatimb00.itch.io/janitorgame) [github](https://github.com
 
 Peter - [Send Them to Hell!](https://froogy.itch.io/send-them-to-hell)
 
-Cassie - ["Soothe the Boo"](https://sassiecassc.itch.io/soothe-the-boo) [github](https://github.com/sassiecassc/2D-Treasure-Hunt)
+Cassie - [Soothe the Boo](https://sassiecassc.itch.io/soothe-the-boo) [github](https://github.com/sassiecassc/2D-Treasure-Hunt)
 
 ## HOMEWORK Due Sunday 9/20 7pm EST
 
