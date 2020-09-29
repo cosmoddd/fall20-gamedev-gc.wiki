@@ -1,3 +1,15 @@
+## HOMEWORK Due Sunday 10/4 7pm EST
+
+Creatively elaborate on treasure hunt prototype into a midterm project prototype
+
+- design and prototype a new mechanic / interaction  using a Raycast technique discussed in Monday's class
+- no UI allowed, if you want buttons then practice coding your own (using ScreenpointToRay code recommended)
+- basic sprint planning and player stories
+- begin prototyping a new level
+- commit and push to GitHub (no Itch build - homework submission will be based on most recent git commit)
+
+
+
 ## HOMEWORK Due Sunday 9/27 7pm EST
 
 ### DEVLOG 04: Watch: https://www.youtube.com/watch?v=sw0VfmXKq54  
