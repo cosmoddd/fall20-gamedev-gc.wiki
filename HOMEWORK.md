@@ -1,5 +1,6 @@
 ## HOMEWORK Due Sunday 10/4 7pm EST
 
+### UNITY ASSIGNMENT:
 Creatively elaborate on treasure hunt prototype into a midterm project prototype
 
 - design and prototype a new mechanic / interaction  using a Raycast technique discussed in Monday's class
