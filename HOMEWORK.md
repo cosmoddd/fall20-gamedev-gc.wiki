@@ -9,7 +9,7 @@ Creatively elaborate on treasure hunt prototype into a midterm project prototype
 - begin prototyping a new level
 - commit and push to GitHub (no Itch build yet - homework submission will be based on most recent git commit)
 
-Reading: TBD
+Reading: TBD 
 Full Mid-Term Rubric: TBD
 
 ## HOMEWORK Due Sunday 9/27 7pm EST
