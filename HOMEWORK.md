@@ -3,13 +3,14 @@
 ### UNITY ASSIGNMENT:
 Creatively elaborate on treasure hunt prototype into a midterm project prototype
 
-- design and prototype a new mechanic / interaction  using a Raycast technique discussed in Monday's class
-- no UI allowed, if you want buttons then practice coding your own (using ScreenpointToRay code recommended)
-- basic sprint planning and player stories
+- design and prototype a new mechanic / interaction using a Raycast technique discussed in Monday's class
+- no interactive UI allowed, if you want buttons then practice placing and coding your own (ScreenpointToRay code recommended)
+- basic planning for overall project and the game's 'story'
 - begin prototyping a new level
-- commit and push to GitHub (no Itch build - homework submission will be based on most recent git commit)
+- commit and push to GitHub (no Itch build yet - homework submission will be based on most recent git commit)
 
-
+Reading: TBD
+Full Mid-Term Rubric: TBD
 
 ## HOMEWORK Due Sunday 9/27 7pm EST
 
