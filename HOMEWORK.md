@@ -9,7 +9,14 @@ Creatively elaborate on treasure hunt prototype into a midterm project prototype
 - begin prototyping a new level
 - commit and push to GitHub (no Itch build yet - homework submission will be based on most recent git commit)
 
-Reading: TBD 
+### DEVLOG 3: A visit to ID SOFTWARE 1993 https://www.youtube.com/watch?v=Q65xJfVkiaI
+
+-  What's your take on the office that DOOM was created in and its general ambience?
+-  At 9:36 we get the reveal - Doom in development! What do you notice about John Romero's playthrough/ what he talks about, what he points out, how people react?
+-  Anything you can relate to what's happening throughout this video with your own development experiences so far? Conversely, what's completely un-relatable?
+-  What would be your ideal work space and development environment?
+
+
 Full Mid-Term Rubric: TBD
 
 ## HOMEWORK Due Sunday 9/27 7pm EST
