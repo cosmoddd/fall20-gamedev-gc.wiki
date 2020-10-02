@@ -1,3 +1,7 @@
+**DEVLOG 04: "Visiting id Software" -- for 10/04/2020**
+***
+
+
 **DEVLOG 04: "Prince of Persia" -- for 09/27/2020**
 ***
 I think the most difficult challenge during the development of Prince of Persia was designing through memory limitation. When it came to fully realizing his vision for the game, Jordan Mechner had to constantly consider the amount of memory being used to create the game's assets. Since he directed a lot of the design through the visuals and overall presentation of the game, the memory for other elements he could add became limited and could not be added to the game. Ultimately, the game felt flat and wasn't fun to play. Though I think this limitation in Mechner's development of Prince of Persia has allowed him to adjust his vision for the betterment of the game. As this brought about the introduction of Shadow Man, and with Shadow Man, it allowed for combat to appear in his game (as suggested by his colleague, Tomi Pierce). Thankful for us in game development today, we have an abundance of data memory to use in order to fully realize our vision for our ideas, though, optimization is still a very valuable thing to account in our work.
