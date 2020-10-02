@@ -1,6 +1,10 @@
 **DEVLOG 04: "Visiting id Software" -- for 10/04/2020**
 ***
+I really enjoyed witnessing the overall "chill" and "free flowing" ambiance that the id Software had in the video. Especially seeing the wide open area of the office (1:00) where the workspace is spread out and people were playing games and just sort of relaxing in the office. It seemed more like a "get-together" than an office space which is quite interesting. 
 
+When watching John Romero play through Doom's early build, the way he talked about the game took on a tone of a "tech demo" where he was showing off all the cool interactions that can take place in Doom's engine. For instance, Romero points out how enemies can also shoot each other, dead bodies will slide down stairs and also how shooting barrels can cause area of effect damage. As he was showing off the different features of the game, one comment from a person watching him asked "do you ever shoot some of them and don't shoot them enough so they can get back up and come at you?" I think this kind of comment is quite fascinating as it comes from an audience of the game. It shows that, as they are watching the different sorts of interactions in the game, their imagination suggests ideas to them and starts building expectations for what they can do. 
+
+I think the overall "playtesting" experience of Doom was quite relatable, especially when I show off some game prototypes/demos to my friends and family. That environment of "over the shoulder" testing is very familiar to me and especially how I talk about what is in my game and how I made it is quite similar to what Romero was doing in the video. What is un-relatable to me however is taking that sort of testing environment and 
 
 **DEVLOG 04: "Prince of Persia" -- for 09/27/2020**
 ***
