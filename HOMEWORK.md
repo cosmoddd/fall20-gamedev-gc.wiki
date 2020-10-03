@@ -9,6 +9,8 @@ Creatively elaborate on treasure hunt prototype into a midterm project prototype
 - begin prototyping a new level
 - commit and push to GitHub (no Itch build yet - homework submission will be based on most recent git commit)
 
+Peter - [GitHub repo](https://github.com/peterseo11/Midterm-Project)
+
 ### DEVLOG 3: A visit to ID SOFTWARE 1993 https://www.youtube.com/watch?v=Q65xJfVkiaI
 
 -  What's your take on the office that DOOM was created in and its general ambience?
