@@ -68,3 +68,24 @@ In fact, when I individually created an app, even though there is no memory limi
 ****Are there mediums and influences from other art-forms you aim to use to inform your games?****
 
 The method I use when I need inspiration is looking up famous quotes and words about the topic which I want to address in my game and expand my initial idea by using the quotes I found.
+
+
+# # Devlog 05: "A visit to ID SOFTWARE" 2020/10/04_
+
+****What's your take on the office that DOOM was created in and its general ambience?****
+
+I feel the office had a very at home and a free atmosphere. 
+I also liked that the workspaces are very close to each other, which makes it easier to share ideas and be in touch with other games.
+
+****At 9:36 we get the reveal - Doom in development! What do you notice about John Romero's playthrough/ what he talks about, what he points out, how people react?****
+
+One thing which really stood out to me is how he was genuinely having fun with his level while his playthrough, proudly showing the different elements such as the hidden rooms in his game. I think it is often the case that the game designer gets bored in their own game since the designer has to play the game over and over, so I thought that was very interesting. Also, I loved how the people watching the playthrough were amazed by things that people now won't get amazed. For example, the landscape such as the mountains in the game and the lighting in the game. This makes me think about how people's expectations of the game have changed in the past ten years.
+
+****Anything you can relate to what's happening throughout this video with your own development experiences so far? Conversely, what's completely un-relatable?****
+
+Finding bugs during playthrough is definitely a thing I can relate to. I think it is easier to find bugs in playthrough than playing the game by yourself since people around you tend to let you make decisions which you will usually not think of.
+I think one thing that is unrelated to my development environment is developing a game with other peoples in the room since I usually develop the game in my room by myself.
+
+****What would be your ideal work space and development environment?****
+
+I think my ideal working environment is switching between working with others and working by myself, depending on the phase of the development.
