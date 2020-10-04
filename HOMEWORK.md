@@ -18,7 +18,7 @@ John - [GitHub Repo](https://github.com/warrrlock/Greed-Is-Good---Part-2-Raycast
 
 Hongke - [git](https://github.com/lingluochen/dev-hw5-repo)
 
-Yifan - [gitUpdate]（https://github.com/SaberMEXO/TreasureGame）
+Yifan - [git](https://github.com/SaberMEXO/TreasureGame)
 
 ### DEVLOG 3: A visit to ID SOFTWARE 1993 https://www.youtube.com/watch?v=Q65xJfVkiaI
 
