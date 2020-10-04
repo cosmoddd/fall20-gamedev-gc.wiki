@@ -1,3 +1,12 @@
+# week5
+I was not only surprised by the environment of the studio but also the differences between that and nowadays. In the record the studio was not only very "casual" on the appearance, but the atmosphere looks pretty sweat as well. And that was the place where a "triple A" game born at that time. I feels that even some students group working atmosphere will be stricter than the id software.
+
+John Romero revealed many aspect of the game. He played trough and introduced not only the gameplay, but also many technical elements like bugs and technics used. He also introduced some secret of the game and the design statements. The reactions of the others, however, seems to be most hyped when it comes to some interesting details, like the falling from the stair moment.
+
+The play through reminded me my demonstration experiences, which is sort of different. When I'm playin the game as demonstration, I usually do some actions that pretend that I'm a newbie to show different cases.
+
+I think the
+
 # week4
 
 The difficulty I felt most difficult in the Prince of Persia development is the race against time. A lot of other difficulties are very challenging, like the storage difficulties and filming difficulties. But them could all be solved, and almost all been solved by technology, great design, and innovations. But the race against time was not solved. The original game end up landing on a dead platform and it was the port, which is not a choice for some other projects, saved the game. The race against time is sort of killing the solutions of the other problems. If you do not have enough time, you wouldn't be able to try out new tech, wouldn't have time to think about smart solutions. And if you ignore the times, it may end of a commercial failure. To me, I think that the only solution to this difficulty is having been commercially successful enough prior to this project
