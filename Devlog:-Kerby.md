@@ -1,3 +1,13 @@
+**Doom (10/05/2020)**
+
+It generally seems like a space optimised for creatives, and the people who work there. it's personal, maybe a bit messy but it does the job. But also the shared spaces like the pool table give an opportunity for the employees to socialise, relax and get away from coding (or whatever else). I forgot exactly where it came from, but it reminds me when someone told me that when stuck in game development, don't just stare at the screen. Get away from it, and play more games. Get new ideas. But it also seems like a close knit and tight environment where everyone seems close to one another. 
+
+One of the things I noticed about John Romero's playthrough is at the start when he can immediately point out bugs that others barely notice, as well as knowing the most efficient way to go through the course and killing NPC's with such efficiency. It reminds me of just generally getting a little too familiar with my own games, which sometimes causes us to overlook and underlook a lot of details because we know how the intention of the game works a little too well, compared to someone who has just picked up a game. Which I suppose is one of the reasons playtesting is so important. 
+
+His way or presenting his playthrough reminds me a bit of my own. I can't help but point out, wince and notice the flaws as a playthrough or things I wanted to do but couldn't because of time. 
+
+For me my ideal work space and development environment is someplace where I'm surrounded by people that I can depend on and ask for help and advice, but also have enough space to enjoy peace and quiet. I feel like I work optimally in a room by myself, as I could potentially well do whatever i need to do without worrying about others to get the task done (But also I just really like playing music out loud). A cool room with big glass windows would be nice~ but hmm we'll have to see about the odds of that. 
+
 **Prince of Persia (09/26/2020)** 
 
 I found it really interesting that he said what made his game special was the constraints on it. Because of the constraints they had on memory and space, the only solution was to create shadowman. Because they couldn't create more mainstream like obstacles, it made it more special and more meaningful, and different than other games created in that error. In his words it become more "deep and satisfying". I feel like being able to stick to something for so long, and wanting to keep to your original vision despite the outcome can be very difficult sometimes. But at the same time it can be really rewarding. Not only in terms of game development, but also just in life in general. A lot of what makes games special, is their unique visions of the creators. And because they stuck to them. 
