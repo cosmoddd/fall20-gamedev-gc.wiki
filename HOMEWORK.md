@@ -24,7 +24,7 @@ Kerby - [github](https://github.com/kerbynyu/midterm-host)
 
 Sawyer - [Github repo](https://github.com/Sawybeans/AppleQuestUnlimited)
 
-### DEVLOG 5: A visit to ID SOFTWARE 1993 https://www.youtube.com/watch?v=Q65xJfVkiaI
+### DEVLOG 05: A visit to ID SOFTWARE 1993 https://www.youtube.com/watch?v=Q65xJfVkiaI
 
 -  What's your take on the office that DOOM was created in and its general ambience?
 -  At 9:36 we get the reveal - Doom in development! What do you notice about John Romero's playthrough/ what he talks about, what he points out, how people react?
