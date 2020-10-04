@@ -37,12 +37,12 @@ Definitely the technical issues. Same thing I encountered during my Pixel Protot
 Not for this week's assignment. But I do get inspired by many other art forms. _I can't think of any specific examples for now. This page will be updated soon._  
   
 `2020.10.4 Devlog Updated`  
-Update Notes:
-*** What's your take on the office that DOOM was created in and its general ambience?  **
+Update Notes:  
+* **What's your take on the office that DOOM was created in and its general ambiance?**  
 It feels like the old MAGNET except there's no killer queen machine. You see the area where people gather around and try new stuff(that Alladin game!), and there's the workspace where many people sit together with their computers, then there're rooms for individuals. The atmosphere is chill and relaxing. But it's definitely more "Office" than MAGNET. Especially when we enter Bobby Prince's room for DOOM audio, if u didn't tell me that's for DOOM, I would guess that's a room for some professional music composer, but I wouldn't guess it's used for a video game.  
-*** At 9:36 we get the reveal - Doom in development! What do you notice about John Romero's playthrough/ what he talks about, what he points out, how people react?  **
+* **At 9:36 we get the reveal - Doom in development! What do you notice about John Romero's playthrough/ what he talks about, what he points out, how people react?**  
 So Romero kept pointing out some bugs everyone can see in the demo, some are explicit, some aren't if he didn't tell. And he kinda explains some cool things the demo shows, like you can shoot the barrels and they explode then kill enemies around them, the people watching Romero doing that was like "woooow, that's dope!" And they're also being responsive to the background music, some lighting design, etc. They're surely excited by this cool game.  
-*** Anything you can relate to what's happening throughout this video with your own development experiences so far? Conversely, what's completely un-relatable?  **
+* **Anything you can relate to what's happening throughout this video with your own development experiences so far? Conversely, what's completely un-relatable?**  
 There's this moment when Romero was controlling the character, taking an elevator, and then he bugged into the walls. And that's not like those bugs where he calls out "This is a bug", it's an accident when displaying the demo tho others. This is something I've run into, it was displaying a prototype in a previous class. We were using someone else's computer to clone our game repo and run our build, but some bug happened, and unlike Romero, we couldn't keep playing with that bug, so we had to stop displaying and fix the bug in class.  But I would never tell the audience about my secret hidden room to them. They would still say "cool" when they saw me open it, but the excitement would be much higher if they figured it out themselves.  
-*** What would be your ideal workspace and development environment? ** 
+* **What would be your ideal workspace and development environment?**  
 DARK, DARK, DARK! I'm somehow like a cockroach, so yeah I prefer darkness. I would be willing to put in tons of effort on decorating the workspace so it looks definitely not like an office. There should be a dynamic public space for people to discuss, exchange opinion, chill together, play games, and enjoy the food. Also there should be a quiet private space for everyone to sit down and do there work. Having cats is a MUST.
