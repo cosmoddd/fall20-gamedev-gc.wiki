@@ -28,6 +28,8 @@ Masaya - [Git in here and look at my game](https://github.com/Masaya-Heywood/Tre
 
 Hatim - [github repo](https://github.com/hatimbenhsain/InterGameDev/tree/main/intGameDev21Sep)
 
+Cassie [git](https://github.com/sassiecassc/2D-Treasure-Hunt)
+
 ### DEVLOG 05: A visit to ID SOFTWARE 1993 https://www.youtube.com/watch?v=Q65xJfVkiaI
 
 -  What's your take on the office that DOOM was created in and its general ambience?
