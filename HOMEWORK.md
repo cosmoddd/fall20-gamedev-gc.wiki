@@ -16,6 +16,8 @@ Taiyo - [GitHub Repo](https://github.com/mono2568/GameDevMidtermProject)
 
 John - [GitHub Repo](https://github.com/warrrlock/Greed-Is-Good---Part-2-Raycast-Edition)
 
+Hongke - [git](https://github.com/lingluochen/dev-hw5-repo)
+
 ### DEVLOG 3: A visit to ID SOFTWARE 1993 https://www.youtube.com/watch?v=Q65xJfVkiaI
 
 -  What's your take on the office that DOOM was created in and its general ambience?
