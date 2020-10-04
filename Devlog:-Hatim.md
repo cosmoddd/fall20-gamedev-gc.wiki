@@ -1,3 +1,10 @@
+### Devlog 05: A visit to ID SOFTWARE 1993: https://www.youtube.com/watch?v=Q65xJfVkiaI - October 4th
+
+Using an asset as a placeholder mid-development until you make the rest of them - aka the part with the chainsaw making gun noises - is a pretty relatable experience. A lot of times during my development though, I end up running out of time and leaving out those “placeholders” in the final experience. I wonder if the team who worked on DOOM faced similar issues and how many of the stuff that’s in the game today was only meant to be temporary. 
+
+My ideal work environment would have a lot of natural light. It would be pet-friendly and my friends would be around so that I can always take breaks to bother them. There would be a lot of snacks and tea, and a KFC nearby. 
+
+
 ### Devlog 04: https://www.youtube.com/watch?v=sw0VfmXKq54 - September 27th
 
 Not having a graphic editing tool and a graphics engine and having to write every pixel’s position probably wasn’t the most difficult part to overcome, but it still sounds like it was really bothersome. As someone who thinks a lot visually, I imagine not being able to directly edit an image and having to go pixel by pixel to limit me a lot in my creative process.
