@@ -5,7 +5,7 @@ John Romero revealed many aspect of the game. He played trough and introduced no
 
 The play through reminded me my demonstration experiences, which is sort of different. When I'm playin the game as demonstration, I usually do some actions that pretend that I'm a newbie to show different cases.
 
-I think the
+I prefer an environment that is sort of casual but always having a strong supervisor, since I'm not good at time management. 
 
 # week4
 
