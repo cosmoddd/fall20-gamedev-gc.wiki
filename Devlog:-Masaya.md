@@ -25,3 +25,5 @@ Additionally, the way that some visuals were created from real-life stills is so
 
 ***
 I think that Id's software's office is chaotic. This doesn't mean that its a bad thing, though. This format helped charge the studio into the limelight as the geniuses behind the first-ever Doom game. Personally, I wouldn't find it very nice to work in at long sittings since it feels like there's too much going on all the time. I like to focus on what I'm doing with little distraction. The more people around that are unfocused, the more likely I'm going to get out of my work mindset (this is especially true if I'm coding). That being said, it looks like its late in the day and everybody is starting to relax for the day, which is nice. It probably isn't so hectic during the day. The biggest takeaway is that the founders knew that creating a fun experience requires creators to have fun.
+
+Also, [why was this part so creepy?](https://www.youtube.com/watch?v=NjW-xyTdaVM&feature=youtu.be)
