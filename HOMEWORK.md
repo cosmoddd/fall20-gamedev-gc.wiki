@@ -14,6 +14,8 @@ Peter - [GitHub repo](https://github.com/peterseo11/Midterm-Project)
 Taiyo - [GitHub Repo](https://github.com/mono2568/GameDevMidtermProject)   
 [itch.io](https://taiyolbanicki.itch.io/taiyo-homework5)  
 
+John - [GitHub Repo](https://github.com/warrrlock/Greed-Is-Good---Part-2-Raycast-Edition)
+
 ### DEVLOG 3: A visit to ID SOFTWARE 1993 https://www.youtube.com/watch?v=Q65xJfVkiaI
 
 -  What's your take on the office that DOOM was created in and its general ambience?
