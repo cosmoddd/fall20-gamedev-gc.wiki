@@ -1,4 +1,4 @@
-**DEVLOG 04: "Visiting id Software" -- for 10/04/2020**
+**DEVLOG 05: "Visiting id Software" -- for 10/04/2020**
 ***
 I really enjoyed witnessing the overall "chill" and "free flowing" ambiance that the id Software had in the video. Especially seeing the wide open area of the office (1:00) where the workspace is spread out and people were playing games and just sort of relaxing in the office. It seemed more like a "get-together" than an office space which is quite interesting. 
 
