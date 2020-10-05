@@ -20,5 +20,5 @@
 - Playtest feedback for other student’s games.  
 - Respond to feedback for final submission.
 
-## Build Submission Due Date: Sunday October 18th 7pm
-## Playtest + QA Test - Monday October 19th 10am
+## Build Submission Due Date: Sunday October 18th 7pm EST
+## Playtest + QA Test - Monday October 19th 10am EST
