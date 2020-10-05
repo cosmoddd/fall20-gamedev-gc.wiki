@@ -34,6 +34,8 @@ Wuji - [git, no stand alone yet](https://github.com/cwj2099/dev5Git)
   
 Harry - [Github Repo](https://github.com/Onifotrop/Ziggy-mk2)
 
+Paris - [Github Repo](https://github.com/ParisStacy/Intermediate-Game-Development)
+
 ### DEVLOG 05: A visit to ID SOFTWARE 1993 https://www.youtube.com/watch?v=Q65xJfVkiaI
 
 -  What's your take on the office that DOOM was created in and its general ambience?
