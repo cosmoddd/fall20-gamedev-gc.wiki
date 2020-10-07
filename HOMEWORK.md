@@ -28,7 +28,7 @@ Masaya - [Git in here and look at my game](https://github.com/Masaya-Heywood/Tre
 
 Hatim - [github repo](https://github.com/hatimbenhsain/InterGameDev/tree/main/intGameDev21Sep)
 
-Cassie - [git](https://github.com/sassiecassc/2D-Treasure-Hunt)
+Cassie - [git](https://github.com/sassiecassc/Midterm-2)
 
 Wuji - [git, no stand alone yet](https://github.com/cwj2099/dev5Git)
   
