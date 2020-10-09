@@ -1,3 +1,20 @@
+## HOMEWORK Due Sunday 10/11 7pm EST
+
+### UNITY ASSIGNMENT:
+One week to go on the assignment!  Continue working, making sure you hit all the points in the rubric.  Post updated links below:
+
+_Your Github Link goes here..._
+
+### DEVLOG 05
+https://gunmetalarcadia.com/wordpress/10-things-i-learned-in-one-year-of-keeping-a-devlog/
+
+- which of those 10 things resonates with you? why?
+- write a 100-150 word devlog entry about your midterm project:
+    + what did you do last week?
+    + what are you going to do next? do you have any concerns?
+    + how do you feel about your progress so far?
+___
+
 ## HOMEWORK Due Sunday 10/4 7pm EST
 
 ### UNITY ASSIGNMENT:
