@@ -5,7 +5,7 @@ One week to go on the assignment!  Continue working, making sure you hit all the
 
 _Your Github Link goes here..._
 
-### DEVLOG 05
+### DEVLOG 06
 https://gunmetalarcadia.com/wordpress/10-things-i-learned-in-one-year-of-keeping-a-devlog/
 
 - which of those 10 things resonates with you? why?
