@@ -6,6 +6,7 @@ One week to go on the assignment!  Continue working, making sure you hit all the
 _Your Github Link goes here..._
 
 Taiyo - [GitHub Repo](https://github.com/mono2568/GameDevMidtermProject)
+
 John - [GitHub Repo](https://github.com/warrrlock/Greed-Is-Good---Part-2-Raycast-Edition)
    
 ### DEVLOG 06
