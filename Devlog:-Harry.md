@@ -52,7 +52,7 @@ Update Noted:
 **Which of those 10 things resonates with you? why?**  
 I also can't estimate any tasks! When I was working on pico-8 prototypes last semester, I tried to schedule my time in advance several times: I write down my plan and potential solutions for some function in the game and estimate the time they might take. But every time they took much longer than I expected, and I always run into problems in coding. So what I did is I tried to start as early as possible, maximize the time I spent on the prototypes so I don't run overtime. Plus, I'm not some kinda guy that would follow a schedule based on estimated time on each task.  
 "Keeping a devlog forces me to schedule my time better" does catch my eye. I thought devlog is a thing that you can have when you have process in the development, if you don't, there's no need for writing a devlog. But using devlog as a way to force yourself to proceed is interesting.  
-Last week, I was able to add three prefabs:
+* Last week, I was able to add three prefabs:
 * The elevator, where you can either set as moving upward or downward, with a public float to set the moving distance.  
 * The forcefield, where it can create a force that affect the player. Oh ok, I just I realized I can use the effector component to do the same thing...  
 * The Button, can be connect to different prefabs, to trigger them.  
@@ -60,5 +60,5 @@ Last week, I was able to add three prefabs:
 And I fixed some bugs:  
 * I had to move the raycast to the button of the box colliders so as not to detect himself, but now with the help of layer mask I don't need to have it anymore.  
 * I fixed the bug where my second raycast can't detect my forcefield object.  
-Others: my prototype is now going to be a puzzle-solving level with some tutorial of how to use the objects in the game, then combine them to make a puzzle to solve so as to collect the obj in the game. When several of them are collected, win state.  
-Since the final project is due next week, I'll start making sprites and animations from now and gradually put them into the game, but my priority rn is to make my level playable.
+* Others: my prototype is now going to be a puzzle-solving level with some tutorial of how to use the objects in the game, then combine them to make a puzzle to solve so as to collect the obj in the game. When several of them are collected, win state.  
+* Since the final project is due next week, I'll start making sprites and animations from now and gradually put them into the game, but my priority rn is to make my level playable.
