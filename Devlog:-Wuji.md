@@ -1,3 +1,13 @@
+# week6
+For the 10 things in the article, I strongly agree with the "animated gifs are the best". Though I do not use gif, I did recorded many screen shot of my working progress in mp4 last summer, and sharing them to the teammates are some of the proudest moment I have. More importantly, I got so many direct feed backs from both teammates and non teammates after their view on the videos. Sometimes just watching those videos myself is enjoying and could give me some inspiration as well.
+
+Assignment progress:
+I did two things to my project last week: replacing the skeleton animation with sprite animation, changing the hook system to the sword system.
+For the first thing, the challenge was adjusting the pivot point of each animation. Since I can't use sprite editor on a group of sprite which formed the animation, I had to adjust the number precisely at the beginning. But latter I just realized that I could use the sprite editor on one and just used the same data for the rest, then it became a simple job. 
+For the sword system, I spent some time dealing with the feel of the game. At the beginning, I just simple adjusted the numbers and set a different amount for detecting a rayhit or not. But the result was not satisfying: the character feels very floaty, and going upward have very different travel distance comparing to other direction due to the existence of gravity. Thus I did several changes: I added a counter to count how many frames had past, and in the duration of the counter set the gravity scale to zero and this solved the gravity problem. Also, when the counter reaches zero, set all direction speed to zero which is to solve the floaty feeling. 
+
+
+
 # week5
 I was not only surprised by the environment of the studio but also the differences between that and nowadays. In the record the studio was not only very "casual" on the appearance, but the atmosphere looks pretty sweat as well. And that was the place where a "triple A" game born at that time. I feels that even some students group working atmosphere will be stricter than the id software.
 
