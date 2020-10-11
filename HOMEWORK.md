@@ -14,6 +14,8 @@ Sawyer - [GitHub Repo](https://github.com/Sawybeans/AppleQuestUnlimited)
 Paris - [Github Repo](https://github.com/ParisStacy/Intermediate-Game-Development)
 
 wuji - [Same repo but pushed,](https://github.com/cwj2099/dev5Git)
+
+Kerby - [Github Repo](https://github.com/kerbynyu/midterm-host)
    
 ### DEVLOG 06
 https://gunmetalarcadia.com/wordpress/10-things-i-learned-in-one-year-of-keeping-a-devlog/
