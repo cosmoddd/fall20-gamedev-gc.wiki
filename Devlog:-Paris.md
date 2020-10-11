@@ -36,5 +36,5 @@ I think it's true what this blog says about devlogs in regards to it ensuring yo
 
 So since I've started my midterm, I've laid the basic groundwork for what's to come. I've decided to not make my game too systems driven, and instead experiment more with art, writing and audio, making sure to keep the codework relatively lightweight. The game in its current state is certainly... interesting and I'm learning more about it every day. This week I've taken a bit of a shift in hard style quite serendipitously. Originally I was setting up 2d scenes, but was curious how they would look in 3d, so I changed my camera mode. All of the sudden, the scenes had quite a unique perspective due to them not necessarily being built for 3d. I would best describe them as Tim Burton-esque. It inspired me to shift the artstyle to 3d with 2d sprites, and I'm quite happy with the results so far. Since then I've started building more 3d scenes, and decided on a solid setting: Roach City Modern Art Exhibition. The reason for the roach motif is somewhat elusive to even myself, but I cant really seem to help myself. 
 
-![](https://pbs.twimg.com/media/Eew_94vXgAARTCR.jpg)
+![](https://i.pinimg.com/474x/e9/83/71/e98371a020c061f08f72181ed1d3e32f.jpg)
 
