@@ -5,6 +5,8 @@ One week to go on the assignment!  Continue working, making sure you hit all the
 
 _Your Github Link goes here..._
 
+Taiyo - [GitHub Repo](https://github.com/mono2568/GameDevMidtermProject)
+   
 ### DEVLOG 06
 https://gunmetalarcadia.com/wordpress/10-things-i-learned-in-one-year-of-keeping-a-devlog/
 
