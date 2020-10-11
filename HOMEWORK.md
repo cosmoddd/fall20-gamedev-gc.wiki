@@ -15,6 +15,7 @@ https://gunmetalarcadia.com/wordpress/10-things-i-learned-in-one-year-of-keeping
     + how do you feel about your progress so far?
 ___
 
+Peter - [GitHub repo](https://github.com/peterseo11/Midterm-Project)
 ## HOMEWORK Due Sunday 10/4 7pm EST
 
 ### UNITY ASSIGNMENT:
