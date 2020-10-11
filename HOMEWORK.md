@@ -16,6 +16,10 @@ Paris - [Github Repo](https://github.com/ParisStacy/Intermediate-Game-Developmen
 wuji - [Same repo but pushed,](https://github.com/cwj2099/dev5Git)
 
 Kerby - [Github Repo](https://github.com/kerbynyu/midterm-host)
+
+Masaya - [G I T](https://github.com/Masaya-Heywood/TreasureHunt)
+
+Peter - [GitHub repo](https://github.com/peterseo11/Midterm-Project)
    
 ### DEVLOG 06
 https://gunmetalarcadia.com/wordpress/10-things-i-learned-in-one-year-of-keeping-a-devlog/
@@ -27,7 +31,6 @@ https://gunmetalarcadia.com/wordpress/10-things-i-learned-in-one-year-of-keeping
     + how do you feel about your progress so far?
 ___
 
-Peter - [GitHub repo](https://github.com/peterseo11/Midterm-Project)
 ## HOMEWORK Due Sunday 10/4 7pm EST
 
 ### UNITY ASSIGNMENT:
