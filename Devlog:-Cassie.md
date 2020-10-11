@@ -22,10 +22,19 @@ Devlog 4:
 
 I think the challenge of creating each frame of animation was the most difficult to do, not exactly the most difficult to overcome. Because the work was so tedious and required so many separate mediums/tasks to do to get the animation, it seemed like the most work, although it paid off really well to get the character to seem more alive and weighted. I think the emotional hardship of realizing that the game wasn’t as fun or enjoyable as Mechner envisioned it to be after working on the game’s framework of animations and basic obstacles is a separate hardship that a lot of developers go through in the middle of the development process. At that point, it’s not just a professional development issue; it’s a personal, emotional state that the developer goes through and has to pick her/himself up to keep working on the game. I have this idea for a game based on print collages and layers of papers/textiles/materials that players need to navigate through, almost like a maze. After getting into collaging during quarantine, I’ve appreciated the layers and hidden messages an artist can put into a work of art, whether it is the pieces one can see or the pieces that are covered by others. I think this can translate metaphorically to always implement some kind of layering in a game, whether it be visually, narratively, mechanically, orally, etc. 
 
-Develop 5:
+Devlog 5:
 What's your take on the office that DOOM was created in and its general ambience?
 At 9:36 we get the reveal - Doom in development! What do you notice about John Romero's playthrough/ what he talks about, what he points out, how people react?
 Anything you can relate to what's happening throughout this video with your own development experiences so far? Conversely, what's completely un-relatable?
 What would be your ideal work space and development environment?
 
 I thought the office was very corporate-like rather than a more "creative space" for developers to work in. Romero even says that Bobby Prince had to set up in the conference room to make music. The likelihood of these developers just renting the space to have a space to work is very high because the office isn't set up to make music, or play games, other than having computers. It's understandable, though, and they were still able to make a very impactful and successful game. My ideal workspace would be somewhere with a lot of light, multiple desks for different tasks, and drawers/shelves for supplies. I would like to have a little cart for drinks and snacks as well. I'd also want the walls to have art pieces on them in addition to a vision board/idea board. I want to be surrounded by creative things that will inspire me to work in addition to organizational furniture so I can keep each space specific to the tasks I'm doing. Lastly, I'd want a lot of plants to keep the air fresh and make the room more "living."
+
+Devlog 6:
+which of those 10 things resonates with you? why?
+write a 100-150 word devlog entry about your midterm project:
+what did you do last week?
+what are you going to do next? do you have any concerns?
+how do you feel about your progress so far?
+
+Not being able to estimate tasks resonates with me the most because I've always been one to try to schedule my time very specifically and estimate how long it will take for me to do assignments, but I always mess up my schedule no matter how hard I try to stick to it. I think the thing that appeals to me about working on projects, solo or group, is the possible flexibility with schedule changes. I can schedule my time and tasks all I want, but at the end of the day, I cannot give 110% to my work every single day and having some sort of flexibility to my work process is what allows me to do my best work. Scheduling has been something I've always enjoyed, but I think I've realized that I also enjoy making schedule changes and adapting to the situation's needs. 
