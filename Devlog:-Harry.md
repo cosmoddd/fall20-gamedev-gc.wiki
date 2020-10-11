@@ -45,4 +45,24 @@ So Romero kept pointing out some bugs everyone can see in the demo, some are exp
 * **Anything you can relate to what's happening throughout this video with your own development experiences so far? Conversely, what's completely un-relatable?**  
 There's this moment when Romero was controlling the character, taking an elevator, and then he bugged into the walls. And that's not like those bugs where he calls out "This is a bug", it's an accident when displaying the demo tho others. This is something I've run into, it was displaying a prototype in a previous class. We were using someone else's computer to clone our game repo and run our build, but some bug happened, and unlike Romero, we couldn't keep playing with that bug, so we had to stop displaying and fix the bug in class.  But I would never tell the audience about my secret hidden room to them. They would still say "cool" when they saw me open it, but the excitement would be much higher if they figured it out themselves.  
 * **What would be your ideal workspace and development environment?**  
-DARK, DARK, DARK! I'm somehow like a cockroach, so yeah I prefer darkness. I would be willing to put in tons of effort on decorating the workspace so it looks definitely not like an office. There should be a dynamic public space for people to discuss, exchange opinion, chill together, play games, and enjoy the food. Also there should be a quiet private space for everyone to sit down and do there work. Having cats is a MUST.
+DARK, DARK, DARK! I'm somehow like a cockroach, so yeah I prefer darkness. I would be willing to put in tons of effort on decorating the workspace so it looks definitely not like an office. There should be a dynamic public space for people to discuss, exchange opinion, chill together, play games, and enjoy the food. Also there should be a quiet private space for everyone to sit down and do there work. Having cats is a MUST.  
+  
+`2020.10.11 Devlog  Updated`  
+Update Noted: 
+**Which of those 10 things resonates with you? why?**  
+I also can't estimate any tasks! When I was working on pico-8 prototypes last semester, I tried to schedule my time in advance several times: I write down my plan and potential solutions for some function in the game and estimate the time they might take. But every time they took much longer than I expected, and I always run into problems in coding. So what I did is I tried to start as early as possible, maximize the time I spent on the prototypes so I don't run overtime. Plus, I'm not some kinda guy that would follow a schedule based on estimated time on each task.  
+"Keeping a devlog forces me to schedule my time better" does catch my eye. I thought devlog is a thing that you can have when you have process in the development, if you don't, there's no need for writing a devlog. But using devlog as a way to force yourself to proceed is interesting.  
+**Write a 100-150 word devlog entry about your midterm project:**  
+1. What did you do last week?
+2. What are you going to do next? do you have any concerns?
+3. How do you feel about your progress so far?
+Last week, I was able to add three prefabs:
+* The elevator, where you can either set as moving upward or downward, with a public float to set the moving distance.  
+* The forcefield, where it can create a force that affect the player. Oh ok, I just I realized I can use the effector component to do the same thing...  
+* The Button, can be connect to different prefabs, to trigger them.  
+* The jump pad, the moment the player step on it, it gives a impulse force to launch it.  
+And I fixed some bugs:  
+* I had to move the raycast to the button of the box colliders so as not to detect himself, but now with the help of layer mask I don't need to have it anymore.  
+* I fixed the bug where my second raycast can't detect my forcefield object.
+Others: my prototype is now going to be a puzzle-solving level with some tutorial of how to use the objects in the game, then combine them to make a puzzle to solve so as to collect the obj in the game. When several of them are collected, win state.
+I also create some drawings in the game as my sprites and anims.
