@@ -38,3 +38,4 @@ So since I've started my midterm, I've laid the basic groundwork for what's to c
 
 ![](https://i.pinimg.com/474x/e9/83/71/e98371a020c061f08f72181ed1d3e32f.jpg)
 
+At this point I'm going to start looking to the future and planning the game out a bit more. At the moment I'm still feeling it out, trying to understand what it wants to be. I've got some solid thematic ideas I want to explore but nothing concrete quite yet. My goal next week is to establish a solid direction and plan and execute. I feel good about the pace I'm going, however.
