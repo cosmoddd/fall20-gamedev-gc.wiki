@@ -89,3 +89,26 @@ I think one thing that is unrelated to my development environment is developing 
 ****What would be your ideal work space and development environment?****
 
 I think my ideal working environment is switching between working with others and working by myself, depending on the phase of the development.
+
+# # Devlog 06: "10 THINGS I LEARNED IN ONE YEAR OF KEEPING A DEVLOG" 2020/10/11_
+
+****which of those 10 things resonates with you? why?****
+
+The most important aspect of writing a devlog for me is being able to clearly know my progress. Especially being able to know the overall flow of the works you have done.
+When I create games, I do have a plan on what do I want to work on each day, but I often change my plan while creating the game. When I start working on some parts of the game, I suddenly come up with an idea of other parts of the games and start working on that. Since game design involves many aspects such as image audio and programming, I think it is hard to keep track of your progress when you are switching between different platforms. Therefore, noting my progress is important for me to get an overall view of my progress and make future plans for my development.
+
+****write a 100-150 word devlog entry about your midterm project:****
+
+What did you do last week?
+
+: What I did last week was creating the core mechanics of the game. For example, an enemy system using ray-casting (including player nock back and jumping on eneies), hit point system, game over system, simple dialogue system. Also, I have created a new area(puzzle) for the game, and a save point before that area.
+
+What are you going to do next? Do you have any concerns?
+
+: What I’m planning to do next is to create the last area of the game (which is the last puzzle) and create an end state. Also, I will add some texts using the text system which I have creeated and complete the save point system since I haven't done yet.
+I don’t have any concerns for now.
+
+How do you feel about your progress so far?
+
+: I am genuinely proud of my progress so far. I have implemented all the mechanics which I wanted to without having any bugs. I am also enjoying this process a lot since I’m implementing mechanics, which I have never implemented before.
+
