@@ -12,6 +12,8 @@ John - [GitHub Repo](https://github.com/warrrlock/Greed-Is-Good---Part-2-Raycast
 Sawyer - [GitHub Repo](https://github.com/Sawybeans/AppleQuestUnlimited)
 
 Paris - [Github Repo](https://github.com/ParisStacy/Intermediate-Game-Development)
+
+wuji - [Same repo but pushed,](https://github.com/cwj2099/dev5Git)
    
 ### DEVLOG 06
 https://gunmetalarcadia.com/wordpress/10-things-i-learned-in-one-year-of-keeping-a-devlog/
