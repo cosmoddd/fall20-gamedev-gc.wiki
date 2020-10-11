@@ -10,6 +10,8 @@ Taiyo - [GitHub Repo](https://github.com/mono2568/GameDevMidtermProject)
 John - [GitHub Repo](https://github.com/warrrlock/Greed-Is-Good---Part-2-Raycast-Edition)
 
 Sawyer - [GitHub Repo](https://github.com/Sawybeans/AppleQuestUnlimited)
+
+Paris - [Github Repo](https://github.com/ParisStacy/Intermediate-Game-Development)
    
 ### DEVLOG 06
 https://gunmetalarcadia.com/wordpress/10-things-i-learned-in-one-year-of-keeping-a-devlog/
