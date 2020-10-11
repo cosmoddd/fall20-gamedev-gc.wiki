@@ -22,6 +22,8 @@ Masaya - [G I T](https://github.com/Masaya-Heywood/TreasureHunt)
 Peter - [GitHub repo](https://github.com/peterseo11/Midterm-Project)
 
 Hatim - [github roachpo](https://github.com/hatimbenhsain/InterGameDev/tree/main/intGameDev21Sep)
+
+Yifan - [GitHub repo](https://github.com/SaberMEXO?tab=repositories)
    
 ### DEVLOG 06
 https://gunmetalarcadia.com/wordpress/10-things-i-learned-in-one-year-of-keeping-a-devlog/
