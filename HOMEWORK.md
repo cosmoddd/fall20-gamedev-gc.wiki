@@ -25,7 +25,7 @@ Hatim - [github roachpo](https://github.com/hatimbenhsain/InterGameDev/tree/main
 
 Yifan - [GitHub repo](https://github.com/SaberMEXO/TreasureGame)
    
-Harry - [Github Repo](https://github.com/Onifotrop/Ziggy-mk2)  
+Harry - [Github Repo](https://github.com/Onifotrop/Ziggy-mk2)[itch Build](https://portofino.itch.io/zsnacks-22)
 
 Donovan - [Github Repo](https://github.com/Slackjack5/Cube-Slam-Project)
 
