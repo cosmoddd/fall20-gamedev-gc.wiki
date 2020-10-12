@@ -28,6 +28,8 @@ Yifan - [GitHub repo](https://github.com/SaberMEXO/TreasureGame)
 Harry - [Github Repo](https://github.com/Onifotrop/Ziggy-mk2)  
 
 Donovan - [Github Repo](https://github.com/Slackjack5/Cube-Slam-Project)
+
+Brydon - [Github Repo](https://github.com/BrydonYao/everywhere_at_the_end_of_time)
   
 ### DEVLOG 06
 https://gunmetalarcadia.com/wordpress/10-things-i-learned-in-one-year-of-keeping-a-devlog/
@@ -115,7 +117,7 @@ Wuji - [itch](https://cwj.itch.io/dev4) [git](https://github.com/cwj2099/dev4Git
 
 Hongke - [Slime Adventure(Git repo + Windows executable)](https://github.com/lingluochen/dev-hw4-repo)
 
-Brydon - ["Everywhere at the End of Time"](https://bzhy.itch.io/everywhere-at-the-end-of-time) 
+Brydon - ["Everywhere at the End of Time"](https://bzhy.itch.io/everywhere-at-the-end-of-time) [Git Repo](https://github.com/BrydonYao/everywhere_at_the_end_of_time)
 
 Sawyer - ["Apple Quest Unlimited"](https://sawybean.itch.io/apple-quest-unlimited) + [Git Repo](https://github.com/Sawybeans/AppleQuestUnlimited)
 
