@@ -1,3 +1,7 @@
+**DEVLOG 07: "Midterm Artist Statement" -- for 10/18/2020**
+***
+
+
 **DEVLOG 06: "10 things & a midterm" -- for 10/11/2020**
 ***
 One that resonates with me from the list of 10 things about keeping a devlog is "I wear more hats than ever". The more that I learn new things about Unity, my interest in tackling different roles of a programmer/level designer/artist is even more highlighted. Initially when talking about my preferred role on a previous devlog, I talked about being highly comfortable solely as an artist/art director. Though through experiences in this class as well as my design class with Eric, the more I gained skills in other facets of game design. After all, being in a game development team, each department will collaborate to some degree, and I feel like one shouldn't lock themselves in a single role but instead learn and understand the different strengths and skills of other team members.
