@@ -1,3 +1,12 @@
+## HOMEWORK Due Sunday 10/18 7pm EST
+Turn in the assignment!  https://itch.io/jam/fall-2020-midterm-submission
+
+### DEVLOG 07
+Tell us about the midterm.  An 'Artist's Statement' of sorts.
+- What inspired this project?
+- How was it making this project?  Easy / hard / somewhere in the middle?
+- What's something you might take from this project and apply to future work? (Design ideas, technical chops, etc)
+
 ## HOMEWORK Due Sunday 10/11 7pm EST
 
 ### UNITY ASSIGNMENT:
