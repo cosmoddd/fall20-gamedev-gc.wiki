@@ -105,10 +105,23 @@ What did you do last week?
 
 What are you going to do next? Do you have any concerns?
 
-: What I’m planning to do next is to create the last area of the game (which is the last puzzle) and create an end state. Also, I will add some texts using the text system which I have creeated and complete the save point system since I haven't done yet.
+: What I’m planning to do next is to create the last area of the game (which is the last puzzle) and create an end state. Also, I will add some texts using the text system which I have created and complete the save point system since I haven't done yet.
 I don’t have any concerns for now.
 
 How do you feel about your progress so far?
 
 : I am genuinely proud of my progress so far. I have implemented all the mechanics which I wanted to without having any bugs. I am also enjoying this process a lot since I’m implementing mechanics, which I have never implemented before.
 
+# # Devlog 07: "Tell us about the midterm. An 'Artist's Statement' of sorts." 2020/10/17_
+
+****What inspired this project?****
+
+What inspired me the most to create this project is the desire to create a solid and clean 2d action game which involves narratives, actions, puzzles, powerups, save point, and items. For the visuals, I was inspired by the restriction in the hidden folks game only using black and white, and I wanted to try creating my game mainly with only black and white.
+
+****How was it making this project? Easy/hard / somewhere in the middle?****
+
+Since I am very used to Unity (using it for many years almost every day), I did not have any technical issues with my project. I was able to implement all the mechanics and made them function how I wanted to. However, what was challenging for me was balancing the difficulty of the puzzles and the actions. Since this is a midterm project, I wanted the difficulty to be not too hard so that the player can actually finish the game in a reasonable amount of time, but not getting bored at it. To achieve this, save points helped a lot since it allowed me to increase the difficulty of the game by not giving stress to the player.
+
+****What's something you might take from this project and apply it to future work? (Design ideas, technical chops, etc)****
+
+I definitely liked the idea of working with black and white as a visual choice. It made creating sprites much easier for me and also helped my game not being messy. When it comes to the technical part, I would like to implement the dialogue system I used for this project in a different project in the future.
