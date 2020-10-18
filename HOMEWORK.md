@@ -42,7 +42,6 @@ Brydon - [Github Repo](https://github.com/BrydonYao/everywhere_at_the_end_of_tim
 
 Hongke - [git repo](https://github.com/lingluochen/dev-hw5-repo)
 
-Hatim - [github repo](https://github.com/hatimbenhsain/InterGameDev/tree/main/intGameDev21Sep)
   
 ### DEVLOG 06
 https://gunmetalarcadia.com/wordpress/10-things-i-learned-in-one-year-of-keeping-a-devlog/
