@@ -41,6 +41,7 @@ So since I've started my midterm, I've laid the basic groundwork for what's to c
 At this point I'm going to start looking to the future and planning the game out a bit more. At the moment I'm still feeling it out, trying to understand what it wants to be. I've got some solid thematic ideas I want to explore but nothing concrete quite yet. My goal next week is to establish a solid direction and plan and execute. I feel good about the pace I'm going, however.
 
 Week 07:
+
 What primarily inspired the Roach City Modern Art Exhibition was the idea of doubling down on the themes that had already been present in my work. Roaches, improvisational voice over, exploration. These are things that I had already been exploring up to this point, but took the opportunity to take them further with the midterm. Because these games are easier to execute on a technical level, they let me focus on weird subject, and have become in a sense, therapeutic. 
 
 Making the project was easy enough. I managed my time well (didn't have to crunch) and am happy with the end result. No huge technical hurdles, over all smooth sailing.
