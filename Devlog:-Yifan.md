@@ -33,3 +33,8 @@ Devlog-Oct.11
 I am also trying to create the flashlight effect around players and enemies by creating dark mask on top of the scene with a YouTube tutorial I found online. I have been struggling with this and Greg is taking a look at the tutorial.
 I also finished the animation for player's character and enemies, they do need a bit more polish though.
 More audios will also be added real soon.
+
+Devlog-Oct.18
+1. The idea of this project actually came from an add that often comes to bother me on Youtube. It's a similar style topdown stealth game.
+2. The project is finished. During working on it, I gave up one of the mechanics that I wanted to create due to its technological difficulty for my current knowledge on Unity and C#.
+3. In the future, I probably is going to try if I can create a flash light effect, a dark room effect and a simple enemy AI that can detect player can chase it. Those tutorial video I found seemed to use more advanced techniques, such as creating custom mesh directly in Unity, and tile maps to create dark mask on top of the scene with an alpha that gives the mask a slight transparency. 
