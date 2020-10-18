@@ -12,6 +12,8 @@ One that resonates with me from the list of 10 things about keeping a devlog is 
 
 As for my midterm project, last week I got around to programming a basic enemy movement script through raycasting which involved detecting walls and player objects. I also got to complete a basic level layout for my game, having a clear beginning middle and end for the player. As for the next phase for my project, I will be working on more sprites like background art and prop assets to add more juice and a tiny degree of worldbuilding to my game. I think I will also add more puzzles as for now the platforming challenges are quite easy for the player. I feel fairly confident about the direction my project is going, I feel happy with the visual style and the general gamefeel of controls. I currently don't have any major concerns for the game, I'm just going to keep working to make the game run smoothly and make sure the mechanics are introduced properly to the player.
 
+[GitHub Repo](https://github.com/warrrlock/Greed-Is-Good---Part-2-Raycast-Edition)
+
 **DEVLOG 05: "Visiting id Software" -- for 10/04/2020**
 ***
 I really enjoyed witnessing the overall "chill" and "free flowing" ambiance that the id Software had in the video. Especially seeing the wide open area of the office (1:00) where the workspace is spread out and people were playing games and just sort of relaxing in the office. It seemed more like a "get-together" than an office space which is quite interesting. 
