@@ -6,13 +6,14 @@ Throughout making this project, I had a few challenges when it came to navigatin
 
 One aspect that I noticed through my design ideas and approach is that I make sure that there is a clear: beginning, middle and endpoint to my game, no matter what the scope is. I think in future projects, I would definitely apply this approach since it helped me with keeping on track with design and programming. Another aspect from this project that I want to apply in future work is the overall aesthetic of the game, which to me sort of evokes an "ethereal-club-disco" energy. I think I want to develop on this further, but with a different theme and narrative, particularly in a 3D game.
 
+[GitHub Repo](https://github.com/warrrlock/Greed-Is-Good---Part-2-Raycast-Edition)
+
 **DEVLOG 06: "10 things & a midterm" -- for 10/11/2020**
 ***
 One that resonates with me from the list of 10 things about keeping a devlog is "I wear more hats than ever". The more that I learn new things about Unity, my interest in tackling different roles of a programmer/level designer/artist is even more highlighted. Initially when talking about my preferred role on a previous devlog, I talked about being highly comfortable solely as an artist/art director. Though through experiences in this class as well as my design class with Eric, the more I gained skills in other facets of game design. After all, being in a game development team, each department will collaborate to some degree, and I feel like one shouldn't lock themselves in a single role but instead learn and understand the different strengths and skills of other team members.
 
 As for my midterm project, last week I got around to programming a basic enemy movement script through raycasting which involved detecting walls and player objects. I also got to complete a basic level layout for my game, having a clear beginning middle and end for the player. As for the next phase for my project, I will be working on more sprites like background art and prop assets to add more juice and a tiny degree of worldbuilding to my game. I think I will also add more puzzles as for now the platforming challenges are quite easy for the player. I feel fairly confident about the direction my project is going, I feel happy with the visual style and the general gamefeel of controls. I currently don't have any major concerns for the game, I'm just going to keep working to make the game run smoothly and make sure the mechanics are introduced properly to the player.
 
-[GitHub Repo](https://github.com/warrrlock/Greed-Is-Good---Part-2-Raycast-Edition)
 
 **DEVLOG 05: "Visiting id Software" -- for 10/04/2020**
 ***
