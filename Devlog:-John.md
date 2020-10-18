@@ -1,6 +1,10 @@
 **DEVLOG 07: "Midterm Artist Statement" -- for 10/18/2020**
 ***
+My game, _Greed is Good: 9000_ was inspired by a few things, one was Aphex Twin music, which I often listened to during the time this assignment was introduced. Particularly the track, "Xtal" really made me imagine the colors and the overall atmosphere I wanted my game to have. Also, like Aphex Twin's music, I wanted the game to express itself without much words but through the overall experience of seeing and playing it. As for the overall gameplay of token collection, it was the product of enjoying the new skills I learned in programming through Unity. As a player of my game, I wanted to enjoy walking and jumping around with a character I programmed, collecting things and just traversing the level I made. 
 
+Throughout making this project, I had a few challenges when it came to navigating Unity engine, as I don't exactly know which code to use for what type of function I want to implement in my game. But the more I worked on this, using commands like: "OnCollisionEnter2D", "public static bool" or "transform.Rotate" slowly became familiar to use. The overall design of the game also came natural to me, I never really had to sit down and think about the type of elements I wanted to include as well as the overall visual design of each asset. Overall, it was an enjoyable experience playing around with Unity, seeing the amount of things I can make with the current skill level that I have with the engine.
+
+One aspect that I noticed through my design ideas and approach is that I make sure that there is a clear: beginning, middle and endpoint to my game, no matter what the scope is. I think in future projects, I would definitely apply this approach since it helped me with keeping on track with design and programming. Another aspect from this project that I want to apply in future work is the overall aesthetic of the game, which to me sort of evokes an "ethereal-club-disco" energy. I think I want to develop on this further, but with a different theme and narrative, particularly in a 3D game.
 
 **DEVLOG 06: "10 things & a midterm" -- for 10/11/2020**
 ***
