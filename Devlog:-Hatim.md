@@ -1,3 +1,17 @@
+### Devlog 07: Artist Statement - October 18th
+
+My project is a short game where you play as a spirit that must help other spirits move on to the other side. 
+
+The first spirit is a robot janitor. He’s restless because he doesn’t know who will replace him now that he’s dead. He rests after the player gives a janitor job offer to a roomba, assuring the janitor’s legacy.
+
+The second spirit is a priestess. Her temple was destroyed and she was murdered. She cannot move on because she doesn’t want her culture and religion to be gone with her. After the player collects pieces of her goddess’s statue and restores, she can rest.
+
+The project was inspired from a bunch of things including Ghost Trick: Phantom Detective (for the premise; a ghost uses ghost powers to help other ghosts), Oneshot (for the look and feel of the game and gameplay mechanics), and greek mythology (for the story themes).
+
+This project wasn’t very hard to make technically, but I struggled with making the game engaging and fun while relying mainly on text while trying not to be text-heavy. I’m not sure how much I succeeded in that. 
+
+When I was working on the music and sound effects for this game, I was somewhat pressed on time, so I decided to make the background music using only instruments from one game’s soundfont (Secret of Mana) and the sound effects using only my voice and some objects I had on my desk (+ a lot of processing). This turned out to be a pretty fun process, and the limitation I imposed on myself kept me from the sort of analysis paralysis I usually get when I start working on a project.
+
 ### Devlog 06:Reading “10 THINGS I LEARNED IN ONE YEAR OF KEEPING A DEVLOG” + Devlog - October 11th
 
 For my capstone project, all my classmates are working on different kind of projects, and I’m (I think) the only one working on a video game so it’s a bit hard to keep myself accountable and have clear goals every week, but having to write a devlog every week has motivated me to have some sort of work to show. The part about wanting feedback and then almost always ignoring it, is painfully relatable. This is particularly hard because very few (if any) of my friends/professors do any game dev (or music composition or comics for the matter), so it’s always very easy for me to go “oh well, they don’t really know what they’re talking about so their opinions don’t matter” whenever I receive criticism from them. 
