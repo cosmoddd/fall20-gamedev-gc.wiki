@@ -62,3 +62,17 @@ And I fixed some bugs:
 * I fixed the bug where my second raycast can't detect my forcefield object.  
 * Others: my prototype is now going to be a puzzle-solving level with some tutorial of how to use the objects in the game, then combine them to make a puzzle to solve so as to collect the obj in the game. When several of them are collected, win state.  
 * Since the final project is due next week, I'll start making sprites and animations from now and gradually put them into the game, but my priority rn is to make my level playable.
+  
+
+`2020.10.11 Devlog  Updated`  
+Update Noted:  
+**What inspired this project?**  
+Honestly, I struggled hard to think of what I'm going to do for this midtern. I don't think there's something specifically that inspired me to make this game. But thanks to Ziggy the cat, I decided to make a game where u control him running around eating snacks.  
+**How was it making this project? Easy / hard / somewhere in the middle?**  
+It's kinda in the middle, the basic level build up isn't hard at all. But when it comes to the polishing part, the debugging process is killing me, me and Toby went through some weird Unity Physics things, and I personally spent a whole hour right before the deadline trying to find a single line that sabotaged my whole game. But surely I feel a great sense of achievement.
+**What's something you might take from this project and apply to future work? (Design ideas, technical chops, etc)**  
+So there's many thing I learned from this project, I'll take one big example:  
+I used two raycast lines to detect the ground, one in the left edge of my player, one on the right. The problem is, If the rays are inside my hitbox, when my player slowly goes to the edge of a ground tile, it stucks at the edge. I need a huge impulse force to drag it out, or if the ray is outside of the hitbox, when you jump to a wall, you can do a wall jump. And I've been trying to fix this for two weeks. What I did is that I changed the collider of player from box collider to circle collider, so then when the player walks to the edge, it falls down.  
+The solution is so simple, that I even laughed at myself for doing all those struggling with unity physics. But I do think this is something I need to keep doing----Sometimes we just need to think differently, to jump out from the problem and view it from another perspective.  
+Also, this is technical tips relate to sprites, I learned this when I was doing an internship for a game company's UI/UX team. So when you're editing a sprite, remember to make it repeatable, and in the editor, there is this blue line that symbols the outline of your sprite, and the four green lines that make a # shape, this is used for stretching sprites. Usually, if u just change the size of a sprite, the whole image would change shape, and it looks so bad. Using the # can determine which part of the sprite will be stretchable, or by settings, will be able to repeat again and again instead of getting stretched. This is super helpful for making UI. This was a feature in NGUI before I believe, but I just noticed it is also in Unity itself.  
+Spoiler: in my game, the cat make "cat sound" when it jumps, but the sound is actually the weird noise I make when I play with dogs. 
