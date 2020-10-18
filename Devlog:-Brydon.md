@@ -1,3 +1,11 @@
+October 18th 2020
+
+The project was inspired by the Caretaker’s album of the same name, “Everywhere at the End of Time”. The album is a 6 hour long journey divided into stages, each tackling and emulating a stage of dementia. Listeners follow the music from nostalgic melodies to disturbing confusion. The whole concept was very impactful and I wanted to do something related to the album. I saw a comment on the album which characterized the melodies of the first few stages as “void lounge” which I thought was a very cool way to describe the nostalgic, melancholy and sometimes disturbing “uncanny valley” vibes. It really sets the mood for a conceptually dark atmosphere. 
+
+One thing I had put way too much thought into was the color of the moveable objects. I settled with blood red and dark yellow. I chose blood red because the moveable red blocks remind me of curds or little clots of blood which may be circulating in a person’s body, unbeknownst to the host, these little things can be seriously dangerous. The dark yellow reminds me of diagrams of plaque buildup from biology. The walls are a dark blue-ish color which reminded me of necrosis and putrefaction. Overall, I went for a sense of decay. 
+
+The album of the Caretaker was so immense, I kinda trawled through everything to find two versions of a single sample. I assigned one to each level, I did this to attempt to maintain some continuity. 
+
 October 12th 2020
 
 Personally, the item which I resonate the most with is the idea that gauging/estimating tasks is really difficult. It’s nice to have a plan or a schedule, the structure kinda gives a sense of comfort in form and direction, however things happen and said structure is much more fragile than initially thought. Anything can come up, an idea, an emergency or just fatigue can seriously imperil a schedule. I find that when I make schedules, it’s based on guessing and idealism. I write out a schedule or structure that I feel like I can pull off, but in reality I’m writing a schedule that I wish I can pull off given all the right circumstances. Reality hits like a ton of bricks, just these last two week I got some bug and I’m still kinda dealing with some of the residual effects (still have headaches as I write this). 
