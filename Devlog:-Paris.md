@@ -39,3 +39,10 @@ So since I've started my midterm, I've laid the basic groundwork for what's to c
 ![](https://i.pinimg.com/474x/e9/83/71/e98371a020c061f08f72181ed1d3e32f.jpg)
 
 At this point I'm going to start looking to the future and planning the game out a bit more. At the moment I'm still feeling it out, trying to understand what it wants to be. I've got some solid thematic ideas I want to explore but nothing concrete quite yet. My goal next week is to establish a solid direction and plan and execute. I feel good about the pace I'm going, however.
+
+Week 07:
+What primarily inspired the Roach City Modern Art Exhibition was the idea of doubling down on the themes that had already been present in my work. Roaches, improvisational voice over, exploration. These are things that I had already been exploring up to this point, but took the opportunity to take them further with the midterm. Because these games are easier to execute on a technical level, they let me focus on weird subject, and have become in a sense, therapeutic. 
+
+Making the project was easy enough. I managed my time well (didn't have to crunch) and am happy with the end result. No huge technical hurdles, over all smooth sailing.
+
+Something I want to continue throughout my solodevelopment career is using games as a way to express my own thoughts and process my emotions. I think I've already been doing that (with my final from last semester), and want to continue. It's fun to pretend to be roaches at a museum, its lighthearted and relaxing. Making games should be stimulating in that way but I think it's easy to lose sight of that. Hopefully that comes through when playing. 
