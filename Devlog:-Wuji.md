@@ -1,6 +1,10 @@
 # week7
 The inspiration of the project is a game named _Muramasa: The Demon Blade_. It's cool action game and I favorite moment in the game was dash slashing around to make the character staying in the air. That was just a side mechanic in the game which is not been focused. Thus I want to see how it works if a game is focusing on the "slashing, dashing, and staying in the air" and come up with this project
 
+Rotating the sword according to the mouse was actually challenging for a while. I was not quite used to Unity especially the math functions. Thus finding the suiting function took me a long time. Doing the hitbox was simpler than I expected. The unity's child object, tag system, prefab was very useful.
+
+The hitbox attached to the object will be something I definitely bring to future work. I'm not quite sure if I'm bring the "Physic driven camera" to the other works. 
+
 # week6
 For the 10 things in the article, I strongly agree with the "animated gifs are the best". Though I do not use gif, I did recorded many screen shot of my working progress in mp4 last summer, and sharing them to the teammates are some of the proudest moment I have. More importantly, I got so many direct feed backs from both teammates and non teammates after their view on the videos. Sometimes just watching those videos myself is enjoying and could give me some inspiration as well.
 
