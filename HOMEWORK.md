@@ -1,4 +1,15 @@
 ## HOMEWORK Due Sunday 10/18 7pm EST
+### DEVLOG 08
+DEATH LOOPS
+https://www.derekyu.com/makegames/deathloops.html
+* Have you found yourself falling into any of the death-loops that Derek mentions, even on a small scale, in any of the projects you've been involved with at Game Center?
+* Assuming the financials were relatively stable, would you rather commit to working on a long-term project? Or working on smaller, tighter release schedules, a la, the early Marios? No wrong answers, just riff!
+
+### UNITY ASSIGNMENT:
+Finish the Vlambeer Lab and post a link to it below:
+
+___
+## HOMEWORK Due Sunday 10/18 7pm EST
 Turn in the assignment!  https://itch.io/jam/fall-2020-midterm-submission
 
 ### DEVLOG 07
