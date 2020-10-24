@@ -125,3 +125,13 @@ Since I am very used to Unity (using it for many years almost every day), I did 
 ****What's something you might take from this project and apply it to future work? (Design ideas, technical chops, etc)****
 
 I definitely liked the idea of working with black and white as a visual choice. It made creating sprites much easier for me and also helped my game not being messy. When it comes to the technical part, I would like to implement the dialogue system I used for this project in a different project in the future.
+
+# # Devlog 08: "DEATH LOOPS " 2020/10/24_
+
+****Have you found yourself falling into any of the death-loops that Derek mentions, even on a small scale, in any of the projects you've been involved with at Game Center?****
+
+I had fell into a death-loop of constantly balancing a board game when I was working on one of the projects with my group members. The video games I have created haven't involved complicated gameplay. However, the board game we have created did involve many possible strategies and many possible outcomes. Thus, when we playtested our game, we found a new strategy, and we found a way to adjust. Nevertheless, no matter how we change the game, we could never reach a point that the game was totally balanced. This consumed the majority of our time, and we were not able to focus on the other details. 
+
+****Assuming the financials were relatively stable, would you rather commit to working on a long-term project? Or working on smaller, tighter release schedules, a la, the early Marios? No wrong answers, just riff!****
+
+I would rather work on a smaller project because one of the things I enjoy the most in-game design is letting people play my game and observe their reactions. Even though you can let people playtest your game during development, this doesn't give me the same enjoyment as watching people playing my polished version of it since in playtesting, you have to be nervous about small elements such as bugs and games difficulty.
