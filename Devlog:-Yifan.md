@@ -38,3 +38,7 @@ Devlog-Oct.18
 1. The idea of this project actually came from an add that often comes to bother me on Youtube. It's a similar style topdown stealth game.
 2. The project is finished. During working on it, I gave up one of the mechanics that I wanted to create due to its technological difficulty for my current knowledge on Unity and C#.
 3. In the future, I probably is going to try if I can create a flash light effect, a dark room effect and a simple enemy AI that can detect player can chase it. Those tutorial video I found seemed to use more advanced techniques, such as creating custom mesh directly in Unity, and tile maps to create dark mask on top of the scene with an alpha that gives the mask a slight transparency. 
+
+Devlog-Oct.25
+1. 
+2. I definitely see myself working on longer, bigger scale projects. As an artist, I am more obsessed with realistic art style ever since I was a little kid. I just have more passion in creating art that look like they can exist in reality, well, design language and render style wise. Therefore, I dream about working on 3A projects and bigger franchise with such aesthetic. 
