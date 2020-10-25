@@ -23,7 +23,7 @@ Wuji - [itch](https://cwj.itch.io/dev6) [git](https://github.com/cwj2099/nyu_vla
 
 Brydon - [itch](https://bzhy.itch.io/hanging-gardens)
 
-Peter - [itch]() [GitHub](https://github.com/peterseo11/nyu_vlambeerLab)
+Peter - [itch](https://froogy.itch.io/proc-gen) [GitHub](https://github.com/peterseo11/nyu_vlambeerLab)
 
 Paris - [Itch](https://parisstacy.itch.io/proc-gen-test) [GitHub](https://github.com/ParisStacy/nyu_vlambeerLab)
 
