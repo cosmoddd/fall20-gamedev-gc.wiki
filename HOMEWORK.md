@@ -34,6 +34,8 @@ Masaya - [Itch](https://captmasaya.itch.io/procgen) [GitHub Fork](https://github
 Kerby - [Itch](https://kerby.itch.io/random-generator) [GitHub](https://github.com/kerbynyu/Random-Generator-Test-)
 
 Cassie - [itch](https://sassiecassc.itch.io/procedural-generation) [git]()
+
+Yifan - [git](https://github.com/SaberMEXO/CityGenerator)
 ## HOMEWORK Due Sunday 10/18 7pm EST
 Turn in the assignment!  https://itch.io/jam/fall-2020-midterm-submission
 
