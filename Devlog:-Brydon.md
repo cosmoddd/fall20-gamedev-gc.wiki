@@ -1,3 +1,7 @@
+October 25th 2020
+
+Assuming stable financials, I still can't see myself committing to a huge multi-year long project unless it's a vision I truly truly believe in. Even then, it won't be the only project I work on. I believe in having a consistent long term project in the back while working on shorter term, less intensive things. While it is technically juggling projects, I think the combination of having a long term project you crack at over the course of years in short but consistent work periods while having less intense small projects is a good balance where neither becomes overly tedious. 
+
 October 18th 2020
 
 The project was inspired by the Caretaker’s album of the same name, “Everywhere at the End of Time”. The album is a 6 hour long journey divided into stages, each tackling and emulating a stage of dementia. Listeners follow the music from nostalgic melodies to disturbing confusion. The whole concept was very impactful and I wanted to do something related to the album. I saw a comment on the album which characterized the melodies of the first few stages as “void lounge” which I thought was a very cool way to describe the nostalgic, melancholy and sometimes disturbing “uncanny valley” vibes. It really sets the mood for a conceptually dark atmosphere. 
