@@ -40,7 +40,7 @@ The midterm project is bumping into this exact thing. While I take on coding cha
 ***
 Phew. This project was a lot of work. I took on new concepts for me and was able to learn much through doing. I've always been wanting to make a top-down shooter or squad-based game, so this was a baby step in that direction. Adding the A* pathfinding for the enemies proved to be a challenge. I switched from using Sebastion Lague's model to Brackeys then back to Lague, but I got it working! I definitely want to move forward with the work that I've done and give it a good polish. I specifically want to iron out the performance issues that the pathfinding code has, then change the game from a top-down shooter to some RTS game. The art and sound is still something that I'm wondering how to move forward with since I have no idea how to portray things from a bird's eye view.
 
-## The Door Problem - 9/6/2020
+## Death Loops, part of a healthy breakfast - 10/25/2020
 
 ***
 Death looping. That sounds very dangerous, and to be honest, it is. I've had problems in the path where I enter into a new project, thinking about how much I need to learn to execute what I ultimately want. As time goes forward, I notice that the groundwork that I've laid acts as more of an inhibitor than a help. So I go back and fix it. Then I see I need to do more base changes, and what do you know! I have to rewrite code over and over again. I blame this on the fact that  I'm still learning how to do everything and haven't got a standard "optimal flow" in my mind yet. Eventually, I hope that I will.
