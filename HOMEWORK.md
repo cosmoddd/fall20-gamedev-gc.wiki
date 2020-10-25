@@ -19,6 +19,8 @@ Harry - [itch.io](https://portofino.itch.io/procgen-test)  [GitHub Repo](https:/
 
 Sawyer - [Itch](https://sawybean.itch.io/mcmansion-generator)  [Git](https://github.com/Sawybeans/nyu_vlambeerLab)
 
+Wuji - [itch](https://cwj.itch.io/dev6)
+
 
 
 ## HOMEWORK Due Sunday 10/18 7pm EST
