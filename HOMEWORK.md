@@ -27,6 +27,8 @@ Peter - [itch](https://froogy.itch.io/proc-gen) [GitHub](https://github.com/pete
 
 Paris - [Itch](https://parisstacy.itch.io/proc-gen-test) [GitHub](https://github.com/ParisStacy/nyu_vlambeerLab)
 
+Hatim - [Itch](https://hatimb00.itch.io/level-builder) [GitHub](https://github.com/hatimbenhsain/nyu_vlambeerLab)
+
 ## HOMEWORK Due Sunday 10/18 7pm EST
 Turn in the assignment!  https://itch.io/jam/fall-2020-midterm-submission
 
