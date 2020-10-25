@@ -46,4 +46,10 @@ What primarily inspired the Roach City Modern Art Exhibition was the idea of dou
 
 Making the project was easy enough. I managed my time well (didn't have to crunch) and am happy with the end result. No huge technical hurdles, over all smooth sailing.
 
-Something I want to continue throughout my solodevelopment career is using games as a way to express my own thoughts and process my emotions. I think I've already been doing that (with my final from last semester), and want to continue. It's fun to pretend to be roaches at a museum, its lighthearted and relaxing. Making games should be stimulating in that way but I think it's easy to lose sight of that. Hopefully that comes through when playing. 
+Something I want to continue throughout my solodevelopment career is using games as a way to express my own thoughts and process my emotions. I think I've already been doing that (with my final from last semester), and want to continue. It's fun to pretend to be roaches at a museum, its lighthearted and relaxing. Making games should be stimulating in that way but I think it's easy to lose sight of that. Hopefully that comes through when playing.
+
+Week 08: 
+
+I think I've definitely fallen victim to both of these loops he's talking about, and its refreshing to hear it articulated. I think, especially with polishing, it's important to layer on content one after another, not continuously. Level design especially can fall victim to this. It's very dangerous to polish a blockmesh because so much of it is subject to change, you essentially have to be of the mindset that it will all change and everything has to be pretty rough all the time. 
+
+I think I'd usually prefer to work on larger projects over a long period of time. The work I want to do requires time, and I'm fine letting something gestate and evolve over a long period of time. There's value in getting games out the door quickly, like game jam games and the like, but ultimately some games just... require more time. And I'm alright with that. 
