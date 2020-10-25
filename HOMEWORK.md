@@ -21,7 +21,7 @@ Sawyer - [Itch](https://sawybean.itch.io/mcmansion-generator)  [Git](https://git
 
 Wuji - [itch](https://cwj.itch.io/dev6) [git](https://github.com/cwj2099/nyu_vlambeerLab)
 
-Brydon - [itch](https://bzhy.itch.io/hanging-gardens)
+Brydon - [itch](https://bzhy.itch.io/hanging-gardens) [git](https://github.com/BrydonYao/Hanging_Gardens)
 
 Peter - [itch](https://froogy.itch.io/proc-gen) [GitHub](https://github.com/peterseo11/nyu_vlambeerLab)
 
