@@ -21,6 +21,8 @@ Sawyer - [Itch](https://sawybean.itch.io/mcmansion-generator)  [Git](https://git
 
 Wuji - [itch](https://cwj.itch.io/dev6) [git](https://github.com/cwj2099/nyu_vlambeerLab)
 
+Brydon - [itch](https://bzhy.itch.io/hanging-gardens)
+
 
 
 ## HOMEWORK Due Sunday 10/18 7pm EST
