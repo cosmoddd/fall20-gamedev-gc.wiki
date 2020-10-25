@@ -23,6 +23,8 @@ Wuji - [itch](https://cwj.itch.io/dev6) [git](https://github.com/cwj2099/nyu_vla
 
 Brydon - [itch](https://bzhy.itch.io/hanging-gardens)
 
+Peter - [itch]() [GitHub]()
+
 
 
 ## HOMEWORK Due Sunday 10/18 7pm EST
