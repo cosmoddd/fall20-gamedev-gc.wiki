@@ -1,3 +1,9 @@
+### Devlog 08: Death Loops
+
+I fall pretty often into the polishing loop. I like my projects to look good, so I always spend a lot of time making nice sprites, and I end up having to do all of the coding the night before, because I can’t bring myself to visualize a game without having the actual visuals. For my first intermediate game dev project, I spent a whole weekend working on my main character's sprite. One thing that I also struggle with though is, rather than a loop, a deflation; when I submit a project, I consider it “done” in my mind, so even if I had ideas or an opportunity to develop it further in the future, I have a lot of difficulty bringing myself to start working on it again.
+
+I tend to work on smaller projects because my attention span rarely allows me to focus on the same thing for a long period, but I would really like to learn how to work on bigger scale ones - at least, just for the sake of seeing how far I could go.
+
 ### Devlog 07: Artist Statement - October 18th
 
 My project is a short game where you play as a spirit that must help other spirits move on to the other side. 
