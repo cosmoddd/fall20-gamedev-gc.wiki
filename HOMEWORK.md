@@ -12,6 +12,8 @@ Hongke - [itch](https://lingluochen.itch.io/random-map) [git](https://github.com
 
 Taiyo - [GitHub Repo](https://github.com/mono2568/nyu_vlambeerLab)   
 [itch.io](https://taiyolbanicki.itch.io/stagebuilder)  
+
+John - [Itch.io Upload](https://warrrlock.itch.io/lovecraftian-horror-generator)  [GitHub Repo](https://github.com/warrrlock/nyu_vlambeerLab)
 ___
 ## HOMEWORK Due Sunday 10/18 7pm EST
 Turn in the assignment!  https://itch.io/jam/fall-2020-midterm-submission
