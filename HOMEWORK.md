@@ -19,7 +19,7 @@ Harry - [itch.io](https://portofino.itch.io/procgen-test)  [GitHub Repo](https:/
 
 Sawyer - [Itch](https://sawybean.itch.io/mcmansion-generator)  [Git](https://github.com/Sawybeans/nyu_vlambeerLab)
 
-Wuji - [itch](https://cwj.itch.io/dev6)
+Wuji - [itch](https://cwj.itch.io/dev6) [git](https://github.com/cwj2099/nyu_vlambeerLab)
 
 
 
