@@ -32,6 +32,8 @@ Hatim - [Itch](https://hatimb00.itch.io/level-builder) [GitHub](https://github.c
 Masaya - [Itch](https://captmasaya.itch.io/procgen) [GitHub Fork](https://github.com/Masaya-Heywood/nyu_vlambeerLab)
 
 Kerby - [Itch](https://kerby.itch.io/random-generator) [GitHub](https://github.com/kerbynyu/Random-Generator-Test-)
+
+Cassie - [itch](https://sassiecassc.itch.io/procedural-generation) [git]()
 ## HOMEWORK Due Sunday 10/18 7pm EST
 Turn in the assignment!  https://itch.io/jam/fall-2020-midterm-submission
 
@@ -76,7 +78,7 @@ Brydon - [Github Repo](https://github.com/BrydonYao/everywhere_at_the_end_of_tim
 
 Hongke - [git repo](https://github.com/lingluochen/dev-hw5-repo)
 
-Cassie - [git](https://github.com/sassiecassc/Midterm-2)
+Cassie - [itch](https://sassiecassc.itch.io/procedural-generation) [git]()
 
   
 ### DEVLOG 06
