@@ -1,4 +1,4 @@
-## HOMEWORK Due Sunday 10/18 7pm EST
+## HOMEWORK Due Sunday 10/25 7pm EST
 ### DEVLOG 08
 DEATH LOOPS
 https://www.derekyu.com/makegames/deathloops.html
