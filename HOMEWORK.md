@@ -25,7 +25,7 @@ Brydon - [itch](https://bzhy.itch.io/hanging-gardens)
 
 Peter - [itch]() [GitHub]()
 
-
+Paris - [Itch](https://parisstacy.itch.io/proc-gen-test) [GitHub](https://github.com/ParisStacy/nyu_vlambeerLab)
 
 ## HOMEWORK Due Sunday 10/18 7pm EST
 Turn in the assignment!  https://itch.io/jam/fall-2020-midterm-submission
