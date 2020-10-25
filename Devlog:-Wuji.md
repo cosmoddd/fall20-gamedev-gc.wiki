@@ -1,3 +1,8 @@
+# week8
+I did not met one of the loop in my class assignments due to my poor time management which makes me impossible to have the loop :(. But I did have the experience in my summer project. We start over the whole game's scale because of the resolution problem. We also do polishes all the way on the development. I'd say the time I spent one polishing the battle systems are the two times of the sum of developing all other parts of the game. It did works some how that we have a fine battle system, but the game just seemed never releasable. 
+
+If I have another chance (after we released a demo for this projects), I'd say I want to do some short term projects. I feels that I'm the kind of person that need to be pushed to make decisions.   
+
 # week7
 The inspiration of the project is a game named _Muramasa: The Demon Blade_. It's cool action game and I favorite moment in the game was dash slashing around to make the character staying in the air. That was just a side mechanic in the game which is not been focused. Thus I want to see how it works if a game is focusing on the "slashing, dashing, and staying in the air" and come up with this project
 
