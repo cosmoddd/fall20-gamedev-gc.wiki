@@ -8,7 +8,7 @@ groups must study / deconstruct the game, devise scope, and plan sprints
 
 ### Each group member: 1 page of docs + images showing personal contribution
 
-### Each group member needs to contribute at least on art asset and one C sharp script.  
+### Each group member needs to contribute at least one art asset and one C sharp script.  
 
 Final deliverable: 
 - game page (text description, screenshots, video, game build)
