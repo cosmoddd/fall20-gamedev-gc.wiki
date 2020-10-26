@@ -35,6 +35,8 @@ Kerby - [Itch](https://kerby.itch.io/random-generator) [GitHub](https://github.c
 
 Cassie - [itch](https://sassiecassc.itch.io/procedural-generation) [git]()
 
+Donovan - [Itch](https://nycelly.itch.io/bunch-of-randomly-made-bricks)
+
 Yifan - [git](https://github.com/SaberMEXO/CityGenerator)
 ## HOMEWORK Due Sunday 10/18 7pm EST
 Turn in the assignment!  https://itch.io/jam/fall-2020-midterm-submission
