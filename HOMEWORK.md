@@ -1,3 +1,13 @@
+## HOMEWORK Due Sunday 11/1 7pm EST
+### DEVLOG 09
+GAME COMMUNITIES
+"The Gaming Library That Helped a Neglected Neighborhood Find a New Identity" https://www.vice.com/en_us/article/7x57db/the-gaming-library-that-helped-a-neglected-neighborhood-find-a-new-identity
+
+- Do any public gaming opportunities / conventions exist in the community where you're from? If so, what are they? If not, how have you managed to find your own gaming communities, either within our outside of school?
+- If you were in charge of running a gaming 'club' or community gamedev scene, what would that look like? Would game jams be involved, like with Marvila's Library program? Lay out a dream scenario.
+- How are you feeling about the Final in its early days?
+
+
 ## HOMEWORK Due Sunday 10/25 7pm EST
 ### DEVLOG 08
 DEATH LOOPS
