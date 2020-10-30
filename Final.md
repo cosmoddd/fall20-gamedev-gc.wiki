@@ -14,7 +14,3 @@ Final deliverable:
 - game page (text description, screenshots, video, game build)
 - post-mortem / personal documentation of contributions (1 page)
 
-
-__
-
-[Kerby - Last Celeste Knight Repo](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/main)
