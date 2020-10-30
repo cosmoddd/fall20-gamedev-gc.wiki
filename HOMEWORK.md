@@ -7,6 +7,10 @@ GAME COMMUNITIES
 - If you were in charge of running a gaming 'club' or community gamedev scene, what would that look like? Would game jams be involved, like with Marvila's Library program? Lay out a dream scenario.
 - How are you feeling about the Final in its early days?
 
+**POST LINKS TO GIT HUB BRANCHES BELOW:**
+
+
+
 
 ## HOMEWORK Due Sunday 10/25 7pm EST
 ### DEVLOG 08
