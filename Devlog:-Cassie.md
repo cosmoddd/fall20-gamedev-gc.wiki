@@ -52,4 +52,11 @@ Devlog 8:
 
 I’ve fallen into some of the death loops that Derek mentioned of the restarting loop. I always want to restart projects after I realize my mistakes and faults from the first time around so that I can make everything run smoother from the back end of the project. This habit is definitely the perfectionist in me, and so that I feel satisfied with the work that I did even though, nothing will ever actually be perfect. I think this is why I gravitate towards making smaller games so that the scope is still small enough for me to polish a lot of aspects of the game without feeling overwhelmed. Although a lot of my own ideas for games could be very large and I want to polish every single thing, it sometimes feels like the end isn’t in sight because it is a long term project in actual time as well as the never ending list of things to do and polish for the game to turn out the way I want it to.
 
-this is a test
+Devlog 9:
+Do any public gaming opportunities / conventions exist in the community where you're from? If so, what are they? If not, how have you managed to find your own gaming communities, either within our outside of school?
+If you were in charge of running a gaming 'club' or community gamedev scene, what would that look like? Would game jams be involved, like with Marvila's Library program? Lay out a dream scenario.
+How are you feeling about the Final in its early days?
+
+Conventions don’t happen in my hometown community, as far as I know. However, within the last 1-2 years, a video game club really blew up at my high school. They held events after school to play Smash and a few other games. I was actually really surprised to see such a large crowd in the cafeteria one day after school. I also think there are board game/video game events at the Public Library, but I don’t know what they look like. 
+If I were in charge of running a community gamedev scene, I think I would hold a game jam. I’ve participated in film jams before and I think they are a really fun and educational experience that young developers can learn from. I’d have the artistic constraints that each group would need to incorporate into their game and after the weekend/time frame, I’d hold an event for the developers to showcase their game and have attendees to play the games. 
+I’m a little nervous about the Final because I think time is going to fly by really quickly and I won’t realize it!
