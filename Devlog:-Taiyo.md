@@ -134,4 +134,17 @@ I had fell into a death-loop of constantly balancing a board game when I was wor
 
 ****Assuming the financials were relatively stable, would you rather commit to working on a long-term project? Or working on smaller, tighter release schedules, a la, the early Marios? No wrong answers, just riff!****
 
-I would rather work on a smaller project because one of the things I enjoy the most in-game design is letting people play my game and observe their reactions. Even though you can let people playtest your game during development, this doesn't give me the same enjoyment as watching people playing my polished version of it since in playtesting, you have to be nervous about small elements such as bugs and games difficulty.
+# # Devlog 09: GAME COMMUNITIES "The Gaming Library That Helped a Neglected Neighborhood Find a New Identity" 2020/10/31_
+
+****Do any public gaming opportunities / conventions exist in the community where you're from? If so, what are they? If not, how have you managed to find your own gaming communities, either within our outside of school?****
+
+The fighting game smash bros have an interesting gaming opportunity in Japan. Basically, many people host their own little smash tournaments at their own house and play with people who would like to play smash. The interesting thing about this culture is that the people who play together often do not know each other much. In fact, most of the time the people who are playing together met there for the first time and even don’t know each other’s names. If you want to join the event, you simply have to tell the host on Twitter that you want to join. The only requirement you need to join is that you like playing the game. This seems like a dangerous culture but there hasn’t been a single problem happened.
+
+****If you were in charge of running a gaming 'club' or community game dev scene, what would that look like? Would game jams be involved, like with Marvila's Library program? Layout a dream scenario.****
+
+The gaming club which I wish to create is a club that people bring their favorite game and you play each other's favorite games. The game each people will be assigned to play will be picked randomly from the game everyone brought. I think this will be an interesting opportunity for people to explore games that are outside of their usual territory.
+
+
+****How are you feeling about the Final in its early days?****
+
+I think the final is going well. We decided our roles and set up different tools to keep our progress and smoothly communicate. Also, we are currently creating sprites for the weapons we are using, and have already implemented the basic movement such as character movement and bullet shooting.
