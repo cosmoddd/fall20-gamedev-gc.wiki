@@ -13,7 +13,7 @@ GAME COMMUNITIES
 
 Sawyer - [Disc Room Clone Repo](https://github.com/Sawybeans/Disc-Room-Clone/tree/SawyerBranch)
 
-Taiyo - [hotline Miami branch](https://github.com/Masaya-Heywood/FinalProject/tree/taiyo1)
+Taiyo - [hotline Miami personal branch](https://github.com/Masaya-Heywood/FinalProject/tree/taiyo1)　-[hotline Miami main branch](https://github.com/Masaya-Heywood/FinalProject)
 
 ___
 
