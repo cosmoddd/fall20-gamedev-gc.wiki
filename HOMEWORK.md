@@ -19,6 +19,8 @@ Harry - [Disc Room Clone Repo - Harry's Branch](https://github.com/Sawybeans/Dis
 
 Hongke - [Last Celeste Knight Repo - Hongke's Branch](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/hongke)
 
+Wuji -[Last Celeste Knight Repo - Wuji's Branch](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/cwj-branch2)
+
 ___
 
 
