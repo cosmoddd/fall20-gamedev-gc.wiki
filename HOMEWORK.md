@@ -29,6 +29,8 @@ Hatim - [Last Celeste Knight Repo](https://github.com/kerbynyu/TheLastCelesteKni
 
 Paris - [POST VOID - Main Branch](https://github.com/ParisStacy/PostVoidClone/tree/main)
 
+Cassie - [hotline miami repo](https://github.com/Masaya-Heywood/FinalProject/tree/cassie1)
+
 ___
 
 
