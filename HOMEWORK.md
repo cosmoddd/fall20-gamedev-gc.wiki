@@ -23,6 +23,8 @@ Wuji -[Last Celeste Knight Repo - Wuji's Branch](https://github.com/kerbynyu/The
 
 Yifan - [Disc Room Clone Repo - Yifan's Branch](https://github.com/Sawybeans/Disc-Room-Clone/tree/Yifan)
 
+Brydon - [Hotline Miami Repo Branch] (https://github.com/Masaya-Heywood/FinalProject/tree/brydon1)
+
 ___
 
 
