@@ -21,7 +21,7 @@ Hongke - [Last Celeste Knight Repo - Hongke's Branch](https://github.com/kerbyny
 
 Wuji -[Last Celeste Knight Repo - Wuji's Branch](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/cwj-branch2)
 
-Yifan - [Disc Room Clone Repo - Yifan's Branch] (https://github.com/Sawybeans/Disc-Room-Clone/tree/Yifan)
+Yifan - [Disc Room Clone Repo - Yifan's Branch](https://github.com/Sawybeans/Disc-Room-Clone/tree/Yifan)
 
 ___
 
