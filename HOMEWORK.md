@@ -25,6 +25,8 @@ Yifan - [Disc Room Clone Repo - Yifan's Branch](https://github.com/Sawybeans/Dis
 
 Brydon - [Hotline Miami Repo Branch](https://github.com/Masaya-Heywood/FinalProject/tree/brydon1)
 
+Hatim - [Last Celeste Knight Repo](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/hatim)
+
 ___
 
 
