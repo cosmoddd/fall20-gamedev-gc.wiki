@@ -53,3 +53,11 @@ Week 08:
 I think I've definitely fallen victim to both of these loops he's talking about, and its refreshing to hear it articulated. I think, especially with polishing, it's important to layer on content one after another, not continuously. Level design especially can fall victim to this. It's very dangerous to polish a blockmesh because so much of it is subject to change, you essentially have to be of the mindset that it will all change and everything has to be pretty rough all the time. 
 
 I think I'd usually prefer to work on larger projects over a long period of time. The work I want to do requires time, and I'm fine letting something gestate and evolve over a long period of time. There's value in getting games out the door quickly, like game jam games and the like, but ultimately some games just... require more time. And I'm alright with that. 
+
+Week 09:
+
+There are no real public gaming opportunities in my immediate area (especially not with COVID), but I live near LA so there's definitely a thriving community of that type of thing if I'm up for a bit of a drive. I've mostly found gaming communities just by playing games online and playing games with my friends. If I could run a club, I guess I'd want to run some sort of developer club. Glitch City LA is a really cool example of something like this, where they rent a workspace out in LA and indie devs apply and opt in to working there. It's super neat! I've been to one of their open-house days where they let anyone show up and it was EXTREMELY surreal to meet a bunch of indie devs who's games I'd played to absolute death.
+
+I think a big sacrifice of working in indie games is that it's a 50/50 weather or not you'll get a sort of... workspace community. That type of community is something I really desire, so to run something like Glitch City would be awesome, or even to be a part of it. To be honest though, I'm not much of a community organizer!
+
+Our final project is going excellently. We have the basic character controller in, with most of it's main features. We've got the first enemy's AI in, and many of our sprites are coming in already. We're way ahead of schedule and I think it looks great. 
