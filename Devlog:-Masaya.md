@@ -44,3 +44,9 @@ Phew. This project was a lot of work. I took on new concepts for me and was able
 
 ***
 Death looping. That sounds very dangerous, and to be honest, it is. I've had problems in the path where I enter into a new project, thinking about how much I need to learn to execute what I ultimately want. As time goes forward, I notice that the groundwork that I've laid acts as more of an inhibitor than a help. So I go back and fix it. Then I see I need to do more base changes, and what do you know! I have to rewrite code over and over again. I blame this on the fact that  I'm still learning how to do everything and haven't got a standard "optimal flow" in my mind yet. Eventually, I hope that I will.
+
+## Death Loops, part of a healthy breakfast - 11/2/2020
+
+***
+When I saw the "Gaming Library" in the title, I thought this would be about the game center library in Brooklyn! I was then saddened to figure out this is about somewhere in Portugal, but then I was happy again because this is genuinely a cool story. I feel like most urban centers that I've been to, and all places that I've lived at have their own local game events that go on. Companies have also been doing a good job of facilitating localized meetups or multiplayer experiences for their companies like we see in DotA 2 or Hearthstone. I know I've been interested in the GC library's impact in Brooklyn; I even went up to Frank Lantz before and asked him how much they planned to do with the community before Covid hit. I see the library being a place that shares more than just a chance at playing games, but at sharing "game literacy." What is a game? How are they designed? What are the tropes and common practices? What would you change? I guess it might be something of an endless playtest. 
+
