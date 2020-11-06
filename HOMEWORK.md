@@ -1,3 +1,17 @@
+## HOMEWORK Due Sunday 11/8 7pm EST
+ 
+### DEVLOG 10
+
+Read this article on Microprose's Ill-Fated Darklands  https://www.filfre.net/2019/03/darklands/
+
+SPOILER - Darklands was hugely influential to titles like Baldur's Gate, Pillars of Eternity, Mount & Blade, and a ton of story-generator RPGs that have come out in the recent past. Darklands was from the same publisher (Microprose) that gave us Civilization (1 & 2) and Sid Meier's Pirates!  They shared a lot of the same team and management.
+
+> 1) Where did Darklands fall apart at the development level?  
+> 2) If you were in charge of Darklands' development team, what would you cut from its design?   What would you keep?  And why?
+
+Post updated repo links below!
+
+___
 ## HOMEWORK Due Sunday 11/1 7pm EST
 ### DEVLOG 09
 GAME COMMUNITIES
