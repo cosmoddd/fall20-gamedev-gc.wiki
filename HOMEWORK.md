@@ -11,6 +11,8 @@ SPOILER - Darklands was hugely influential to titles like Baldur's Gate, Pillars
 
 Post updated repo links below!
 
+Kerby - [Last Celeste Knight Repo](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/main)
+
 ___
 ## HOMEWORK Due Sunday 11/1 7pm EST
 ### DEVLOG 09
