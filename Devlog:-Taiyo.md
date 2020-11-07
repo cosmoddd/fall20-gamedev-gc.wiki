@@ -148,3 +148,14 @@ The gaming club which I wish to create is a club that people bring their favorit
 ****How are you feeling about the Final in its early days?****
 
 I think the final is going well. We decided our roles and set up different tools to keep our progress and smoothly communicate. Also, we are currently creating sprites for the weapons we are using, and have already implemented the basic movement such as character movement and bullet shooting.
+
+
+# # Devlog 10: Darklands 2020/11/07_
+
+****1.Where did Darklands fall apart at the development level?****
+
+Bull Stealey, the head of MicroProse, took a hands-off approach to all projects, including Darklands, and allowing his people to freelance their way through them. Thus, the development was plagued by poor communication and outright confusion from beginning to end. Often, people didn't know what other people were doing. This lead to a huge over time and over budget.
+
+****2.If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?****
+
+If it were me, I would make the character-creation system less detailed. Even though character creation could be an entertaining system for CRPGs, I think that making the character-creation system so detailed that you can determine every aspect of the character takes one of the most entertaining aspects of CRPGs for me, which is enjoying the characters different interactions and personality. I also feel that the bad graphics which Darkland had does not suit these detailed systems, which will lead to frustration for the player.
