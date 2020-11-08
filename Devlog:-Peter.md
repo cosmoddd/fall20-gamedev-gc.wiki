@@ -50,3 +50,11 @@ The area I live in isn't particularly flourishing with different public gaming o
 Ideally, I want amazing setups custom-built powerhouses so we could all work smoothly. Also, I would want an open area to kinda work from just because watching others gets me motivated as well. We would have occasional game jams but ideally, I would just want a place where I can have a LAN party with the people I enjoy my time with. 
 
 This week was quite a chaotic mess for me so personally, I wasn't able to contribute the most to the game itself, but my partners submitted various bits which progressed our game to a good spot. I think starting next week I definitely will focus my time fully on this dev project and manage my time well. 
+
+
+## Devlog 10 - 11/8/2020
+
+Darklands fell apart due to the head of MicroProse Bull Stealey. He gave the people on his team the opportunity to work as freelancers essentially not communicating with each other. This led to a plethora of issues within the team ,with the team being constantly confused with each department which led to overtime and over budget.
+
+Personally if I were in charge of the Darklands development team, I would try to cut down on the whole in depth character creation system. Though a variety in character customization is immersive, I personally think that most casual players put little to no effort into this process. Instead of putting the effort into personal customization put more immersive elements into the gameplay itself. More quests, crafting, and various in-game puzzles. Similar to “Breath of the Wild” or “Genshin Impact” I think it’s more interesting to reward players for exploration rather than an insanely immersive narrative experience. Again this is my personal bias on RPG’s in general but a little less on the character’s creation would be more enjoyable.  
+
