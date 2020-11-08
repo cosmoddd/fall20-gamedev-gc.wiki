@@ -25,6 +25,8 @@ Yifan - [Disc room branch](https://github.com/Sawybeans/Disc-Room-Clone/tree/Mai
 
 Hatim - [Last Celeste Knight Repo](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/hatim)
 
+Cassie - [Hotline Miami branch](https://github.com/Masaya-Heywood/FinalProject/tree/cassie1)
+
 ___
 ## HOMEWORK Due Sunday 11/1 7pm EST
 ### DEVLOG 09
