@@ -65,4 +65,4 @@ Devlog 10:
 1 Where did Darklands fall apart at the development level?
 2 If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?
 
-I think Darklands was doomed from the start, as alluded to in the reading. Because the game barely had a set structure that all of the collaborators could reference while working, it was impossible for the team to track the overall game vision
+I think Darklands was doomed from the start, as alluded to in the reading. Because the game barely had a set structure that all of the collaborators could reference while working, it was impossible for the team to track the overall game vision. The author said that they probably didn't have a design document so everyone working on Darklands had their own interpretation of Hendrick's game idea and they ended up all clashing. Because of this, the development process was chaotic and they had to constantly fix issues in the middle of development that could've been avoided had there been a clear outline of the game in pre-development stages. 
