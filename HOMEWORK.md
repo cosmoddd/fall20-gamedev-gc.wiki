@@ -17,7 +17,7 @@ Sawyer - [Disc Room Git](https://github.com/Sawybeans/Disc-Room-Clone/tree/Main2
 
 Taiyo - [hotline Miami personal branch](https://github.com/Masaya-Heywood/FinalProject/tree/taiyo1)　-[hotline Miami main branch](https://github.com/Masaya-Heywood/FinalProject)
 
-Peter - [POSTVOID sub branch] (https://github.com/ParisStacy/PostVoidClone/tree/PeterBranch)
+Peter - [POSTVOID sub branch](https://github.com/ParisStacy/PostVoidClone/tree/PeterBranch)
 
 ___
 ## HOMEWORK Due Sunday 11/1 7pm EST
