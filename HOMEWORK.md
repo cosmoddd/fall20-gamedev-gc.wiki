@@ -19,7 +19,7 @@ Taiyo - [hotline Miami personal branch](https://github.com/Masaya-Heywood/FinalP
 
 Peter - [POSTVOID sub branch](https://github.com/ParisStacy/PostVoidClone/tree/PeterBranch)
 
-Yifan - [Disc room branch)(https://github.com/Sawybeans/Disc-Room-Clone/tree/Main2/Disc%20Room%20Clone/Assets/Yifan%20Folder)
+Yifan - [Disc room branch](https://github.com/Sawybeans/Disc-Room-Clone/tree/Main2/Disc%20Room%20Clone/Assets/Yifan%20Folder)
 
 ___
 ## HOMEWORK Due Sunday 11/1 7pm EST
