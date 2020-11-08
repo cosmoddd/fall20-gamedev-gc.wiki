@@ -1,3 +1,15 @@
+**Darklands (11/08/2020)** 
+The article already seems to put CRPG's into a negative point of view from the start. Stating that they've been more of the less for decades, and telling the same stories for eons. Which I suppose to some extent means that CPRG's have a lot of room to be explored and expanded in, but perhaps they've only stuck to a certain genre for so long for many reasons such as audience. But CPRG's indirectly compete with games like DND a game with endless creativity and imagination, making it hard to appeal to a larger audience as a computer game I suppose. 
+
+The only way to do so would be to introduce unique mechanics and really good storytelling. As a game that could technically go on forever, wouldn't that be boring? I think games with an end goal or a story in mind are the most satisfying to finish. Both need incredible amounts of planning and working together from both departments to create a cohesive game. 
+
+I think most of its failure was due to planning. Their leader was clueless about the genre, and their team was never on the same page, often leading and strange directions and ideas that others had. Although having a freeform structure can be good, as it may lead to more creative and interesting experiences, however each person really has to know exactly what they are doing, and what they want to accomplish and how it fits into the bigger picture, which no one really understood and was mainly why it fell flat. 
+
+When you start off on a different page of thought from your coworkers, piecing everything together seems like a literal nightmare. I'd be more surprised if there wasn't bugs in the game. 
+
+As someone who really doesn't know much about Darklands, the idea is interesting but the execution and planning is just really not coherent. Perhaps cutting the story (?) Because as it's apparently poorly written, and the side quests seem to be interesting enough. As well as winning the story seems to be the most buggy part of the game. Although this seems somewhat of a cop out to the original point of the game, I think it's more important to have a simple game that plays interestingly than a complex game that is terrible. 
+
+
 **The Gaming Library That Helped a Neglected Neighbourhood Find a New Identity (11/01/2020)**
 Hmm I don’t really think I know my own community well enough. There are some gaming conventions and cafes etc, but I’ve never really been involved in them. Usually I form my own gaming communities within school. I mean I don’t really think there’s anyone who “hates” games. I feel like it’s moreso introducing your friends to a game, and everyone liking it so it becomes sort of a gaming group towards that game. Rather than specifically scouting out people who play a certain game. But that’s just for me. I find gaming as something fun, that can also be another way to build and strengthen bonds with people. 
 
