@@ -21,6 +21,8 @@ Peter - [POSTVOID sub branch](https://github.com/ParisStacy/PostVoidClone/tree/P
 
 Yifan - [Disc room branch](https://github.com/Sawybeans/Disc-Room-Clone/tree/Main2/Disc%20Room%20Clone/Assets/Yifan%20Folder)
 
+Hatim - [Last Celeste Knight Repo](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/hatim)
+
 ___
 ## HOMEWORK Due Sunday 11/1 7pm EST
 ### DEVLOG 09
