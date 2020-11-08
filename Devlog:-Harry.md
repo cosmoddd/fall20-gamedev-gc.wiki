@@ -95,7 +95,7 @@ I spent the entire Sunday working on the player animation, it looks DOPE! Tho I 
 
 `2020.11.9 Devlog  Updated`  
 Update Notes:  
-1.Where did Darklands fall apart at the development level?  
+**1.Where did Darklands fall apart at the development level?**  
 I guess it happened when ppl not talking to each others during the dev process. Like mentioned in the passage, there's no plan to follow, just a few ideas came out from Hendrick's head. So people in the dev team have different interpretations, and this lack of communication made the dev process into a mess. Also due to the size of this project, it became one of the longest and most expensive game that MicroProse had ever made.  
-If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?  
+**2.If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?**  
 I guess I would cut off some systems that themselves became more like a separate game. It seems Darklands is putting together too many small systems in order to make the game more "epic," this, mentioned in the article, is kinda unfriendly for new players. For me personally, i really don't like those games that take you too long to learn the system. I really want put my head into the adventure and immerse into the story. When I first played EVE, I spent the whole afternoon just to go through the tutorial, and I uninstalled the game that night. Cuz my interest in the game is gone already. So yeah, shorten the beginning part of the game is very important at least for me. But I believe it's also important to delete those systems to let the players more immersed in the story, as well as ease the burden for programmers so as to reduce the possible bugs that sabotage ux.
