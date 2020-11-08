@@ -60,3 +60,8 @@ How are you feeling about the Final in its early days?
 Conventions don’t happen in my hometown community, as far as I know. However, within the last 1-2 years, a video game club really blew up at my high school. They held events after school to play Smash and a few other games. I was actually really surprised to see such a large crowd in the cafeteria one day after school. I also think there are board game/video game events at the Public Library, but I don’t know what they look like. 
 If I were in charge of running a community gamedev scene, I think I would hold a game jam. I’ve participated in film jams before and I think they are a really fun and educational experience that young developers can learn from. I’d have the artistic constraints that each group would need to incorporate into their game and after the weekend/time frame, I’d hold an event for the developers to showcase their game and have attendees to play the games. 
 I’m a little nervous about the Final because I think time is going to fly by really quickly and I won’t realize it!
+
+Devlog 10:
+1 Where did Darklands fall apart at the development level?
+2 If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?
+
