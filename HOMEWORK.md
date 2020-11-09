@@ -29,6 +29,8 @@ Cassie - [Hotline Miami branch](https://github.com/Masaya-Heywood/FinalProject/t
 
 Masaya - [Hotline Miami Main branch](https://github.com/Masaya-Heywood/FinalProject)
 
+Wuji - [Last Celeste Knight branch](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/cwj-branch2)
+
 
 ___
 ## HOMEWORK Due Sunday 11/1 7pm EST
