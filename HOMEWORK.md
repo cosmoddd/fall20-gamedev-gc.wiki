@@ -31,6 +31,8 @@ Masaya - [Hotline Miami Main branch](https://github.com/Masaya-Heywood/FinalProj
 
 Wuji - [Last Celeste Knight branch](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/cwj-branch2)
 
+Hongke - [Last Celeste Knight Hongke branch](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/hongke)
+
 
 ___
 ## HOMEWORK Due Sunday 11/1 7pm EST
