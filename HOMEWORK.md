@@ -27,7 +27,7 @@ Hatim - [Last Celeste Knight Repo](https://github.com/kerbynyu/TheLastCelesteKni
 
 Cassie - [Hotline Miami branch](https://github.com/Masaya-Heywood/FinalProject/tree/cassie1)
 
-Cassie - [Hotline Miami Main branch](https://github.com/Masaya-Heywood/FinalProject)
+Masaya - [Hotline Miami Main branch](https://github.com/Masaya-Heywood/FinalProject)
 
 
 ___
