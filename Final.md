@@ -1,4 +1,4 @@
-# Final project:
+# Final project.  Due DECEMBER 6TH SUNDAY 7PM:
 
 ### In groups, reverse engineer and clone a 2D game of your choice
 examples: Hearthstone, Cuphead, Oxenfree, Mario Maker, PIKUNIKU, Hotline Miami, Inside, Florence, Dream Daddy, Stardew Valley, Gris, Hollow Knight, etc.
