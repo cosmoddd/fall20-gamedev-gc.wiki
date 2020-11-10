@@ -5,12 +5,12 @@ examples: Hearthstone, Cuphead, Oxenfree, Mario Maker, PIKUNIKU, Hotline Miami, 
 groups must study / deconstruct the game, devise scope, and plan sprints
 
 ## We will hold you to your planned scope!!
-
-### Each group member: 1 page of docs + images showing personal contribution
-
 ### Each group member needs to contribute at least one art asset and one C sharp script.  
 
 Final deliverable: 
-- game page (text description, screenshots, video, game build)
-- post-mortem / personal documentation of contributions (1 page)
+- From Group: game page (text description, screenshots, video, game build)
+- From Individual:
+  * at least one piece of code authored by you
+  * at least one piece of art made by you
+  * post-mortem on the experience
 
