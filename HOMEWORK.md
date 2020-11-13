@@ -1,3 +1,17 @@
+## HOMEWORK Due Sunday 11/15 7pm EST
+
+### DEVLOG 10
+Watch Video:
+
+How Dead Space's Scariest Scene Almost Killed the Game: https://www.youtube.com/watch?v=BQ3iqq49Ew8 (warning, some jump scares in this vid)
+* How did you feel about the way Glen Schoenfeld handled the various development challenges / opportunities of Dead Space? Especially that scene?
+* Do you see yourself wanting to take on these sorts of development challenges at some point in your professional future? If not, what sort of dev challenges would be most interesting to you? If you don't know, that's fine - just riff on the topic however you want.
+
+Link to branches & playable prototypes below!
+
+
+******
+
 ## HOMEWORK Due Sunday 11/8 7pm EST
  
 ### DEVLOG 10
@@ -407,4 +421,3 @@ Cassie - https://sassiecassc.itch.io/cityscape-assignment
 Peter - https://froogy.itch.io/dev-project-1
 
 Hatim - https://hatimb00.itch.io/nyuadlibrary
-******
