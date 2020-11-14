@@ -159,3 +159,14 @@ Bull Stealey, the head of MicroProse, took a hands-off approach to all projects,
 ****2.If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?****
 
 If it were me, I would make the character-creation system less detailed. Even though character creation could be an entertaining system for CRPGs, I think that making the character-creation system so detailed that you can determine every aspect of the character takes one of the most entertaining aspects of CRPGs for me, which is enjoying the characters different interactions and personality. I also feel that the bad graphics which Darkland had does not suit these detailed systems, which will lead to frustration for the player.
+
+
+
+# # Devlog 11: How Dead Space's Scariest Scene Almost Killed the Game: 2020/11/14_
+****How did you feel about the way Glen Schoenfeld handled the various development challenges/opportunities of Dead Space? Especially that scene?****
+
+At first, I didn't agree with how he handled the problem for that scene. If it was me, I would quit working on that scene as soon as I know it will take too much time and use that time for other scenes. However, when I heard that completing that scene gave the team pride, I started to think that completing that scene might have been the right choice. Since the development is teamwork rather than an individual task, having this pride as a team would make the team grow as a whole and help develop the game even after they finish that scene.
+
+****Do you see yourself wanting to take on these sorts of development challenges at some point in your professional future? If not, what sort of dev challenges would be most interesting to you? If you don't know, that's fine - just riff on the topic however you want.****
+
+One of the most interesting challenges they had is innovating the way the opponent spawn points are. This might look like a small thing, but I think it is a very important detail to make the game feel more "realistic." However, I also think this is a hard problem since if you make the spawning too random, the difficulty of the game might largely very at times. Adjusting the spawning mechanics so that it doesn't feel static while being balanced is an interesting challenge.
