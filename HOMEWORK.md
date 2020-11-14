@@ -9,7 +9,7 @@ How Dead Space's Scariest Scene Almost Killed the Game: https://www.youtube.com/
 
 Link to branches & playable prototypes below!
 
-John - [https://github.com/ParisStacy/PostVoidClone/tree/John](GitHub Branch)
+John - [GItHub Branch](https://github.com/ParisStacy/PostVoidClone/tree/John)
 
 
 ******
