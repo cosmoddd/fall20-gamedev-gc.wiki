@@ -67,3 +67,7 @@ Devlog 10:
 
 I think Darklands was doomed from the start, as alluded to in the reading. Because the game barely had a set structure that all of the collaborators could reference while working, it was impossible for the team to track the overall game vision. The author said that they probably didn't have a design document so everyone working on Darklands had their own interpretation of Hendrick's game idea and they ended up all clashing. Because of this, the development process was chaotic and they had to constantly fix issues in the middle of development that could've been avoided had there been a clear outline of the game in pre-development stages. 
 I'm not sure what I would cut and keep in Darklands because I don't know the full scope of the game other than what was mentioned in the reading, but I think I would cut the really in depth game systems that were supposed to immerse the player more into the setting of Medieval Germany. As Hendrick said himself, game systems were overly complicated and actual game design was lacking. I would want to focus on the small vignettes that occurred in Darklands and focus on the game design.
+
+Devlog 11:
+How did you feel about the way Glen Schoenfeld handled the various development challenges / opportunities of Dead Space? Especially that scene?
+Do you see yourself wanting to take on these sorts of development challenges at some point in your professional future? If not, what sort of dev challenges would be most interesting to you? If you don't know, that's fine - just riff on the topic however you want.
