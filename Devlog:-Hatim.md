@@ -1,4 +1,9 @@
-### Devlog 10: Read this article on Microprose's Ill-Fated Darklands https://www.filfre.net/2019/03/darklands/
+### Devlog 11: How Dead Space's Scariest Scene Almost Killed the Game: https://www.youtube.com/watch?v=BQ3iqq49Ew8 - November 16th
+
+If I had to work on a part of my game as hard as Glen’s team did on the tentacle that only lasts 4 seconds, I think I would probably just drop it and move on to something else. I do however identify with his approach to layering. If I don’t break down my work into small biteable pieces, I almost always get lost in my process and forget about the big picture/lose motivation. This doesn’t necessarily mean using organized systems like a Trello board or a planner, but it usually just involves writing a bunch of tasks on paper with check marks to fill. More often than not, I forget to actually check the boxes, but it still helps to organize my thoughts. Besides my game projects, I use checklists pretty often to organize my life, even for mundane stuff like sending an email or doing a phone call, and this helps me stop putting those things off.
+
+
+### Devlog 10: Read this article on Microprose's Ill-Fated Darklands https://www.filfre.net/2019/03/darklands/ - November 9th
 
 It seems like Darklands fell apart because of a lack of focus. The team leader failed to provide a clear direction to follow, and the amalgamation of everything the team members wanted to include ended up an incoherent buggy mess. If I were to re-design Darklands, I would probably cut out the procedurally-generated content. It seems like the magic system and the medieval/christian theme constitute a big part of what makes this game unique, but it’s hard to drive an atmosphere home when the story is so unstructured. Having a clear plot with predetermined side-quests makes it easier to actually convey what is being attempted to convey and would probably have a more lasting impact on the player.
 
