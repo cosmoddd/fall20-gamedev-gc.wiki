@@ -13,6 +13,7 @@ John - [GItHub Branch](https://github.com/ParisStacy/PostVoidClone/tree/John)
 
 Sawyer - [Disc Room Git](https://github.com/Sawybeans/Disc-Room-Clone/tree/SawyerBranch2)
 
+Taiyo - [hotline Miami personal branch](https://github.com/Masaya-Heywood/FinalProject/tree/taiyo1)　-[hotline Miami main branch](https://github.com/Masaya-Heywood/FinalProject)
 
 ******
 
