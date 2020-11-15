@@ -17,6 +17,8 @@ Sawyer - [Disc Room Git](https://github.com/Sawybeans/Disc-Room-Clone/tree/Sawye
 
 Taiyo - [hotline Miami personal branch](https://github.com/Masaya-Heywood/FinalProject/tree/taiyo1)　-[hotline Miami main branch](https://github.com/Masaya-Heywood/FinalProject)
 
+Masaya - [Hotline Miami Clone](https://github.com/Masaya-Heywood/FinalProject)
+
 ******
 
 ## HOMEWORK Due Sunday 11/8 7pm EST
