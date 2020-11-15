@@ -23,6 +23,8 @@ Yifan - [Yifan's branch](https://github.com/Sawybeans/Disc-Room-Clone/tree/Sawye
 
 Hatim - [Last Celeste Knight Repo](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/hatim)
 
+Donovan - [Disc Room Playable Itch](https://nycelly.itch.io/diskroomclonebeta10)
+
 ******
 
 ## HOMEWORK Due Sunday 11/8 7pm EST
