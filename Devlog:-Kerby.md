@@ -1,3 +1,16 @@
+**Dead Space (16/08/2020)** 
+
+the scariest game ever. Resident evil in space. No one ever creates a game with the incentive to be the "second best".
+ 
+Watching this before writing this and going to sleep was kind of a terrible idea. THE CHILLS i got from just hearing the sounds alone. I think it's interesting that he prioritised sound as one of the first things, although as a musician and somehow who studied films in the past, I understand why but am also guilty of putting it last in my production of games. I feel like a lot of horror comes from the unknown, particularly when you cannot see it but can hear it. 
+
+I always perceived game making as a way to express stories interactively, and the interactivity and input from players is what separates it from games. I think because of the ability to have control in games, perhaps some gamemakers don't feel as strongly as filmmakers to include sound as important as a form of immersion since players can directly engage within it?  
+
+I really appreciate the fact that Glen Schoenfeld wanted to run everything on the "filter of innovation". Watching him speak reminds me sort of as someone who felt like it was tolerable while playing other games, but had a thought nagging at the back of his head that he wanted to change if he made his own version. But also as I said previously with another devlog, I appreciate it when people create their own constraints and really stick to that idea, no matter how difficult because it can really help a game to form its own unique identity. I can feel he really truly cares about all these little nitty gritty details which is somewhat endearing but also inspiring. 
+
+I love to take on those challenges of having to work around constraints, because where's the fun in something if it's not challenging? I love working on challenges because it's so satisfying to be done with and finished. And it makes me feel so proud to look back on it, especially when it's something I really wanted to do. But it's also partially because i get so frustrated and tired in the process, that the long journey towards the end really makes me appreciate the end result. Especially on a time limit however, it can be so stressful and taxing that I wonder if it's really worth it in the moment. But looking back so far, although the end result may be questionable sometimes, I think it's good to know that you've tried your best and pushed yourself the hardest at least. 
+
+
 **Darklands (11/08/2020)** 
 The article already seems to put CRPG's into a negative point of view from the start. Stating that they've been more of the less for decades, and telling the same stories for eons. Which I suppose to some extent means that CPRG's have a lot of room to be explored and expanded in, but perhaps they've only stuck to a certain genre for so long for many reasons such as audience. But CPRG's indirectly compete with games like DND a game with endless creativity and imagination, making it hard to appeal to a larger audience as a computer game I suppose. 
 
