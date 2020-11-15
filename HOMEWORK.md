@@ -25,6 +25,8 @@ Hatim - [Last Celeste Knight Repo](https://github.com/kerbynyu/TheLastCelesteKni
 
 Donovan - [Disc Room Playable Itch](https://nycelly.itch.io/diskroomclonebeta10)
 
+Cassie - [Hotline personal branch](https://github.com/Masaya-Heywood/FinalProject/tree/cassie1)
+
 Brydon - [Hotline Miami Personal Branch](https://github.com/Masaya-Heywood/FinalProject/tree/brydon1)
 
 ******
