@@ -19,7 +19,7 @@ Sawyer - [Disc Room Git](https://github.com/Sawybeans/Disc-Room-Clone/tree/Sawye
 
 Taiyo - [hotline Miami personal branch](https://github.com/Masaya-Heywood/FinalProject/tree/taiyo1)　-[hotline Miami main branch](https://github.com/Masaya-Heywood/FinalProject)
 
-Masaya - [Hotline Miami Clone](https://github.com/Masaya-Heywood/FinalProject) - [First Release](https://github.com/Masaya-Heywood/FinalProject/releases/tag/v0.1-alpha)
+Masaya - [Hotline Miami Clone](https://github.com/Masaya-Heywood/FinalProject) || [First Release](https://github.com/Masaya-Heywood/FinalProject/releases/tag/v0.1-alpha)
 
 Yifan - [Yifan's branch](https://github.com/Sawybeans/Disc-Room-Clone/tree/SawyerBranch2/Disc%20Room%20Clone/Assets/Yifan%20Folder)
 
