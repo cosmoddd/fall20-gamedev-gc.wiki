@@ -35,7 +35,7 @@ Wuji - [Last Celeste Knight branch](https://github.com/kerbynyu/TheLastCelesteKn
 
 Hongke - [Last Celeste Knight branch](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/hongke)
 
-Kerby - [Last Celeste Knight Repo](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/main)
+Kerby - [Last Celeste Knight Repo](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/main)[Prototype Link](https://kerby.itch.io/last-celeste-knight)
 
 ******
 
