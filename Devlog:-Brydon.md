@@ -1,3 +1,8 @@
+November 15th 2020
+
+One of the main takeaways seeing the processes and challenges of designing dead space was the idea of basically repurposing recordings of public sounds, and using them in a completely different way. That's really what I usually think about when sound design is mentioned because you are literally designing and crafting a sound effect. I did this before for a short film project in high school where we were designing the sound of my character pushing another dude wearing some brigandine armor (this was a Chinese historical drama type short film, long story). We had to think about the properties and components of the armor, the flesh and bone beneath the armor and also the hand impacting the armor. Asian brigandine was composed of mostly square or rectangular metal plates riveted with either bronze or iron to the underside of a thick cloth jacket. What we ended up doing was shaking the door chain and layering that on top of me actually pushing someone wrapped in a quilt. Trying to break down that one sound was a very educational experience.
+
+
 October 25th 2020
 
 Assuming stable financials, I still can't see myself committing to a huge multi-year long project unless it's a vision I truly truly believe in. Even then, it won't be the only project I work on. I believe in having a consistent long term project in the back while working on shorter term, less intensive things. While it is technically juggling projects, I think the combination of having a long term project you crack at over the course of years in short but consistent work periods while having less intense small projects is a good balance where neither becomes overly tedious. 
