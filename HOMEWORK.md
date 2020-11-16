@@ -31,6 +31,8 @@ Cassie - [Hotline personal branch](https://github.com/Masaya-Heywood/FinalProjec
 
 Brydon - [Hotline Miami Personal Branch](https://github.com/Masaya-Heywood/FinalProject/tree/brydon1)
 
+Wuji - [Last Celeste Knight branch](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/cwj-branch2)
+
 ******
 
 ## HOMEWORK Due Sunday 11/8 7pm EST
