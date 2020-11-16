@@ -35,6 +35,8 @@ Wuji - [Last Celeste Knight branch](https://github.com/kerbynyu/TheLastCelesteKn
 
 Hongke - [Last Celeste Knight branch](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/hongke)
 
+Kerby - [Last Celeste Knight Repo](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/main)
+
 ******
 
 ## HOMEWORK Due Sunday 11/8 7pm EST
