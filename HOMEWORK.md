@@ -33,6 +33,8 @@ Brydon - [Hotline Miami Personal Branch](https://github.com/Masaya-Heywood/Final
 
 Wuji - [Last Celeste Knight branch](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/cwj-branch2)
 
+Hongke - [Last Celeste Knight branch](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/hongke)
+
 ******
 
 ## HOMEWORK Due Sunday 11/8 7pm EST
