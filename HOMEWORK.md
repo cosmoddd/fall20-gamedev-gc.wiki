@@ -1,3 +1,18 @@
+## HOMEWORK Due Sunday 11/22 7pm EST
+ 
+VIDEO: The Story of Super Mario Bros. 3.
+
+https://www.youtube.com/watch?v=MxT6IwUtLSU  
+Watch as much of this as you want (first half relevant to the class, back half just a crazy pop culture time capsule). I recommend playback speed 1.5x to save time), but be sure to answer the questions below:
+
+* Devs for the game got a lot of inspiration from a lot of places / people - what was the most surprising inspiration to you?
+*  There were a lot of wild market forces working for and against the game (competing consoles / chip supply shortages, etc...). You think the winds of the market are any easier today? Or more difficult?
+* (BONUS) What do you think of Nintendo's marketing during this era? How's it different from marketing games of today?
+
+Link to branches & playable prototypes below!
+
+******
+
 ## HOMEWORK Due Sunday 11/15 7pm EST
 
 ### DEVLOG 11
