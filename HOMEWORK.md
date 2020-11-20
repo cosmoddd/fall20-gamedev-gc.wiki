@@ -1,6 +1,7 @@
 ## HOMEWORK Due Sunday 11/22 7pm EST
  
-VIDEO: The Story of Super Mario Bros. 3.
+### DEVLOG 12:  
+Watch: The Story of Super Mario Bros. 3.
 
 https://www.youtube.com/watch?v=MxT6IwUtLSU  
 Watch as much of this as you want (first half relevant to the class, back half just a crazy pop culture time capsule). I recommend playback speed 1.5x to save time), but be sure to answer the questions below:
