@@ -170,3 +170,19 @@ At first, I didn't agree with how he handled the problem for that scene. If it w
 ****Do you see yourself wanting to take on these sorts of development challenges at some point in your professional future? If not, what sort of dev challenges would be most interesting to you? If you don't know, that's fine - just riff on the topic however you want.****
 
 One of the most interesting challenges they had is innovating the way the opponent spawn points are. This might look like a small thing, but I think it is a very important detail to make the game feel more "realistic." However, I also think this is a hard problem since if you make the spawning too random, the difficulty of the game might largely very at times. Adjusting the spawning mechanics so that it doesn't feel static while being balanced is an interesting challenge.
+
+# # Devlog 12: Watch: The Story of Super Mario Bros. 3.: 2020/11/21_
+
+****Devs for the game got a lot of inspiration from a lot of places / people - what was the most surprising inspiration to you?****
+
+The fact that the development team visited Disney world to get inspiration is very surprising since I imagined that the development team had a pride that they wanted to come up with ideas without relying on very successful ideas that were already released. Recalling my experience of playing the game, it did feel like visiting different kinds of worlds such as Disney World, and I think that the inspiration they got had definitely helped out the game.
+
+
+****There were a lot of wild market forces working for and against the game (competing consoles/chip supply shortages, etc...). Do you think the winds of the market are any easier today? Or more difficult?****
+
+I think it is much harder today since the development of technology and the size of the video game market have grown rapidly in recent years, so delaying the release of the game will cause a much more negative effect on how the game will sell.
+
+
+****(BONUS) What do you think of Nintendo's marketing during this era? How's it different from marketing games of today?****
+
+I think Nintendo's marketing in those eras was well thought out but won't work anymore. What Nintendo did well the most is capturing people's attention on the game—waiting till the last moment when the people's attention to the game was at a peak. However, this waiting only worked because the development of technology was not as fast as now, and people could not get much information about the game because the internet was not yet common.
