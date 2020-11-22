@@ -1,3 +1,13 @@
+
+### DEVLOG 12: Watch: The Story of Super Mario Bros. 3. https://www.youtube.com/watch?v=MxT6IwUtLSU
+
+The team taking inspiration from Disney World was to me the most surprising aspect, but feels obvious in retrospect. Mickey Mouse and Super Mario are two of the most recognizable characters ever, so it’s interesting to see that the world of one contributed to the massive popularity of the other and shaped its creative direction (we see the Disney parks approach in a lot of other Mario games like Galaxy, Odyssey, World, etc.). 
+
+I don’t think I can really speak that much about the market since I’m not very well-versed in econ, but from what I gather, games are much easier and accessible to make and to play today than in the 90s, which also means that the market is saturated and it’s much less likely for a game to be successful, so I guess that the answer to the question could go either way depending on the way you’re looking at it. 
+
+Nintendo’s marketing for Super Mario Bros. 3 reminds me of today’s viral online strategies that involve building hype using cryptic references and tweets rather than just extensive trailers that showcase the actual content (see: the Deadpool movie marketing).
+
+
 ### Devlog 11: How Dead Space's Scariest Scene Almost Killed the Game: https://www.youtube.com/watch?v=BQ3iqq49Ew8 - November 16th
 
 If I had to work on a part of my game as hard as Glen’s team did on the tentacle that only lasts 4 seconds, I think I would probably just drop it and move on to something else. I do however identify with his approach to layering. If I don’t break down my work into small biteable pieces, I almost always get lost in my process and forget about the big picture/lose motivation. This doesn’t necessarily mean using organized systems like a Trello board or a planner, but it usually just involves writing a bunch of tasks on paper with check marks to fill. More often than not, I forget to actually check the boxes, but it still helps to organize my thoughts. Besides my game projects, I use checklists pretty often to organize my life, even for mundane stuff like sending an email or doing a phone call, and this helps me stop putting those things off.
