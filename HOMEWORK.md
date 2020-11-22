@@ -16,6 +16,8 @@ John - [Git Branch](https://github.com/ParisStacy/PostVoidClone/tree/John)
 
 Peter - [Git](https://github.com/ParisStacy/PostVoidClone/tree/PeterBranch2)
 
+Taiyo - [hotline Miami personal branch](https://github.com/Masaya-Heywood/FinalProject/tree/taiyo1)　-[hotline Miami main branch](https://github.com/Masaya-Heywood/FinalProject)
+
 ******
 
 ## HOMEWORK Due Sunday 11/15 7pm EST
