@@ -18,6 +18,8 @@ Peter - [Git](https://github.com/ParisStacy/PostVoidClone/tree/PeterBranch2)
 
 Taiyo - [hotline Miami personal branch](https://github.com/Masaya-Heywood/FinalProject/tree/taiyo1)　-[hotline Miami main branch](https://github.com/Masaya-Heywood/FinalProject)
 
+Masaya - [Hotline Miami Clone](https://github.com/Masaya-Heywood/FinalProject) || [Second Release](https://github.com/Masaya-Heywood/FinalProject/releases/tag/v.02-alpha)
+
 ******
 
 ## HOMEWORK Due Sunday 11/15 7pm EST
