@@ -22,6 +22,8 @@ Taiyo - [hotline Miami personal branch](https://github.com/Masaya-Heywood/FinalP
 
 Masaya - [Hotline Miami Clone](https://github.com/Masaya-Heywood/FinalProject) || [Second Release](https://github.com/Masaya-Heywood/FinalProject/releases/tag/v.02-alpha)
 
+Kerby - Hollow Knight Clone Itch - Git 
+
 ******
 
 ## HOMEWORK Due Sunday 11/15 7pm EST
