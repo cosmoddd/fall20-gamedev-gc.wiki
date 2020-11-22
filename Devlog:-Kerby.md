@@ -1,3 +1,13 @@
+**Super Mario Bros 3 (23/11/2020)** 
+
+I found it super interesting as I grew up playing a lot of mario games as a kid. On the DS lite, Wii, Switch, and the FamiCom. Even playing the later mario bros. games, it still makes me excited and wanting to play Super Mario Bros 3. Just because of how different the aesthetic and power ups were in it, compared to newer versions of the game. It's also where I feel like it may not be the most original, but alot of the ideas in it were later used and referenced in many other mario games. Such as introduction of the chain chomp, a crucial enemy still to this day in the mario universe. 
+
+Also I feel like the little inspirations for characters are cutely personal. I personally enjoy putting those little touches into my personal games as well, because it gives me more motivation to work on them. As well as makes me smile. Also hearing about Disneyworld was really surprising. Although it was never technically confirmed, the idea of having a single object to tie multiple worlds together, but also managing to have separate themes in a world existing was really creative. Especially because the type of worlds options were so diverse, it gives it a more imaginative and eye opening aspect for those who haven't travelled around the world. 
+
+
+I thought it was really interesting how it was released in Japan prior, but was still extremely popular in the US because magazines and movies showed off the game and because of the bootleg and imports. The hype itself for the game is something I find amazing. To an extent I feel like it could almost (from what i see in the video) to be the American equivalent of the star wars craze when it was first released. The amount of merchandising, toys, music, anime, etc. 
+
+
 **Dead Space (16/08/2020)** 
 
 the scariest game ever. Resident evil in space. No one ever creates a game with the incentive to be the "second best".
