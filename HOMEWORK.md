@@ -16,7 +16,7 @@ John - [Git Branch](https://github.com/ParisStacy/PostVoidClone/tree/John)
 
 Peter - [Git](https://github.com/ParisStacy/PostVoidClone/tree/PeterBranch2)
 
-Paris - [POST VOID - Main Branch](https://github.com/ParisStacy/PostVoidClone/tree/main) [Itch](https://parisstacy.itch.io/post-void-clone-early)
+Paris - [POST VOID - Main Branch](https://github.com/ParisStacy/PostVoidClone/tree/main) || [Itch](https://parisstacy.itch.io/post-void-clone-early)
 
 Taiyo - [hotline Miami personal branch](https://github.com/Masaya-Heywood/FinalProject/tree/taiyo1)　-[hotline Miami main branch](https://github.com/Masaya-Heywood/FinalProject)
 
