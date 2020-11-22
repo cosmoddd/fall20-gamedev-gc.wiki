@@ -110,10 +110,10 @@ YEEEESSSSS!!! Solving that kind of coding challenges would be a great experience
   
 `2020.11.16 Devlog  Updated`  
 Update Notes:  
-Devs for the game got a lot of inspiration from a lot of places / people - what was the most surprising inspiration to you?  
+**Devs for the game got a lot of inspiration from a lot of places / people - what was the most surprising inspiration to you?**  
 The inspiration of the Disney land is very dramatic to me. Like they are seeking for inspiration and they see the Disney castle connection different section. I played the new smb in NDS when I was a kid and I really love the map a lot. And even before watching this video, I'm not making any connection between the two. And when I just finished that video, I was like "This is soooo smart!"  
-There were a lot of wild market forces working for and against the game (competing consoles / chip supply shortages, etc...). You think the winds of the market are any easier today? Or more difficult?  
+**There were a lot of wild market forces working for and against the game (competing consoles / chip supply shortages, etc...). You think the winds of the market are any easier today? Or more difficult?**  
 Technical issues like chip supplies are no longer an issue for today, we don't even buy disks today, we download many things! But the competition is still very fierce, and I would say much fierce than before. Developing a game is much easier than before, when you see a great game released on steam, if you spend enough time, you'll be able to make one your own. Everyone can learn to use the game engines online easily. Like we see those Among Us copy cats on steam, we see the Among Us idea succeeding, so it's easy to take that idea and make a reskin.  
-(BONUS) What do you think of Nintendo's marketing during this era? How's it different from marketing games of today?  
+**What do you think of Nintendo's marketing during this era? How's it different from marketing games of today?**  
 So like the magazines' preview or teaser for the new games is really interesting to me. It really draw people's attention, and when they step by step see more teaser on magazine or that "the wizard" movie, it's really hyping people up before they release the game. Like today companies still make teaser trailers, but it feels kinda different.  
 I've heard the NA region and JP had a different version of SMB2, and I know the reason why behind the scene in this video, but I just feel like if the NA players knew the aren't playing the same game, would that have a downside effect? Just a personal thought.
