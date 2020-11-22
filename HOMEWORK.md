@@ -13,6 +13,7 @@ Watch as much of this as you want (first half relevant to the class, back half j
 Link to branches & playable prototypes below!
 
 John - [Git Branch](https://github.com/ParisStacy/PostVoidClone/tree/John)
+Peter - [Git](https://github.com/ParisStacy/PostVoidClone/tree/PeterBranch2)
 
 ******
 
