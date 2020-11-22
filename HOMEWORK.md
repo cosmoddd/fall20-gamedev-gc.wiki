@@ -24,6 +24,8 @@ Masaya - [Hotline Miami Clone](https://github.com/Masaya-Heywood/FinalProject) |
 
 Kerby - [Hollow Knight Clone Itch](https://kerby.itch.io/last-celeste-knight) - [Last Celeste Knight Repo](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/main) 
 
+Hatim - [Last Celeste Knight Repo](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/hatim)
+
 ******
 
 ## HOMEWORK Due Sunday 11/15 7pm EST
