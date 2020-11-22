@@ -22,6 +22,8 @@ Taiyo - [hotline Miami personal branch](https://github.com/Masaya-Heywood/FinalP
 
 Masaya - [Hotline Miami Clone](https://github.com/Masaya-Heywood/FinalProject) || [Second Release](https://github.com/Masaya-Heywood/FinalProject/releases/tag/v.02-alpha)
 
+Cassie - [personal git branch](https://github.com/Masaya-Heywood/FinalProject/tree/cassie1)
+
 Kerby - [Hollow Knight Clone Itch](https://kerby.itch.io/last-celeste-knight) - [Last Celeste Knight Repo](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/main) 
 
 Hatim - [Last Celeste Knight Repo](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/hatim)
