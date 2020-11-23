@@ -30,6 +30,8 @@ Hatim - [Last Celeste Knight Repo](https://github.com/kerbynyu/TheLastCelesteKni
 
 Donovan - [Disc Room Playable Itch](https://nycelly.itch.io/diskroomclonebeta10)
 
+Wuji - [Last Celeste Knight branch](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/cwj-branch2)
+
 ******
 
 ## HOMEWORK Due Sunday 11/15 7pm EST
