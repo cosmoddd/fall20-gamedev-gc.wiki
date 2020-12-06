@@ -1,3 +1,35 @@
+# Final Week
+I was actually shocked by the final product me made. The game feels so complete, so real. That's something I might not achieve solely in any means. And most importantly, all of us were just taking our own part, no one was spending hours of time checking, directing codes and assets to make sure it's working. All we need is just frequent communication, telling each other what have you done and what do they want you to do next. 
+
+Of course, there's still place of improvements. For example, if I and honke planned in advance about how the movement and attacking codes works, the movement script may not prevent the player from getting any influence from the force which forced me to use transform translate to recreate the feeling of force for player. If I and Hatim planned in advance about how audio are trigger, Hatim may not need to read through all my code and write very complex conditions for the audio in his code. All we need to do is let him wrote different methods, and I just call those methods in my script. Those conflicts may be caused by the fact that we don't have some one who's surpassing the whole development process. Or we just may need more time for meeting?
+
+But anyway, the experience is very rewarding and I'm encouraged to do more works like this
+
+code contribution:
+Universal Scripts:
+[Attack.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/Scripts/Attack.cs)
+[Health.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/Scripts/Health.cs)
+[HitBox.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/Scripts/HitBox.cs)
+[HurtBox.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/Scripts/HurtBox.cs)
+[eHit_Box.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/Scripts/eHit_Box.cs)
+[flashEffect.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/Scripts/flashEffect.cs)
+[offStage.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/offStage.cs)
+Specific Prefab Scripts:
+[PlayerAttack.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/Scripts/PlayerAttack.cs)
+[enemy_crow_attack.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/Scripts/enemy_crow_attack.cs)
+[enemy_rush_attack.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/Scripts/enemy_rush_attack.cs)
+[gruzzerAttack.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/gruzzerAttack.cs)
+Scene Managing Scripts:
+[GameMaster.cs(partial)](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/Scripts/GameMaster.cs)
+[EndManager.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/EndManager.cs)
+[phaseManager.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/phaseManager.cs)
+[roomManager.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/roomManager.cs)
+Others:
+[GroundCheck3.cs(Just another version of ground check 2)](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/Scripts/GoundCheck3.cs)
+[effect_hit.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/Scripts/effect_hit.cs)
+
+
+
 # week12
 I was surprised by the Boo's inspiration which is a staff's wife who's very shy. In my personal experience the inspiration are usually something related directly. Like the Disney land theme in the video. But this one in my opinion is very different. One is your companion, another one is one of the most dangerous enemy in the game. But the shyness of boo do work. Maybe I shall find inspiration from very unrelated points as well in the future.
 
