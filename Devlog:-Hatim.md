@@ -1,3 +1,9 @@
+### DEVLOG 13: Final Project Post-Mortem
+
+For our final project, Kerby, Hongke, Wuji, and I worked on a Hollow Knight clone. Initially, we wanted to make it a Hollow Knight/Celeste hybrid since we couldn't settle on one or the other, but at the end, we only borrowed the art style from the latter game. We didn't clone a level in particular from Hollow Knight, but we tried to have a level that showcases all the abilities we had (dash, double jump, dark dash and wall jump). We also cloned the final boss fight from Hollow Knight, Radiance.
+
+My part in the project was making most of the sprites, most of which are [here](https://github.com/kerbynyu/TheLastCelesteKnight-/tree/hatim/Assets/Sprites). They include sprites for [the knight](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/hatim/Assets/Sprites/player/hollowMadelineRun.png), the enemies ([gruzzer](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/hatim/Assets/Sprites/gruzzer/flying.png), [husk](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/hatim/Assets/Sprites/husk/idle.png), [tiktik](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/hatim/Assets/Sprites/tiktik/walk.png), and [Radiance](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/hatim/Assets/Sprites/radiance/fly.png)), some effects like the [wings](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/hatim/Assets/Sprites/effects/wings.png), breakable objects like the [statues](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/hatim/Assets/Sprites/objects/statue7.png), a [tileset](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/hatim/Assets/Sprites/tileset.png), and some [platforms](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/hatim/Assets/Sprites/platforms.png). 
+
 
 ### DEVLOG 12: Watch: The Story of Super Mario Bros. 3. https://www.youtube.com/watch?v=MxT6IwUtLSU
 
