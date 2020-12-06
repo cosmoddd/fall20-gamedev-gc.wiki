@@ -7,6 +7,7 @@ But anyway, the experience is very rewarding and I'm encouraged to do more works
 
 code contribution:
 Universal Scripts:
+
 [Attack.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/Scripts/Attack.cs)
 [Health.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/Scripts/Health.cs)
 [HitBox.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/Scripts/HitBox.cs)
@@ -14,17 +15,22 @@ Universal Scripts:
 [eHit_Box.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/Scripts/eHit_Box.cs)
 [flashEffect.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/Scripts/flashEffect.cs)
 [offStage.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/offStage.cs)
+
 Specific Prefab Scripts:
+
 [PlayerAttack.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/Scripts/PlayerAttack.cs)
 [enemy_crow_attack.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/Scripts/enemy_crow_attack.cs)
 [enemy_rush_attack.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/Scripts/enemy_rush_attack.cs)
 [gruzzerAttack.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/gruzzerAttack.cs)
+
 Scene Managing Scripts:
+
 [GameMaster.cs(partial)](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/Scripts/GameMaster.cs)
 [EndManager.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/EndManager.cs)
 [phaseManager.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/phaseManager.cs)
 [roomManager.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/roomManager.cs)
 Others:
+
 [GroundCheck3.cs(Just another version of ground check 2)](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/Scripts/GoundCheck3.cs)
 [effect_hit.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/Scripts/effect_hit.cs)
 
