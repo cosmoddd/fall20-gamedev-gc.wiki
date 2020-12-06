@@ -30,9 +30,11 @@ Scene Managing Scripts:
 [EndManager.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/EndManager.cs)
 [phaseManager.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/phaseManager.cs)
 [roomManager.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/roomManager.cs)
+
 Others:
 
 [GroundCheck3.cs(Just another version of ground check 2)](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/Scripts/GoundCheck3.cs)
+
 [effect_hit.cs](https://github.com/kerbynyu/TheLastCelesteKnight-/blob/main/Assets/Scripts/effect_hit.cs)
 
 
